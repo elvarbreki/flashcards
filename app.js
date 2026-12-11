@@ -42,13 +42,15 @@ async function loadDecks() {
   decks = {};
   try {
     const files = await (await fetch('decks/manifest.json', { cache: 'no-cache' })).json();
-    for (const f of files) {
+    // Fetch all decks at once (not one after another) so a slow connection doesn't add up.
+    const loaded = await Promise.all(files.map(async (f) => {
       try {
-        const txt = await (await fetch('decks/' + encodeURIComponent(f), { cache: 'no-cache' })).text();
-        const d = parseDeckFile(txt, f);
-        (decks[d.name] ||= []).push(...d.cards);
-      } catch (e) { console.warn('Could not load', f, e); }
-    }
+        const r = await fetch('decks/' + encodeURIComponent(f), { cache: 'no-cache' });
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        return parseDeckFile(await r.text(), f);
+      } catch (e) { console.warn('Could not load', f, e); return null; }
+    }));
+    for (const d of loaded) if (d) (decks[d.name] ||= []).push(...d.cards);
   } catch (e) { console.warn('No manifest', e); }
   for (const c of localCards) (decks[c.deck] ||= []).push(c);
   renderDecks();
@@ -162,8 +164,26 @@ $('exportBtn').onclick = () => {
 };
 
 // ---- Offline status + service worker ----
-function net() { $('netStatus').textContent = navigator.onLine ? '' : 'offline'; }
+let offlineReady = false;
+function net() { $('netStatus').textContent = !navigator.onLine ? 'offline' : offlineReady ? '✓ Offline ready' : ''; }
 addEventListener('online', net); addEventListener('offline', net); net();
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
+
+// Show "✓ Offline ready" once the app and every deck are saved on this device.
+async function checkOfflineReady() {
+  if (!('caches' in window) || !('serviceWorker' in navigator)) return;
+  try {
+    await navigator.serviceWorker.ready;
+    const files = await (await caches.match('decks/manifest.json', { ignoreSearch: true }))?.json();
+    if (!files) return false;
+    const urls = ['./', 'app.js', 'style.css', ...files.map(f => 'decks/' + encodeURIComponent(f))];
+    const hits = await Promise.all(urls.map(u => caches.match(u, { ignoreSearch: true })));
+    offlineReady = hits.every(Boolean); net();
+    return offlineReady;
+  } catch { return false; }
+}
+(async () => { for (let i = 0; i < 20 && !(await checkOfflineReady()); i++) await new Promise(r => setTimeout(r, 1500)); })();
+// Ask the browser not to clear saved cards/progress when the device is low on space (iOS 17+, Chrome, etc.).
+if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
 
 loadDecks();
