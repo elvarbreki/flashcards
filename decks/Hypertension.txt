@@ -1,0 +1,59 @@
+#separator:tab
+#html:true
+#columns:Front	Back	Source	Tags
+#tags column:4
+#deck:Pharmacology Hypertension
+Hypertension stages (ACC/AHA, as on slide)?	Normal &lt;120/&lt;80 · Elevated 120–129/&lt;80 · Stage 1: 130–139 or 80–89 · Stage 2: ≥140 or ≥90 · Severe: >180 and/or >120 (emergency if organ symptoms).	Hypertension — slide 2	Hypertension definitions
+ESH 2024 diagnostic thresholds: office, home, 24-h ambulatory?	Office ≥<b>140/90</b> · Home ≥<b>135/85</b> · 24-h ABPM ≥<b>130/80</b> (day ≥135/85, night ≥120/70).	Hypertension — slide 73	Hypertension ESH
+ESH grades of hypertension?	High-normal 130–139/85–89 · Grade 1: 140–159/90–99 · Grade 2: 160–179/100–109 · Grade 3: ≥180/≥110.	Hypertension — slide 77	Hypertension ESH
+Why is hypertension called the 'silent killer'?	Usually <b>asymptomatic</b> while damaging vessels and organs; only measurement detects it.	Hypertension — slide 7	Hypertension definitions
+5 main antihypertensive drug classes?	Diuretics, RAS inhibitors, calcium channel blockers, sympatholytics, vasodilators.	Hypertension — slide 9	Hypertension general
+Main controls of renin secretion?	↓ Afferent arteriole pressure (baroreceptor); sympathetic <b>β1</b> stimulation; ↓ NaCl at <b>macula densa</b>; Ang II inhibits renin.	Hypertension — slide 19	Hypertension RAS
+Aliskiren: mechanism?	<b>Direct renin inhibitor</b> → blocks angiotensinogen → Ang I (rate-limiting step).	Hypertension — slide 20	Hypertension RAS
+Aliskiren: contraindications and why little used?	Contraindicated with <b>ACEi/ARB</b>, diabetic nephropathy, pregnancy, renal insufficiency. Combination failed outcome trials and ↑ hyperK⁺, hypotension, AKI, stroke.	Hypertension — slide 20-21	Hypertension RAS
+ACE inhibitors: examples and origin?	Captopril (first oral, 1975, from <i>Bothrops jararaca</i> venom peptide), enalapril, ramipril, lisinopril (-pril).	Hypertension — slide 23-24	Hypertension ACEi
+ACE inhibitors: indications?	Hypertension, <b>LV systolic dysfunction</b>, acute MI, high CV risk, <b>diabetes and renal failure</b>.	Hypertension — slide 24	Hypertension ACEi
+ACE inhibitors: therapeutic effects?	Vasodilation, ↓ BP, ↓ preload and afterload, ↑ Na⁺/water excretion, protection against <b>cardiac and renal remodeling</b>.	Hypertension — slide 25	Hypertension ACEi
+ACE inhibitors adverse effects (CAPTOPRIL mnemonic)?	<b>C</b>ough · <b>A</b>ngioedema · <b>P</b>otassium ↑ · <b>T</b>aste changes · <b>O</b>rthostatic hypotension · <b>P</b>regnancy (teratogenic) · <b>R</b>enal impairment · <b>I</b>ncreased creatinine · <b>L</b>eukopenia/neutropenia (rare)	Hypertension — slide 26	Hypertension ACEi
+Mechanism of ACE-inhibitor cough?	ACE also degrades <b>bradykinin</b>, substance P, prostaglandins → accumulate in airways → dry cough.	Hypertension — slide 30	Hypertension ACEi
+Alternative for patients with ACE-inhibitor cough?	<b>ARB</b> (sartans).	Hypertension — slide 30	Hypertension ARB
+ARBs: mechanism and selectivity?	Block <b>AT1</b> receptor; >10,000-fold selective for AT1 vs AT2.	Hypertension — slide 27	Hypertension ARB
+ARBs vs ACEi: pharmacological differences?	ARBs block AT1 more completely and allow <b>AT2</b> activation; ACEi ↑ <b>bradykinin</b> and Ang1-7.	Hypertension — slide 29	Hypertension ARB
+ARBs vs ACEi: clinical comparison (Cureus 2024 on slide)?	Similar BP lowering; ACEi superior for CV events/mortality in that study; <b>ARBs better tolerated</b>.	Hypertension — slide 29	Hypertension ARB
+CCBs: target and mechanism?	Block <b>L-type voltage-gated Ca²⁺ channels</b> → ↓ Ca²⁺ influx → vascular smooth muscle relaxation; negative inotropy in heart.	Hypertension — slide 33-34	Hypertension CCB
+Dihydropyridines vs non-dihydropyridines?	DHPs (amlodipine, nifedipine): mainly <b>vessels</b> (vasodilation).<br>Non-DHPs (<b>verapamil, diltiazem</b>): mainly <b>heart</b> (↓ HR, ↓ AV conduction).	Hypertension — slide 36-37	Hypertension CCB
+CCBs: therapeutic uses?	Hypertension, angina (incl. Prinzmetal), arrhythmias (non-DHP), Raynaud's.	Hypertension — slide 37-39	Hypertension CCB
+Diltiazem: interaction mechanism and examples?	Moderate <b>CYP3A4 inhibitor</b> → ↑ levels of substrates (e.g. <b>cyclosporine</b>) and ↓ activation of prodrugs (e.g. <b>clopidogrel</b>).	Hypertension — slide 40-41	Hypertension CCB
+CCBs: common adverse effects?	Headache, flushing, <b>peripheral (ankle) edema</b>, <b>constipation</b> (esp. non-DHP), dizziness.	Hypertension — slide 42	Hypertension CCB
+CCBs: notable uncommon adverse effects?	Bradycardia, AV block, HF, hypotension, <b>gingival hyperplasia</b>, Stevens-Johnson, hepatotoxicity.	Hypertension — slide 42	Hypertension CCB
+Define inotropic, chronotropic, dromotropic.	Inotropic = contractility · Chronotropic = heart rate · Dromotropic = conduction velocity.	Hypertension — slide 34	Hypertension CCB
+α1-blockers: mechanism in hypertension?	Block α1 on arteriolar smooth muscle → vasodilation → ↓ peripheral resistance.	Hypertension — slide 47	Hypertension alpha
+α1-blockers: uses?	Hypertension, HF, <b>benign prostatic hyperplasia</b> (relax prostate/bladder neck).	Hypertension — slide 46, 48	Hypertension alpha
+α1-blockers: major adverse effect?	<b>First-dose effect</b>: postural hypotension/syncope 30 min–6 h after first dose. Prevent: low initial dose, slow titration.	Hypertension — slide 49	Hypertension alpha
+Risk of α1-blocker monotherapy for hypertension?	↑ Risk of <b>congestive heart failure</b>.	Hypertension — slide 49	Hypertension alpha
+β-blockers: selective vs non-selective examples (slide)?	β1-selective: atenolol, metoprolol, (nebivolol, carvedilol as on slide).<br>Non-selective: propranolol, nadolol, pindolol, sotalol.	Hypertension — slide 51	Hypertension beta
+β-blockers: which receptor gives the antihypertensive effect, and which the side effects?	<b>β1</b>: antihypertensive (↓ HR, contractility, CO, renin).<br><b>β2</b>: unwanted (bronchoconstriction, vasoconstriction, hypoglycemia).	Hypertension — slide 52	Hypertension beta
+When are β-blockers first-line in hypertension?	With <b>stable angina, prior MI, or LV systolic dysfunction</b> (and other compelling indications).	Hypertension — slide 53	Hypertension beta
+β-blockers: cardiac adverse effects?	Sinus bradycardia, AV block, HF exacerbation, <b>withdrawal syndrome</b> (tachycardia, hypertension, sudden death).	Hypertension — slide 54	Hypertension beta
+β-blockers: extracardiac adverse effects?	<b>Bronchospasm</b> (relative CI asthma/COPD), depression, sexual dysfunction, fatigue, <b>hypoglycemia unawareness</b>, hyperkalemia; cold extremities, weight gain (BLOCKERS).	Hypertension — slide 54-55	Hypertension beta
+β-blockers: metabolic effects?	Weight gain, glucose and lipid dysregulation, mask hypoglycemia, ↑ risk of new-onset diabetes.	Hypertension — slide 56	Hypertension beta
+Centrally acting sympatholytics: mechanism and examples?	<b>α2-agonists in CNS</b> → ↓ sympathetic outflow. Clonidine, methyldopa, moxonidine, guanfacine.	Hypertension — slide 58-59	Hypertension central
+Why combine centrally acting α2-agonists with a diuretic?	They cause <b>fluid retention</b>, which blunts BP lowering.	Hypertension — slide 59	Hypertension central
+Advantage of central α2-agonists in renal disease?	<b>Do not compromise renal function</b>.	Hypertension — slide 59	Hypertension central
+Central α2-agonists: adverse effects?	Sedation, dry mouth, bradycardia, orthostatic hypotension, impotence, fluid retention.	Hypertension — slide 60	Hypertension central
+Risk of abrupt clonidine withdrawal?	<b>Rebound hypertension</b> (sympathetic overactivity).	Hypertension — slide 60	Hypertension central
+Hydralazine: use and adverse effects?	Second-line vasodilator with sympatholytic + diuretic. AEs: headache, flushing, <b>reflex tachycardia</b>, hypotension, immune reactions (hemolytic anemia, vasculitis).	Hypertension — slide 65	Hypertension vasodilators
+Minoxidil: use and why never alone?	Severe resistant hypertension. Give with <b>diuretic</b> (fluid retention), <b>sympatholytic</b> (reflex tachycardia), <b>RAS inhibitor</b> (remodeling).	Hypertension — slide 66	Hypertension vasodilators
+Minoxidil: notable adverse effect?	<b>Hypertrichosis</b> (used topically for alopecia); salt/fluid retention.	Hypertension — slide 66	Hypertension vasodilators
+Sodium nitroprusside: use and toxicity?	<b>Hypertensive emergencies</b>, controlled hypotension in surgery. Toxicity: hypotension, <b>cyanide</b> accumulation → lactic acidosis.	Hypertension — slide 67	Hypertension vasodilators
+Diazoxide: use?	Only for <b>hypertensive emergencies</b> (risk of marked BP fall).	Hypertension — slide 67	Hypertension vasodilators
+ESH 2024: initial treatment strategy for most patients?	<b>Dual combination</b>, preferably single-pill: <b>ACEi or ARB + CCB or thiazide/thiazide-like</b>.	Hypertension — slide 79	Hypertension ESH
+ESH 2024: when start with monotherapy?	Low-risk with BP &lt;150/95, high-normal BP with very high CV risk, or frail/very old.	Hypertension — slide 79	Hypertension ESH
+ESH 2024: step 2 if uncontrolled?	<b>Triple combination</b>: ACEi/ARB + CCB + thiazide/thiazide-like (~90% controlled).	Hypertension — slide 79	Hypertension ESH
+Define true resistant hypertension (ESH 2024).	BP ≥140/90 despite max tolerated <b>RAS blocker + CCB + thiazide</b>, confirmed by ABPM/HBPM, after excluding <b>non-adherence</b> and secondary causes.	Hypertension — slide 79	Hypertension ESH
+Preferred add-on in true resistant hypertension?	<b>Spironolactone</b> (caution if eGFR &lt;45 or K⁺ >4.5). Then BB/α1-blocker/central agent; renal denervation if eGFR >40.	Hypertension — slide 80	Hypertension ESH
+ESH: use of diuretics with low eGFR?	eGFR 30–45: consider switching to <b>loop</b>. eGFR &lt;30: loop (± chlorthalidone).	Hypertension — slide 79	Hypertension ESH
+Additional drugs in hypertension with HF? With CKD?	HF: <b>ARNI</b> (sacubitril/valsartan), <b>SGLT2i</b>.<br>CKD: <b>SGLT2i</b>, <b>finerenone</b>.	Hypertension — slide 80	Hypertension ESH
+ESH: when start drugs immediately in grade 1 hypertension?	BP ≥150/95, or if symptomatic / HMOD / CKD ≥3 / CVD. Aim for control within <b>3 months</b>.	Hypertension — slide 76	Hypertension ESH
+ESH lifestyle: salt and exercise targets?	Salt <b>&lt;5 g/day</b> (~2 g Na⁺); 150–300 min/week moderate aerobic exercise + resistance 2–3×/week.	Hypertension — slide 78	Hypertension ESH
+Proportion of hypertensive patients needing ≥2 drugs?	About <b>two-thirds</b>; combine at low–medium doses rather than maximizing one drug.	Hypertension — slide 70	Hypertension general

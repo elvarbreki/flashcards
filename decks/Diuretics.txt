@@ -1,0 +1,56 @@
+#separator:tab
+#html:true
+#columns:Front	Back	Source	Tags
+#tags column:4
+#deck:Pharmacology Diuretics
+Fraction of filtered Na⁺ reabsorbed in proximal tubule vs thick ascending limb?	Proximal tubule: ~<b>60% Na⁺</b> (65–70% water).<br>Thick ascending limb: ~<b>30% Na⁺</b> (20% water). &lt;1% of filtered Na⁺ is excreted.	Diuretics — slide 18	Diuretics physiology
+Definition of a diuretic (as per slides)?	Drug that ↑ urine formation mainly by <b>inhibiting Na⁺ and Cl⁻ reabsorption</b> along the nephron → ↑ excretion of water and electrolytes.	Diuretics — slide 20	Diuretics physiology
+Clinical uses of diuretics (list)	Hypertension, heart failure, edema, cirrhosis with ascites, hypercalcemia, hyperkalemia, glaucoma, high-altitude illness, cerebral edema.	Diuretics — slide 21	Diuretics general
+7 diuretic classes in the lecture?	Carbonic anhydrase inhibitors, osmotic, loop, thiazide/thiazide-like, K⁺-sparing, SGLT2 inhibitors, natriuretic peptides.	Diuretics — slide 22	Diuretics general
+Carbonic anhydrase inhibitors: examples and site of action?	<b>Acetazolamide</b>, methazolamide, dichlorphenamide. <b>Proximal convoluted tubule</b>.	Diuretics — slide 24	Diuretics CAI
+Carbonic anhydrase inhibitors: mechanism?	Block CO₂ + H₂O ⇌ H₂CO₃ → ↓ HCO₃⁻ reabsorption and H⁺ secretion → ↑ excretion of Na⁺, <b>HCO₃⁻</b>, water.	Diuretics — slide 25	Diuretics CAI
+Carbonic anhydrase inhibitors: main uses?	<b>Glaucoma</b> (main), <b>high-altitude (mountain) sickness</b>, correcting <b>metabolic alkalosis</b>. Weak as single diuretic.	Diuretics — slide 24	Diuretics CAI
+Carbonic anhydrase inhibitors: adverse effects?	Urine alkalinization, <b>(hypokalemic) metabolic acidosis</b>, bone marrow depression, skin toxicity, allergy. Tolerance after 2–3 days.	Diuretics — slide 25-26	Diuretics CAI
+Why do (most) diuretics cause hypokalemia?	↑ Na⁺ delivery to collecting duct → ENaC Na⁺ uptake in principal cells → lumen-negative potential → <b>K⁺ secretion</b>. Amplified by ↑ distal flow and volume depletion → <b>aldosterone</b>.	Diuretics — slide 27	Diuretics hypokalemia
+Clinical consequences of diuretic-induced hypokalemia?	Cardiac: <b>arrhythmias, digoxin toxicity</b>; muscle weakness/paralysis; fatigue, paresthesia; polyuria, metabolic alkalosis; constipation; impaired insulin secretion.	Diuretics — slide 41	Diuretics hypokalemia
+Osmotic diuretics: examples?	<b>Mannitol</b>, urea, glycerin, isosorbide.	Diuretics — slide 29	Diuretics osmotic
+Osmotic diuretics: mechanism?	Filtered at glomerulus, <b>poorly reabsorbed</b> → non-reabsorbable solute in lumen limits water reabsorption (and ↓ Na⁺ reabsorption). ↑ excretion of nearly all electrolytes.	Diuretics — slide 30	Diuretics osmotic
+Osmotic diuretics: uses?	Dialysis disequilibrium syndrome; ↓ intraocular pressure in <b>acute glaucoma</b>; treatment/prevention of AKI; (cerebral edema).	Diuretics — slide 29	Diuretics osmotic
+Osmotic diuretics: main risks?	ECF expansion → <b>pulmonary edema in heart failure</b>; hypernatremia, dehydration.	Diuretics — slide 30	Diuretics osmotic
+Mannitol: oral bioavailability?	<b>Negligible</b> → given IV.	Diuretics — slide 29	Diuretics osmotic
+Loop diuretics: target and site?	<b>Na⁺-K⁺-2Cl⁻ symporter (NKCC2)</b> in the <b>thick ascending limb</b> of Henle.	Diuretics — slide 33	Diuretics loop
+Loop diuretics: examples? Most potent?	Furosemide, <b>bumetanide</b> (40× furosemide), torsemide, ethacrynic acid.	Diuretics — slide 32	Diuretics loop
+Loop diuretics: effect on Ca²⁺ and Mg²⁺?	Markedly <b>↑ excretion</b> of Ca²⁺ and Mg²⁺ → hypocalcemia, hypomagnesemia.	Diuretics — slide 33	Diuretics loop
+Loop diuretics: effect on renin?	Powerful <b>stimulators of renin release</b>.	Diuretics — slide 33	Diuretics loop
+Loop diuretics: therapeutic uses?	<b>Pulmonary edema</b>, congestive HF, hypertension, refractory edema/ascites, forced diuresis in overdose, <b>hypercalcemia</b>, life-threatening hyponatremia.	Diuretics — slide 32	Diuretics loop
+Loop diuretics: adverse effects (list)	• Na⁺ depletion, hypovolemia, hypotension<br>• <b>Hypokalemic hypochloremic alkalosis</b><br>• Hypomagnesemia, hypocalcemia<br>• <b>Ototoxicity</b> (usually reversible)<br>• Hyperuricemia, hyperglycemia, dyslipidemia	Diuretics — slide 35	Diuretics loop
+Why avoid loop diuretics in postmenopausal osteoporotic women?	They ↑ <b>urinary Ca²⁺</b> excretion → harmful for bone.	Diuretics — slide 35	Diuretics loop
+Thiazides: target and site?	<b>Na⁺/Cl⁻ symporter</b> in the <b>distal convoluted tubule</b>.	Diuretics — slide 38	Diuretics thiazide
+Why are thiazides only moderately efficacious?	~<b>90% of filtered Na⁺</b> is reabsorbed before reaching the DCT.	Diuretics — slide 38	Diuretics thiazide
+Thiazides: effect on Ca²⁺ and uric acid (chronic)?	<b>↓ excretion</b> of Ca²⁺ and uric acid (opposite to loops for Ca²⁺). May cause Mg²⁺ deficiency.	Diuretics — slide 38	Diuretics thiazide
+Thiazides: examples incl. thiazide-like?	Hydrochlorothiazide, chlorothiazide, bendroflumethiazide; thiazide-like: <b>chlorthalidone</b> (t½ 47 h), <b>indapamide</b>, metolazone.	Diuretics — slide 37	Diuretics thiazide
+Thiazides: therapeutic uses?	Hypertension, edema (heart/liver/kidney), <b>Ca²⁺ nephrolithiasis</b>, <b>nephrogenic diabetes insipidus</b>.	Diuretics — slide 37	Diuretics thiazide
+Thiazides: adverse effects?	Electrolyte abnormalities (hypoK⁺), ↓ glucose tolerance, ↑ LDL/TG/cholesterol, erectile dysfunction, acute myopia/glaucoma; hypoK⁺ ↑ arrhythmia risk with QT-prolonging drugs.	Diuretics — slide 40	Diuretics thiazide
+K⁺-sparing diuretics: two groups and examples?	<b>ENaC blockers</b>: amiloride, triamterene.<br><b>Mineralocorticoid receptor antagonists</b>: spironolactone, canrenone, eplerenone, finerenone.	Diuretics — slide 43	Diuretics K-sparing
+Amiloride/triamterene: mechanism?	Block <b>ENaC</b> in late distal tubule/collecting duct → mild natriuresis, ↓ lumen-negative voltage → <b>↓ K⁺</b>, H⁺, Ca²⁺, Mg²⁺ excretion.	Diuretics — slide 44	Diuretics K-sparing
+ENaC inhibitors: main clinical use?	Combined with thiazide/loop diuretics to <b>offset K⁺ loss</b> (and add to diuretic effect). Rarely used alone.	Diuretics — slide 45	Diuretics K-sparing
+Most dangerous adverse effect of K⁺-sparing diuretics and at-risk patients?	<b>Hyperkalemia</b>. Risk ↑ in renal failure, with <b>ACE inhibitors, NSAIDs, K⁺ supplements</b>.	Diuretics — slide 45, 48	Diuretics K-sparing
+MR antagonists: mechanism?	Competitively block aldosterone binding to mineralocorticoid receptor → no synthesis of aldosterone-induced proteins.	Diuretics — slide 47	Diuretics K-sparing
+Which diuretics do NOT need access to the tubular lumen?	<b>Aldosterone (MR) antagonists</b>.	Diuretics — slide 47	Diuretics K-sparing
+What determines the efficacy of MR antagonists?	<b>Endogenous aldosterone level</b>: the higher, the greater the effect.	Diuretics — slide 47	Diuretics K-sparing
+Diuretic of choice in liver cirrhosis?	<b>Aldosterone antagonists</b> (e.g. spironolactone).	Diuretics — slide 48	Diuretics K-sparing
+MR antagonists: main uses?	With thiazide/loop in edema and hypertension; <b>resistant hypertension (primary hyperaldosteronism)</b>; refractory edema with secondary aldosteronism; cirrhosis.	Diuretics — slide 48	Diuretics K-sparing
+SGLT2 inhibitors: examples?	<b>Dapagliflozin, empagliflozin</b>, canagliflozin, ertugliflozin (-gliflozin).	Diuretics — slide 51	Diuretics SGLT2
+Gliflozins: diuretic mechanism?	Block <b>SGLT2</b> in proximal tubule → ↓ glucose reabsorption (up to 50%) → <b>osmotic diuresis</b> + ↓ Na⁺ reabsorption (SGLT2 ≈ 5% of renal Na⁺ reabsorption).	Diuretics — slide 52	Diuretics SGLT2
+Gliflozins: adverse effects?	<b>Genital/urinary tract infections</b>, <b>ketoacidosis</b>, ↓ bone density/fractures, hypoglycemia, polyuria, dehydration, hypotension, hyperK⁺/Mg²⁺/phosphate.	Diuretics — slide 53	Diuretics SGLT2
+Gliflozins: contraindication related to kidney?	<b>Severe renal impairment (eGFR &lt;30 mL/min)</b> (as per slide).	Diuretics — slide 53	Diuretics SGLT2
+Why are gliflozins a 'hot topic'?	<b>Cardio- and renal protection</b> even without diabetes: ↓ HF hospitalizations; slow CKD progression (empagliflozin −28% kidney progression/CV death; −21% CV death/HF hospitalization in HFpEF).	Diuretics — slide 54-56	Diuretics SGLT2
+Sacubitril: mechanism?	Inhibits <b>neprilysin</b> → ↑ natriuretic peptides (BNP) and other vasodilators → vasodilation, natriuresis.	Diuretics — slide 59	Diuretics natriuretic
+Sacubitril–valsartan: main indication?	<b>Heart failure with reduced ejection fraction</b> (ARNI).	Diuretics — slide 60	Diuretics natriuretic
+Diuretic site summary: PCT / TAL / DCT / collecting duct?	PCT: CA inhibitors, SGLT2i (osmotic also in loop)<br>TAL: loop diuretics<br>DCT: thiazides<br>Collecting duct: ENaC blockers, MR antagonists (V2 antagonists: tolvaptan)	Diuretics — slide 61-62	Diuretics summary
+MDMA + large water intake: mechanism of fatal outcome?	MDMA → <b>non-osmotic ADH release</b> → free water retention + hypotonic fluids → <b>dilutional hyponatremia</b> → cerebral edema, herniation.	Diuretics — slide 68	Diuretics ADH
+Drugs that ↑ ADH release/action → hyponatremia/SIADH?	SSRIs, TCAs, carbamazepine/oxcarbazepine, NSAIDs, vincristine/cyclophosphamide, <b>MDMA</b>.	Diuretics — slide 69	Diuretics ADH
+Which drug causes nephrogenic diabetes insipidus?	<b>Lithium</b> (↓ renal response to ADH).	Diuretics — slide 69	Diuretics ADH
+Desmopressin: receptor and uses?	<b>V2 agonist</b>: <b>central</b> diabetes insipidus, nocturnal enuresis, bleeding prevention. Not for nephrogenic DI. Main risk: <b>water intoxication</b>.	Diuretics — slide 70	Diuretics ADH
+Tolvaptan/conivaptan: mechanism and use?	<b>Vasopressin receptor antagonists</b> (tolvaptan: V2) → aquaresis. Hypervolemic/euvolemic <b>hyponatremia</b>; monitor Na⁺ closely.	Diuretics — slide 62, 70	Diuretics ADH
+Nephrogenic vs central diabetes insipidus?	Nephrogenic: kidney unresponsive to ADH (V2/aquaporin-2 mutations, lithium, hyperCa²⁺, hypoK⁺).<br>Central: ↓ ADH production (idiopathic, trauma, tumors, infection, neurosurgery).	Diuretics — slide 71	Diuretics ADH

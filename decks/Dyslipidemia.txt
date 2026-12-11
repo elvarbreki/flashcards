@@ -1,0 +1,59 @@
+#separator:tab
+#html:true
+#columns:Front	Back	Source	Tags
+#tags column:4
+#deck:Pharmacology Dyslipidemia
+Drug classes causing iatrogenic dyslipidemia?	Glucocorticoids, estrogens, <b>thiazides</b>, <b>β-blockers</b>, cyclosporine, tacrolimus, <b>HIV protease inhibitors</b>, atypical antipsychotics, antiepileptics.	Dyslipidemia — slide 4	Dyslipidemia general
+Friedewald formula for LDL (as on slide)?	LDL = TC − HDL − TG/5 (mg/dL).	Dyslipidemia — slide 8	Dyslipidemia general
+Lipoprotein(a): structure and why harmful?	LDL particle + <b>apo(a)</b> (plus apoB100); apo(a) resembles <b>plasminogen</b> → thrombogenic and atherogenic.	Dyslipidemia — slide 11	Dyslipidemia general
+LDL-C targets by CV risk (ESC/EAS 2025)?	Low: &lt;116 mg/dL · Moderate: &lt;100 · High: &lt;70 + ≥50% reduction · Very high: &lt;55 + ≥50% reduction · Extreme: &lt;40 mg/dL.	Dyslipidemia — slide 26	Dyslipidemia targets
+ESC risk category: documented ASCVD, severe CKD (eGFR &lt;30), or SCORE2 ≥20%?	<b>Very high risk</b>.	Dyslipidemia — slide 25	Dyslipidemia targets
+ESC risk category: LDL >190 mg/dL, FH without other risk factors, moderate CKD?	<b>High risk</b>.	Dyslipidemia — slide 25	Dyslipidemia targets
+9 drug classes for dyslipidemia?	Statins, ezetimibe, bile acid sequestrants, fibrates, PCSK9 inhibitors, MTP inhibitors, ATP-citrate lyase inhibitors, omega-3 ethyl esters, niacin.	Dyslipidemia — slide 22	Dyslipidemia general
+Statins: mechanism?	Competitive inhibition of <b>HMG-CoA reductase</b> (HMG-CoA → mevalonate, rate-limiting step) → ↓ hepatic cholesterol → <b>↑ LDL receptor expression</b> → ↑ LDL clearance.	Dyslipidemia — slide 30	Dyslipidemia statins
+Who should receive statins regardless of risk score?	Age 40–75 with clinical <b>ASCVD</b> or <b>diabetes</b>, and anyone with <b>LDL >190 mg/dL</b>.	Dyslipidemia — slide 29	Dyslipidemia statins
+Time to maximal LDL effect of a statin?	<b>7–10 days</b> at a given dose.	Dyslipidemia — slide 32	Dyslipidemia statins
+Statin dose–response: shape and practical consequence?	<b>Log-linear</b> (each doubling adds less). Uptitrate statin dose in patients not at target.	Dyslipidemia — slide 32	Dyslipidemia statins
+Statin effect on HDL?	<b>+5–10%</b>, irrespective of dose.	Dyslipidemia — slide 33	Dyslipidemia statins
+Statin reduction of MI in secondary prevention?	About <b>−25%</b> (CV mortality −20–25%; all-cause −15–20%).	Dyslipidemia — slide 34	Dyslipidemia statins
+Hydrophilic statins?	<b>Rosuvastatin</b> and <b>pravastatin</b> (others lipophilic).	Dyslipidemia — slide 31	Dyslipidemia statins
+Statins metabolized by CYP3A4? Not metabolized by CYP?	CYP3A4: <b>atorvastatin, simvastatin</b> (lovastatin).<br>No CYP: <b>pravastatin</b>. CYP2C9: rosuva-, fluva-, pitavastatin.	Dyslipidemia — slide 31	Dyslipidemia statins
+Major statin adverse effect and how diagnosed?	<b>Myopathy</b> (weakness → rhabdomyolysis), dose-dependent; diagnosed by <b>↑ CPK</b>.	Dyslipidemia — slide 35	Dyslipidemia statins
+Statin myopathy: management by CPK level?	CPK >10× ULN or rhabdomyolysis → <b>stop</b>. CPK &lt;4× ULN, mild → continue or switch. Re-challenge with lower dose or pravastatin/fluvastatin.	Dyslipidemia — slide 35	Dyslipidemia statins
+Risk factors for statin myopathy?	High dose, advanced age, hepatic/renal dysfunction, small body size, interacting drugs.	Dyslipidemia — slide 35	Dyslipidemia statins
+Statin contraindications?	<b>Active liver disease</b>, <b>pregnancy</b> (stop before conception); avoid in breastfeeding.	Dyslipidemia — slide 37	Dyslipidemia statins
+Drugs ↑ exposure to simvastatin/atorvastatin?	<b>Gemfibrozil</b>, macrolides, azole antifungals, cyclosporine, HIV protease inhibitors, CCBs (also grapefruit juice).	Dyslipidemia — slide 31, 37	Dyslipidemia statins
+Which statin needs no dose adjustment in renal impairment?	<b>Atorvastatin</b>.	Dyslipidemia — slide 37	Dyslipidemia statins
+Ezetimibe: mechanism?	Inhibits <b>NPC1L1</b> on enterocytes → ↓ intestinal cholesterol absorption (~50%) → ↓ chylomicron cholesterol.	Dyslipidemia — slide 42	Dyslipidemia ezetimibe
+Ezetimibe: LDL reduction and use?	<b>15–20%</b>. Add-on to statins (intolerance of high doses or not at target); monotherapy only in statin-intolerant.	Dyslipidemia — slide 42, 46	Dyslipidemia ezetimibe
+Why combine ezetimibe with a statin?	↓ Absorption causes compensatory ↑ hepatic synthesis, which the statin blocks → additive LDL lowering.	Dyslipidemia — slide 42	Dyslipidemia ezetimibe
+Ezetimibe: adverse effects?	GI (diarrhea, pain, flatulence), myalgia (rare myopathy esp. with statins), ↑ liver enzymes with statins, allergy, URTI.	Dyslipidemia — slide 46	Dyslipidemia ezetimibe
+Bile acid sequestrants: examples?	<b>Cholestyramine</b>, colestipol, colesevelam.	Dyslipidemia — slide 49	Dyslipidemia resins
+Bile acid sequestrants: mechanism?	Bind bile acids in gut → fecal loss → ↑ hepatic bile acid synthesis from cholesterol → ↓ hepatic cholesterol → <b>↑ LDL receptors</b>.	Dyslipidemia — slide 50	Dyslipidemia resins
+Why are resins considered the safest lipid drugs and used in children?	<b>Not absorbed</b> from the intestine.	Dyslipidemia — slide 49	Dyslipidemia resins
+Resins: LDL reduction?	~<b>12–25%</b> (colesevelam ~18%).	Dyslipidemia — slide 49	Dyslipidemia resins
+Resins: adverse effects?	Bloating, dyspepsia, <b>constipation</b>; ↓ absorption of fat-soluble vitamins (A, D, E) and of drugs (digoxin, thiazides, warfarin, thyroxine…). Poor palatability → low adherence.	Dyslipidemia — slide 51-52	Dyslipidemia resins
+Dosing rule for other drugs with cholestyramine/colestipol?	Take other drugs <b>1 h before or 4 h after</b> the resin.	Dyslipidemia — slide 52	Dyslipidemia resins
+Can ezetimibe be co-administered with bile acid sequestrants?	<b>No</b> (per slides).	Dyslipidemia — slide 46	Dyslipidemia ezetimibe resins
+Fibrates: examples and drug-of-choice indication?	Gemfibrozil, <b>fenofibrate</b>, bezafibrate. Drug of choice for <b>severe hypertriglyceridemia (>1000 mg/dL)</b> with pancreatitis risk.	Dyslipidemia — slide 55	Dyslipidemia fibrates
+Fibrates: mechanism?	Activate <b>PPARs</b> (PPAR-α) → ↑ fatty acid oxidation, ↑ <b>lipoprotein lipase</b>, ↑ apoA-I/A-II.	Dyslipidemia — slide 56	Dyslipidemia fibrates
+Fibrates: effect on lipids?	TG <b>−30–50%</b>, LDL −10–20%, HDL +15% (LDL may rise in severe hyperTG).	Dyslipidemia — slide 56	Dyslipidemia fibrates
+Fibrates: adverse effects and key interaction?	GI, rash, myalgia, ↑ transaminases; renal excretion (accumulate in CKD). <b>Myopathy with statins</b> (esp. gemfibrozil).	Dyslipidemia — slide 55, 37	Dyslipidemia fibrates
+PCSK9: physiological role?	Hepatic protease that binds LDL receptor → <b>lysosomal degradation</b> of LDLR → ↑ circulating LDL.	Dyslipidemia — slide 59	Dyslipidemia PCSK9
+Genetic evidence supporting PCSK9 inhibition?	<b>Loss-of-function</b> PCSK9 mutations → ↓ LDL and ↓ CHD risk (e.g. −28% LDL, −88% CHD).	Dyslipidemia — slide 60-61	Dyslipidemia PCSK9
+PCSK9 inhibitors: drugs, type, dosing?	<b>Evolocumab, alirocumab</b>: human mAbs, SC every 2–4 weeks.<br><b>Inclisiran</b>: <b>siRNA</b> vs PCSK9 mRNA, SC every 6 months.	Dyslipidemia — slide 63	Dyslipidemia PCSK9
+PCSK9 inhibitors: LDL reduction?	Up to <b>~70%</b> monotherapy, ~60% on top of statins.	Dyslipidemia — slide 65	Dyslipidemia PCSK9
+When are PCSK9 inhibitors used (cost)?	After failure of <b>maximally tolerated statin ± ezetimibe</b>; established CVD or familial hypercholesterolemia.	Dyslipidemia — slide 63	Dyslipidemia PCSK9
+PCSK9 inhibitors: adverse effects? Myopathy?	Injection-site reactions, URTI/UTI, rare neurocognitive effects. <b>No increase in myopathy</b>, even with statins.	Dyslipidemia — slide 67	Dyslipidemia PCSK9
+Lomitapide: mechanism?	Inhibits <b>MTP</b> (microsomal TG transfer protein) → blocks assembly of <b>VLDL</b> (liver) and <b>chylomicrons</b> (gut).	Dyslipidemia — slide 69-70	Dyslipidemia MTP
+Lomitapide: key issues?	LDL −50%; CYP3A4 substrate (DDIs); take without food; GI effects; <b>hepatotoxicity, liver steatosis</b>.	Dyslipidemia — slide 69	Dyslipidemia MTP
+Bempedoic acid: mechanism?	Inhibits <b>ATP-citrate lyase</b> (citrate → acetyl-CoA), <b>upstream of HMG-CoA reductase</b> → ↓ hepatic cholesterol synthesis.	Dyslipidemia — slide 72	Dyslipidemia bempedoic
+Bempedoic acid: LDL reduction alone / + ezetimibe / + ezetimibe + statin?	15–20% / 30% / <b>65%</b>.	Dyslipidemia — slide 74	Dyslipidemia bempedoic
+Bempedoic acid: adverse effects?	<b>Hyperuricemia / gout</b>, tendon rupture, ↑ CPK, creatinine, transaminases.	Dyslipidemia — slide 74	Dyslipidemia bempedoic
+Omega-3 (PUFA): use, mechanism, adverse effects?	Severe <b>hypertriglyceridemia</b> (3–4 g/day). ↓ hepatic TG synthesis/VLDL secretion, ↑ LPL clearance. AEs: arthralgia, nausea, ↑ LDL, <b>prolonged bleeding</b> (monitor with anticoagulants).	Dyslipidemia — slide 76, 78	Dyslipidemia omega3
+Niacin: mechanism?	Inhibits <b>lipolysis in adipose tissue</b> → ↓ FFA to liver → ↓ TG and VLDL (→ ↓ LDL). ↑ HDL by ↓ apoA-I clearance.	Dyslipidemia — slide 81	Dyslipidemia niacin
+Niacin: lipid effects?	HDL <b>+30–40%</b> (largest), TG −30–50%, LDL −25%.	Dyslipidemia — slide 80	Dyslipidemia niacin
+Niacin: main adverse effects?	<b>Flushing</b>/pruritus (prostaglandin-mediated → prevented by <b>aspirin</b>), dyspepsia, <b>hepatotoxicity</b>, <b>hyperglycemia</b>/insulin resistance, myopathy with statins.	Dyslipidemia — slide 82	Dyslipidemia niacin
+First-line for high LDL / high TG?	High LDL: <b>statins</b> (+ ezetimibe or PCSK9i).<br>High TG: <b>fibrates</b>, PUFA, niacin.	Dyslipidemia — slide 83	Dyslipidemia summary
+Options for statin-intolerant patients?	<b>Ezetimibe, bempedoic acid, PCSK9 inhibitors</b>.	Dyslipidemia — slide 83	Dyslipidemia summary
+Lipid drug given twice yearly?	<b>Inclisiran</b>.	Dyslipidemia — slide 83	Dyslipidemia summary

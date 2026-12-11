@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Flashcards</title>
+<meta name="theme-color" content="#1f3a5f">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <button id="homeBtn" class="link" hidden>&larr; Decks</button>
+  <h1 id="title">Flashcards</h1>
+  <span id="netStatus"></span>
+</header>
+
+<main>
+  <!-- Deck list -->
+  <section id="deckView">
+    <div id="deckList"></div>
+    <div class="row">
+      <button id="addBtn">+ Add card</button>
+      <button id="exportBtn" class="secondary">Export my added cards</button>
+    </div>
+    <p class="hint">Cards you add in the app are saved on this device. Use “Export” to get a .txt file you can put in the <code>decks/</code> folder on GitHub so they appear on every device.</p>
+  </section>
+
+  <!-- Study -->
+  <section id="studyView" hidden>
+    <div id="progress"></div>
+    <div id="card">
+      <div id="front"></div>
+      <div id="back" hidden></div>
+      <div id="source" hidden></div>
+    </div>
+    <button id="showBtn" class="big">Show answer</button>
+    <div id="grades" hidden>
+      <button data-g="0" class="again">Again</button>
+      <button data-g="1" class="hard">Hard</button>
+      <button data-g="2" class="good">Good</button>
+      <button data-g="3" class="easy">Easy</button>
+    </div>
+    <div id="done" hidden>
+      <p>Nothing due in this deck right now.</p>
+      <button id="cramBtn" class="secondary">Review all cards anyway</button>
+    </div>
+  </section>
+
+  <!-- Add card -->
+  <section id="addView" hidden>
+    <label>Deck
+      <input id="addDeck" list="deckNames" placeholder="Existing or new deck name">
+      <datalist id="deckNames"></datalist>
+    </label>
+    <label>Front (question)<textarea id="addFront" rows="3"></textarea></label>
+    <label>Back (answer)<textarea id="addBack" rows="5"></textarea></label>
+    <label>Source (optional, e.g. “Lecture 21 — slide 12”)<input id="addSource"></label>
+    <div class="row">
+      <button id="saveCard">Save card</button>
+      <button id="cancelAdd" class="secondary">Cancel</button>
+    </div>
+    <p class="hint">Basic HTML works: &lt;b&gt;bold&lt;/b&gt;, &lt;br&gt; for a new line.</p>
+  </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
