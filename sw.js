@@ -2,7 +2,7 @@
 // App files: cache-first. Deck files: network-first (so new cards appear when online), but if the
 // network is slow (e.g. weak phone signal) the saved copy is used after 1.5 s (new cards then show next time).
 // Bump VERSION whenever index.html / app.js / style.css change.
-const VERSION = 'v2';
+const VERSION = 'v3';
 const CACHE = 'flashcards-' + VERSION;
 const APP_FILES = ['./', 'index.html', 'app.js', 'style.css', 'manifest.webmanifest', 'icon.svg', 'icon-192.png', 'icon-512.png'];
 const NETWORK_TIMEOUT_MS = 1500;

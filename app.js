@@ -4,10 +4,22 @@
 const LS_PROGRESS = 'fc_progress_v1';
 const LS_LOCAL = 'fc_local_cards_v1';
 const DAY = 86400000;
+const LS_NEWTODAY = 'fc_new_today_v1';
+// Study settings
+const NEW_PER_DAY = 50;                          // max new cards per day, across all decks together
+const EXAM = new Date(2027, 1, 8);               // exam day (8 Feb 2027, local time; months count from 0)
+const LAST_REVIEW_WINDOW = [1, 6];               // capped cards come back 1–6 Feb (spread out, not all on one day)
 
 let decks = {};            // name -> [card]
 let progress = load(LS_PROGRESS, {});
 let localCards = load(LS_LOCAL, []);
+// Cards already scheduled after the last-review window (from before the exam cap existed) get pulled back.
+(() => {
+  const end = new Date(EXAM.getFullYear(), EXAM.getMonth(), LAST_REVIEW_WINDOW[1], 20).getTime();
+  let changed = false;
+  for (const p of Object.values(progress)) if (p.due > end && Date.now() < EXAM.getTime()) { p.due = capToExam(p.due); changed = true; }
+  if (changed) save(LS_PROGRESS, progress);
+})();
 let queue = [], current = null, currentDeck = null, cram = false;
 
 const $ = (id) => document.getElementById(id);
@@ -57,8 +69,29 @@ async function loadDecks() {
 }
 
 // ---- Scheduling (simplified SM-2) ----
-function isDue(c) { const p = progress[c.id]; return !p || p.due <= Date.now(); }
+function isDue(c) { const p = progress[c.id]; return !!p && p.due <= Date.now(); }
+function isNewCard(c) { return !progress[c.id]; }
+function todayKey() { const d = new Date(); return `${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}`; }
+function newLeftToday() {
+  const t = load(LS_NEWTODAY, {});
+  return Math.max(0, NEW_PER_DAY - (t.day === todayKey() ? t.count : 0));
+}
+function countNewSeen() {
+  const t = load(LS_NEWTODAY, {}), day = todayKey();
+  save(LS_NEWTODAY, { day, count: (t.day === day ? t.count : 0) + 1 });
+}
+// Never schedule a card after the exam: anything that would land in the last week or later
+// comes back at a random time between 1 and 6 Feb instead.
+function capToExam(due) {
+  const now = Date.now(), y = EXAM.getFullYear(), m = EXAM.getMonth();
+  const start = new Date(y, m, LAST_REVIEW_WINDOW[0], 8).getTime();
+  const end = new Date(y, m, LAST_REVIEW_WINDOW[1], 20).getTime();
+  if (now >= EXAM.getTime() || due <= start) return due;
+  if (now >= start) return Math.min(due, end > now ? now + Math.random() * (end - now) : EXAM.getTime() - DAY / 2);
+  return start + Math.random() * (end - start);
+}
 function grade(c, g) {
+  if (isNewCard(c)) countNewSeen();
   const p = progress[c.id] || { ivl: 0, ease: 2.5, reps: 0 };
   if (g === 0) { p.reps = 0; p.ivl = 0; p.ease = Math.max(1.3, p.ease - 0.2); p.due = Date.now() + 60000; }
   else {
@@ -67,7 +100,7 @@ function grade(c, g) {
     if (p.reps === 0) p.ivl = g === 1 ? 0.5 : g === 2 ? 1 : 4;
     else if (p.reps === 1 && p.ivl < 3) p.ivl = g === 1 ? 1 : g === 2 ? 3 : 6;
     else p.ivl = Math.round(p.ivl * (g === 1 ? 1.2 : g === 2 ? p.ease : p.ease * 1.3));
-    p.reps++; p.due = Date.now() + p.ivl * DAY;
+    p.reps++; p.due = capToExam(Date.now() + p.ivl * DAY);
   }
   progress[c.id] = p; save(LS_PROGRESS, progress);
   return g === 0; // requeue in this session
@@ -85,9 +118,10 @@ function renderDecks() {
   const names = Object.keys(decks).sort();
   if (!names.length) list.innerHTML = '<p class="hint">No decks found.</p>';
   for (const n of names) {
-    const cs = decks[n], due = cs.filter(isDue).length, isNew = cs.filter(c => !progress[c.id]).length;
+    const cs = decks[n], due = cs.filter(isDue).length, isNew = cs.filter(isNewCard).length;
+    const newNow = Math.min(isNew, newLeftToday());
     const el = document.createElement('div'); el.className = 'deck';
-    el.innerHTML = `<span class="name"></span><span class="counts"><b>${due}</b> due · ${isNew} new · ${cs.length}</span>`;
+    el.innerHTML = `<span class="name"></span><span class="counts"><b>${due}</b> due · ${newNow} new today (${isNew} unseen) · ${cs.length}</span>`;
     el.querySelector('.name').textContent = n.replace(/^Pharmacology /, '');
     el.onclick = () => startStudy(n, false);
     list.appendChild(el);
@@ -100,7 +134,11 @@ function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.ra
 
 function startStudy(name, all) {
   currentDeck = name; cram = all;
-  queue = shuffle(decks[name].filter(c => all || isDue(c)));
+  if (all) queue = shuffle(decks[name].slice());
+  else {
+    const fresh = shuffle(decks[name].filter(isNewCard)).slice(0, newLeftToday());
+    queue = shuffle([...decks[name].filter(isDue), ...fresh]);
+  }
   $('title').textContent = name.replace(/^Pharmacology /, '');
   show('studyView'); next();
 }
