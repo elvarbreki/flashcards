@@ -3,90 +3,105 @@
 #columns:Front	Back	Source	Tags
 #tags column:4
 #deck:Pharmacology L17-18 Antibacterials-2, anti-TB, antiprotozoal, antifungal
-Quinolones: molecular targets?	Topoisomerase II (<b>DNA gyrase</b>) and <b>topoisomerase IV</b> → interfere with bacterial DNA synthesis.	L17-18 — slide 6	L17-18 quinolones
-Quinolones: bactericidal or bacteriostatic? Spectrum?	<b>Bactericidal</b>; wide spectrum (Gram+ and Gram−).	L17-18 — slide 6	L17-18 quinolones
-1st-generation quinolones (e.g. nalidixic acid): spectrum and current use?	Moderate Gram− activity; use now restricted to <b>uncomplicated urinary infections</b>.	L17-18 — slide 7	L17-18 quinolones
-2nd-generation (fluoro)quinolones: examples and spectrum?	Ciprofloxacin, levofloxacin, norfloxacin, ofloxacin…<br>Expanded Gram− activity + some Gram+ and atypicals (<i>Mycoplasma pneumoniae, Chlamydia pneumoniae</i>).	L17-18 — slide 7	L17-18 quinolones
-Which quinolone generation gains <b>anaerobic</b> coverage? Example drug?	<b>4th generation</b> (e.g. <b>moxifloxacin</b>, gemifloxacin, gatifloxacin).	L17-18 — slide 8	L17-18 quinolones
-Fluoroquinolones: main adverse effects (list 6)	• Tendinitis / tendon rupture<br>• Damage to growing cartilage (children)<br>• Peripheral neuropathy (may be irreversible)<br>• CNS effects (depression, psychosis)<br>• <b>QT prolongation</b><br>• <i>C. difficile</i> colitis	L17-18 — slide 9	L17-18 quinolones
-FDA/EMA position on fluoroquinolones for common infections?	Advise <b>against</b> using them for common infections: risk of serious side effects outweighs benefit. Reserve for serious infections / no alternative.	L17-18 — slide 9	L17-18 quinolones
-Quinolone resistance: 2 key features?	Emerges <b>very rapidly</b>; resistance to one FQ generally gives <b>cross-resistance to the whole class</b>.	L17-18 — slide 10	L17-18 quinolones
-Rifamycins: mechanism of action?	Inhibit bacterial <b>DNA-dependent RNA polymerase</b> → suppress RNA synthesis. Bactericidal, wide spectrum.	L17-18 — slide 11	L17-18 rifamycins
-Why is rifampicin rarely used alone, and what is the exception?	Resistance develops rapidly → used in combination.<br>Exception: <b>monotherapy prophylaxis for close contacts</b> of meningococcal or <i>H. influenzae</i> type B meningitis.	L17-18 — slide 12	L17-18 rifamycins
-Why does rifampicin have few adverse effects linked to its target?	It has <b>no action on mammalian RNA polymerase</b>.	L17-18 — slide 30	L17-18 rifamycins
-Fidaxomicin: class, use, key PK feature?	Tiacumicin (macrocyclic), bactericidal. <b>Not absorbed orally</b> → high gut concentrations. Used for <b><i>C. difficile</i> colitis</b>, with little disruption of normal microbiota.	L17-18 — slide 13	L17-18 fidaxomicin
-Fidaxomicin: probable mechanism?	May bind/inhibit bacterial <b>DNA-dependent RNA polymerase</b> → blocks initiation of RNA synthesis (not fully elucidated).	L17-18 — slide 13	L17-18 fidaxomicin
-Mycobacterium tuberculosis: 4 natural barriers to antibiotics?	1. Lipid-rich cell wall (>60% lipid, <b>mycolic acids</b>)<br>2. Abundant <b>efflux pumps</b><br>3. Hides <b>inside host cells</b><br>4. <b>Slow growth</b>	L17-18 — slide 19	L17-18 TB
-TB pathogenesis: % of infections that become latent vs active disease?	~<b>95% latent</b> (granuloma with caseous core); ~<b>5% active</b> disease (granuloma rupture, spread).	L17-18 — slide 18	L17-18 TB
-Primary vs secondary TB?	Primary: in a previously <b>unexposed</b> host (mostly asymptomatic).<br>Secondary: in a previously <b>sensitized</b> host → reactivation of dormant lesions or reinfection.	L17-18 — slide 17	L17-18 TB
-Gold standard for TB drug-susceptibility testing? Role of molecular DST?	<b>Culture-based phenotypic DST</b> (liquid culture ~10 days).<br>Molecular DST (detects resistance mutations directly from specimens) = recommended <b>screening</b> for drug-resistant TB.	L17-18 — slide 21	L17-18 TB
-First-line drugs for drug-susceptible TB?	<b>Isoniazid, rifampicin, pyrazinamide, ethambutol</b> (+ rifabutin, rifapentine).	L17-18 — slide 22	L17-18 TB
-Drug-resistant TB: WHO Group A drugs?	<b>Fluoroquinolones</b> (levofloxacin/moxifloxacin), <b>bedaquiline</b>, <b>linezolid</b>.	L17-18 — slide 22	L17-18 TB
-Drug-resistant TB: Group B drugs?	<b>Clofazimine</b>, <b>cycloserine</b> or terizidone.	L17-18 — slide 22	L17-18 TB
-Drug-resistant TB: Group C drugs?	Ethambutol, delamanid, pyrazinamide, imipenem-cilastatin/meropenem, amikacin/streptomycin (injectable), ethionamide/prothionamide, p-aminosalicylic acid.	L17-18 — slide 22	L17-18 TB
-Define MDR-TB.	Resistance to <b>isoniazid + rifampicin</b>.	L17-18 — slide 23	L17-18 TB
-Define XDR-TB (as given in the slides).	Resistant to <b>INH + RIF + a fluoroquinolone</b> AND either<br>• a second-line injectable, OR<br>• <b>bedaquiline or linezolid</b>.	L17-18 — slide 23	L17-18 TB
-Standard regimen for new drug-susceptible TB: phases, drugs, duration?	<b>Intensive phase</b> (2 months): INH + RIF + PZA + EMB → bactericidal (many, fast-replicating bacilli).<br><b>Continuation phase</b> (4 months in preferred regimen): INH + RIF → sterilizing.	L17-18 — slide 24	L17-18 TB
-Cure rate of first-line drug-susceptible TB treatment?	Up to <b>95%</b>.	L17-18 — slide 24	L17-18 TB
-Why is TB always treated with combination therapy?	More effective, shortens therapy, <b>prevents resistance</b>; drugs have different mechanisms/synergy.	L17-18 — slide 24	L17-18 TB
-Pyrazinamide: target and activity?	Target unclear (probably <b>CoA biosynthesis</b> pathway). <b>Bactericidal</b>, especially vs <b>intracellular</b> M. tuberculosis.	L17-18 — slide 26	L17-18 TB
-Ethambutol: mechanism and activity?	Inhibits synthesis of <b>arabinogalactan</b> (mycobacterial cell wall). <b>Bacteriostatic</b>.	L17-18 — slide 26	L17-18 TB
-Isoniazid: activation and mechanism?	<b>Prodrug</b> activated by <b>KatG</b> (bacterial catalase-peroxidase) → nicotinoyl-NAD adducts → blocks <b>mycolic acid synthesis</b>; radicals also inhibit metabolic enzymes.	L17-18 — slide 27	L17-18 TB isoniazid
-Isoniazid: bactericidal or bacteriostatic?	<b>Bactericidal</b> in rapidly dividing mycobacteria; <b>bacteriostatic</b> in slow-growing/resting ones.	L17-18 — slide 26	L17-18 TB isoniazid
-Isoniazid: main adverse effects?	• ↑ Aminotransferases (20%); severe <b>hepatotoxicity</b> 1–2%<br>• <b>Peripheral neuropathy</b> (vitamin <b>B6</b> deficiency)<br>• Rash, fever; rarely anemia, agranulocytosis	L17-18 — slide 27	L17-18 TB isoniazid
-Isoniazid metabolism and pharmacogenetics?	Mainly <b>N-acetylation</b> (50–90%). t½ 30–100 min in fast vs 2–5 h in slow acetylators. <b>Slow acetylators → more toxicity</b>. Hepatotoxic metabolite: acetylhydrazine.	L17-18 — slide 28	L17-18 TB isoniazid
-Major cause of isoniazid resistance?	Mutations in <b>katG</b>. Also: InhA overexpression / reduced NADH affinity, efflux pumps, drug inactivation.	L17-18 — slide 29	L17-18 TB isoniazid
-What is DOT and why is it used in TB?	<b>Directly observed treatment</b>: a trained observer watches the patient take the drugs (eDOT = by video). Improves <b>adherence</b> → prevents resistance/treatment failure.	L17-18 — slide 31	L17-18 TB
-Primary reason for failure of anti-TB treatment?	<b>Drug resistance</b> (selected by incomplete/intermittent regimens or monotherapy).	L17-18 — slide 32	L17-18 TB
-2025 WHO preferred regimen approach for MDR/RR-TB?	Short, <b>all-oral 6-month</b> regimens (e.g. BPaLM); 9-month options in selected patients; ~18–20-month regimens only if not eligible.	L17-18 — slide 35	L17-18 TB
-What does BPaLM stand for?	<b>B</b> = bedaquiline, <b>Pa</b> = pretomanid, <b>L</b> = linezolid, <b>M</b> = moxifloxacin; all-oral, 24 weeks, for MDR/RR-TB.	L17-18 — slide 36	L17-18 TB
-Bedaquiline: mechanism?	Quinoline-based; inhibits mycobacterial <b>ATP synthase</b>.	L17-18 — slide 37	L17-18 TB
-Linezolid: class and mechanism?	Oxazolidinone; binds <b>50S</b> subunit → inhibits <b>initiation</b> of protein synthesis.	L17-18 — slide 37	L17-18 TB
-Pretomanid: activation and mechanism?	Activated by mycobacterial nitroreductase <b>Ddn</b>.<br>Replicating bacilli: inhibits <b>mycolic acid</b> synthesis.<br>Non-replicating (anaerobic): <b>respiratory poison</b> via NO release.	L17-18 — slide 38	L17-18 TB
-Latent TB: definition and risk of progression?	Persistent immune response to M. tuberculosis antigens without active disease. ~¼ of world population; <b>5–10%</b> progress (higher if immunocompromised).	L17-18 — slide 39	L17-18 TB latent
-Treatment options for latent TB (WHO)?	• INH + rifapentine — 3 months<br>• Rifampin — 4 months<br>• INH + rifampin — 3 months<br>• INH — 6 or 9 months	L17-18 — slide 40	L17-18 TB latent
-Who SHOULD be tested/treated for latent TB?	People with <b>HIV</b>; <b>children <5 y</b> who are contacts of TB patients; HIV-neg clinical risk groups (<b>anti-TNF</b>, dialysis, pre-transplant).	L17-18 — slide 40	L17-18 TB latent
-Most common / most dangerous Plasmodium species? Key pathology?	<b>P. falciparum</b>: infected RBCs adhere to endothelium → microvascular obstruction → ischemia (brain, kidney, lung, GI); hypoglycemia, lactic acidosis.	L17-18 — slide 45	L17-18 malaria
-Malaria diagnosis?	Plasmodium on <b>peripheral blood smear</b> + rapid diagnostic tests.	L17-18 — slide 45	L17-18 malaria
-Which antimalarial is effective against <b>liver stages</b> (primary and latent) and gametocytes?	<b>Primaquine</b> (also tafenoquine for terminal prophylaxis).	L17-18 — slide 48	L17-18 malaria
-Why can't antimalarial chemoprophylaxis truly prevent infection?	<b>No antimalarial kills sporozoites</b>; prophylaxis prevents symptomatic disease from asexual blood forms.	L17-18 — slide 50	L17-18 malaria
-Ideal properties of a malaria chemoprophylaxis drug?	Relatively <b>non-toxic</b> and <b>long half-life</b>.	L17-18 — slide 50	L17-18 malaria
-Why does malaria treatment require drug combinations?	No single drug is active against all hepatic and intraerythrocytic stages that may coexist.	L17-18 — slide 50	L17-18 malaria
-Antimalarial prophylaxis drugs usable in <b>all areas</b>?	<b>Atovaquone/proguanil</b>, <b>doxycycline</b>, tafenoquine (primary prophylaxis).	L17-18 — slide 51	L17-18 malaria
-Atovaquone: mechanism?	Lipophilic <b>ubiquinone (CoQ) analogue</b> → inhibits mitochondrial <b>electron transport</b> → loss of mitochondrial function.	L17-18 — slide 52	L17-18 malaria
-Proguanil: mechanism?	<b>Prodrug</b> → cycloguanil, a <b>DHFR inhibitor</b> (blocks tetrahydrofolate regeneration). Proguanil itself (not cycloguanil) potentiates atovaquone's collapse of mitochondrial membrane potential.	L17-18 — slide 52	L17-18 malaria
-Chloroquine: mechanism?	Concentrates (~1000×) in the parasite's acidic <b>food vacuole</b> (ion trapping) → interferes with <b>heme detoxification</b>; free heme lyses membranes and generates ROS.	L17-18 — slide 54	L17-18 malaria
-Primaquine: mechanism and essential pre-treatment test?	Acts on <b>exoerythrocytic liver stages</b>; probably metabolites generate <b>H2O2</b>.<br>Screen for <b>G6PD deficiency</b> → risk of <b>hemolysis</b>.	L17-18 — slide 55	L17-18 malaria
-Malaria vaccines recommended by WHO and efficacy?	<b>RTS,S/AS01</b> (2021) and <b>R21/Matrix-M</b> (2023), for children. Partial protection (66–75%), 3 doses + booster.	L17-18 — slide 56	L17-18 malaria
-Quinine: source, use, comparison with chloroquine?	Alkaloid of <b>cinchona bark</b>; blood schizonticide. Less effective and more toxic than chloroquine, but valuable for <b>parenteral treatment of severe drug-resistant P. falciparum</b>.	L17-18 — slide 58	L17-18 malaria
-Artemisinin: key structural feature and mechanism?	<b>Peroxide bridge</b> (endoperoxide) cleaved by reduced <b>heme-iron</b> in the food vacuole → free radicals that alkylate/oxidize parasite macromolecules.	L17-18 — slide 59	L17-18 malaria
-Why is artemisinin not used as monotherapy?	Very short <b>t½ (~1 h)</b> → recrudescence even after 7 days; resistance risk. Hence <b>ACTs</b>.	L17-18 — slide 60	L17-18 malaria
-Rule for choosing an ACT partner drug?	Potent, with a <b>half-life much longer</b> than the artemisinin.	L17-18 — slide 62	L17-18 malaria
-Name the 6 WHO-recommended ACTs.	Artemether–lumefantrine; artesunate–amodiaquine; artesunate–mefloquine; artesunate–sulfadoxine–pyrimethamine; dihydroartemisinin–piperaquine; artesunate–pyronaridine.	L17-18 — slide 62	L17-18 malaria
-Strategies against reduced response to ACT?	Longer ACT course; alternating ACTs; <b>triple ACT</b>; adding a malaria vaccine.	L17-18 — slide 64	L17-18 malaria
-Metronidazole: mechanism?	<b>Prodrug</b>: nitro group reduced only in <b>anaerobic/microaerophilic</b> organisms → free radicals that damage <b>DNA</b>.	L17-18 — slide 66	L17-18 antiprotozoal
-Metronidazole: uses?	Anaerobic bacteria; protozoa — <b>trichomoniasis, giardiasis, amebiasis</b>. Oral (F ~80%), IV, topical.	L17-18 — slide 66	L17-18 antiprotozoal
-Paromomycin: class, PK and use?	<b>Aminoglycoside</b>; orally <b>not absorbed</b> (100% in feces). Intestinal amebiasis and giardiasis (when metronidazole is contraindicated); leishmaniasis.	L17-18 — slide 67	L17-18 antiprotozoal
-Pentamidine: use and why it fails in late-stage disease?	Early-stage <b>T. brucei gambiense</b> (sleeping sickness). Charged, given parenterally, <b>does not cross the BBB</b> → ineffective in late (CNS) stage.	L17-18 — slide 68	L17-18 antiprotozoal
-Why are antifungals often toxic to humans?	Fungi are <b>eukaryotic</b> and share many features with human cells.	L17-18 — slide 76	L17-18 antifungal
-What is the post-antifungal effect (PAFE)?	Persistent growth suppression after exposure above MIC; long PAFE allows longer dosing intervals.	L17-18 — slide 77	L17-18 antifungal
-Polyenes (amphotericin B): mechanism?	Bind <b>ergosterol</b> → form transmembrane pores → electrolyte leakage. Affinity for ergosterol ~100× that for cholesterol.	L17-18 — slide 79	L17-18 antifungal
-Amphotericin B deoxycholate: route and why?	<b>IV slow infusion</b>; insoluble in water and negligible GI absorption.	L17-18 — slide 80	L17-18 antifungal
-Amphotericin B: tissue with highest accumulation? lowest?	Highest: <b>kidney</b> (> liver > spleen > lung…). Lowest: CSF, eye.	L17-18 — slide 80	L17-18 antifungal
-Amphotericin B: main adverse effects?	• Infusion reactions (fever, chills, rigors, hypotension)<br>• <b>Nephrotoxicity</b> (blunted by <b>sodium loading</b>)<br>• Anemia	L17-18 — slide 82	L17-18 antifungal
-Purpose of lipid formulations of amphotericin B (e.g. AmBisome)?	<b>Less toxic</b> than deoxycholate formulation.	L17-18 — slide 82	L17-18 antifungal
-Amphotericin B: current main uses?	Severe mycoses, e.g. <b>cryptococcal meningitis</b>, invasive infection unresponsive to other therapy, immunodepressed patients.	L17-18 — slide 82	L17-18 antifungal
-Azoles: mechanism?	Inhibit fungal CYP450 <b>lanosterol 14α-demethylase</b> (Erg11/Cyp51) → block <b>ergosterol synthesis</b>. <b>Fungistatic</b>. Some cross-reactivity with human CYPs.	L17-18 — slide 83	L17-18 antifungal azoles
-Azole generations: classify ketoconazole, fluconazole, itraconazole, voriconazole, posaconazole.	1st: ketoconazole (also clotrimazole, econazole)<br>2nd: <b>fluconazole</b>, itraconazole<br>3rd: <b>voriconazole</b>, posaconazole (isavuconazole)	L17-18 — slide 84	L17-18 antifungal azoles
-Ketoconazole: why topical only now?	Poor absorption; potent <b>hepatic CYP450 inhibition</b> → ↓ testosterone synthesis, adrenal insufficiency, many drug interactions.	L17-18 — slide 85	L17-18 antifungal azoles
-Fluconazole: pros and cons?	Pros: well tolerated, IV/PO, favorable PK.<br>Cons: <b>fungistatic</b>, narrow spectrum, increasing resistance, drug interactions.	L17-18 — slide 86	L17-18 antifungal azoles
-Mechanisms of azole resistance?	Target enzyme modification, ergosterol pathway changes, <b>efflux pump upregulation</b>, reduced import.	L17-18 — slide 87	L17-18 antifungal azoles
-Which CYPs does fluconazole inhibit? Voriconazole?	Fluconazole: <b>3A4, 2C9, 2C19</b>.<br>Voriconazole: 3A4, 2C19 inhibitor; <b>2C9 inhibitor and substrate</b>.	L17-18 — slide 88	L17-18 antifungal azoles
-Which inducer decreases levels of all four azoles (flu-, vori-, itra-, posaconazole)?	<b>Rifampin</b> (also carbamazepine).	L17-18 — slide 89	L17-18 antifungal azoles
-Echinocandins: mechanism?	Non-competitive inhibition of <b>β-(1,3)-glucan synthesis</b> → cell wall loss → osmotic fragility. Target has <b>no mammalian counterpart</b>; no cross-resistance.	L17-18 — slide 91	L17-18 antifungal
-Echinocandins: examples, route, tolerability?	<b>Caspofungin</b>, micafungin, anidulafungin. <b>Parenteral only</b>. Very well tolerated: infusion reactions, histamine-like symptoms, asymptomatic ↑ transaminases.	L17-18 — slide 92	L17-18 antifungal
-Flucytosine: mechanism and selectivity?	Cytosine analog taken up via a <b>fungal-only permease</b> → converted to <b>5-FU</b> → 5-FdUMP inhibits <b>thymidylate synthase</b> → blocks DNA synthesis.	L17-18 — slide 94	L17-18 antifungal
-Flucytosine: why combined with amphotericin B?	Narrow spectrum and rapid resistance alone; amphotericin damages membrane → <b>↑ flucytosine uptake</b> (synergy). Used for cryptococcosis, candidiasis, aspergillosis.	L17-18 — slide 95	L17-18 antifungal
-Griseofulvin: mechanism?	Disrupts <b>microtubules / mitotic spindle</b> → arrests fungal mitosis. Binds keratin precursor cells making new keratin resistant.	L17-18 — slide 97	L17-18 antifungal
-Griseofulvin: use and notable adverse effect?	Oral, for dermatophyte infections of <b>skin, hair, nails</b> (tineae) when topical fails.<br>Headache, neuritis, GI; <b>chromosomal aberrations in spermatocytes</b> → men need contraception.	L17-18 — slide 97	L17-18 antifungal
-Antifungal resistance: which classes most/least problematic?	Polyene resistance rarely acquired; <b>azoles</b> most problematic; echinocandin resistance increasing; flucytosine monotherapy → rapid resistance. No plasmid/transposon mechanisms in fungi.	L17-18 — slide 99	L17-18 antifungal
+Fluoroquinolones: molecular targets?	<b>DNA gyrase</b> (topoisomerase II) and <b>topoisomerase IV</b>	L17-18 — slide 6	L17-18 quinolones
+Fluoroquinolones: bactericidal or bacteriostatic?	<b>Bactericidal</b>	L17-18 — slide 6	L17-18 quinolones
+Nalidixic acid (1st-generation quinolone): only remaining use?	<b>Uncomplicated urinary tract infections</b>	L17-18 — slide 7	L17-18 quinolones
+Which quinolone generation first covers <b>anaerobes</b>? Example?	<b>4th generation</b>: moxifloxacin	L17-18 — slide 8	L17-18 quinolones
+Patient on ciprofloxacin develops heel pain. Likely adverse effect?	<b>Tendinitis / Achilles tendon rupture</b> (fluoroquinolone signature)	L17-18 — slide 9	L17-18 quinolones signature
+Why are fluoroquinolones avoided in children?	They can damage <b>growing cartilage</b>	L17-18 — slide 9	L17-18 quinolones
+Fluoroquinolones: cardiac adverse effect?	<b>QT prolongation</b>	L17-18 — slide 9	L17-18 quinolones signature
+Fluoroquinolones: neurological adverse effect that may be permanent?	<b>Peripheral neuropathy</b>	L17-18 — slide 9	L17-18 quinolones
+Why do FDA/EMA advise against fluoroquinolones for common infections?	Risk of <b>serious adverse effects outweighs the benefit</b>; keep them for serious infections without alternatives	L17-18 — slide 9	L17-18 quinolones
+True or false? A strain resistant to one fluoroquinolone usually stays sensitive to the others.	<b>FALSE</b>: resistance usually gives <b>cross-resistance to the whole class</b>, and it emerges fast.	L17-18 — slide 10	L17-18 quinolones truefalse
+True or false? Fluoroquinolones can cause <i>C. difficile</i> colitis.	<b>TRUE</b>: listed among their main adverse effects.	L17-18 — slide 9	L17-18 quinolones truefalse
+Rifampicin: molecular target?	Bacterial <b>DNA-dependent RNA polymerase</b>	L17-18 — slide 11	L17-18 rifamycins
+Rifampicin: the one situation where it is given <b>alone</b>?	<b>Prophylaxis for close contacts</b> of meningococcal or <i>H. influenzae</i> type b meningitis	L17-18 — slide 12	L17-18 rifamycins
+True or false? Rifampicin's toxicity comes from inhibiting human RNA polymerase.	<b>FALSE</b>: it has <b>no action on mammalian RNA polymerase</b>.	L17-18 — slide 30	L17-18 rifamycins truefalse
+Fidaxomicin: indication?	<b><i>C. difficile</i> colitis</b>	L17-18 — slide 13	L17-18 fidaxomicin
+Fidaxomicin: key PK feature that suits its use?	<b>Not absorbed orally</b> → stays in the gut at high concentration	L17-18 — slide 13	L17-18 fidaxomicin
+Fidaxomicin: advantage over other C. difficile options (per slide)?	<b>Spares the normal gut microbiota</b>	L17-18 — slide 13	L17-18 fidaxomicin
+Which lipids make the mycobacterial cell wall so impermeable?	<b>Mycolic acids</b> (wall >60% lipid)	L17-18 — slide 19	L17-18 TB
+Where does <i>M. tuberculosis</i> hide from drugs?	<b>Inside host cells</b> (also: slow growth, efflux pumps)	L17-18 — slide 19	L17-18 TB
+TB infection: roughly what % stays latent vs becomes active?	~<b>95% latent</b>, ~<b>5% active</b>	L17-18 — slide 18	L17-18 TB
+Secondary TB: what is it?	TB in a <b>previously sensitized</b> host: reactivation of dormant lesions or reinfection	L17-18 — slide 17	L17-18 TB
+Gold standard for TB drug-susceptibility testing?	<b>Culture-based phenotypic DST</b>	L17-18 — slide 21	L17-18 TB
+First-line drugs for drug-susceptible TB? (mnemonic RIPE)	<b>R</b>ifampicin, <b>I</b>soniazid, <b>P</b>yrazinamide, <b>E</b>thambutol	L17-18 — slide 22	L17-18 TB
+Standard regimen for new drug-susceptible TB?	<b>2 months RIPE</b> (intensive) → <b>4 months rifampicin + isoniazid</b> (continuation)	L17-18 — slide 24	L17-18 TB
+TB intensive phase vs continuation phase: goal of each?	Intensive: <b>bactericidal</b> (many fast-growing bacilli).<br>Continuation: <b>sterilizing</b> (persisters)	L17-18 — slide 24	L17-18 TB
+Why is TB always treated with drug combinations?	Mainly to <b>prevent resistance</b> (also faster, more effective)	L17-18 — slide 24	L17-18 TB
+Main reason TB treatment fails?	<b>Drug resistance</b> (from incomplete regimens or monotherapy)	L17-18 — slide 32	L17-18 TB
+What is DOT in TB and why use it?	<b>Directly observed treatment</b>: someone watches the patient take each dose → better <b>adherence</b>	L17-18 — slide 31	L17-18 TB
+Define MDR-TB.	Resistance to <b>isoniazid + rifampicin</b>	L17-18 — slide 23	L17-18 TB
+Define XDR-TB (as on the slides).	MDR + resistance to a <b>fluoroquinolone</b> + either a second-line injectable or <b>bedaquiline/linezolid</b>	L17-18 — slide 23	L17-18 TB
+Drug-resistant TB: the three Group A drugs?	<b>Fluoroquinolones</b> (levo-/moxifloxacin), <b>bedaquiline</b>, <b>linezolid</b>	L17-18 — slide 22	L17-18 TB
+Drug-resistant TB: Group B drugs?	<b>Clofazimine</b>, <b>cycloserine</b> (or terizidone)	L17-18 — slide 22	L17-18 TB
+Isoniazid: how is it activated?	<b>Prodrug</b> activated by mycobacterial catalase-peroxidase <b>KatG</b>	L17-18 — slide 27	L17-18 isoniazid
+Isoniazid: what synthesis does it block?	<b>Mycolic acid</b> synthesis	L17-18 — slide 27	L17-18 isoniazid
+Most common cause of isoniazid resistance?	Mutations in <b>katG</b>	L17-18 — slide 29	L17-18 isoniazid
+True or false? Isoniazid is bactericidal against resting mycobacteria.	<b>FALSE</b>: bactericidal on <b>dividing</b> bacilli, only <b>bacteriostatic</b> on resting ones.	L17-18 — slide 26	L17-18 isoniazid truefalse
+Patient on isoniazid gets tingling in the feet. Cause and prevention?	<b>Peripheral neuropathy</b> from <b>vitamin B6</b> deficiency → give pyridoxine	L17-18 — slide 27	L17-18 isoniazid signature
+Isoniazid: most serious adverse effect?	<b>Hepatotoxicity</b> (↑ transaminases in 20%, severe in 1–2%)	L17-18 — slide 27	L17-18 isoniazid signature
+Isoniazid: which acetylator phenotype has more toxicity?	<b>Slow acetylators</b> (longer t½)	L17-18 — slide 28	L17-18 isoniazid
+Pyrazinamide: where is it especially active?	Against <b>intracellular</b> <i>M. tuberculosis</i> (bactericidal)	L17-18 — slide 26	L17-18 TB
+Ethambutol: target?	Synthesis of <b>arabinogalactan</b> (cell wall)	L17-18 — slide 26	L17-18 TB
+True or false? Ethambutol is bactericidal.	<b>FALSE</b>: it is <b>bacteriostatic</b>.	L17-18 — slide 26	L17-18 TB truefalse
+Bedaquiline: target?	Mycobacterial <b>ATP synthase</b>	L17-18 — slide 37	L17-18 TB
+Linezolid: target?	<b>50S</b> ribosomal subunit → blocks <b>initiation</b> of protein synthesis	L17-18 — slide 37	L17-18 TB
+Pretomanid: activated by?	Mycobacterial nitroreductase <b>Ddn</b>	L17-18 — slide 38	L17-18 TB
+Pretomanid: action on non-replicating (anaerobic) bacilli?	<b>Respiratory poison</b> via <b>NO release</b> (on replicating ones: blocks mycolic acid synthesis)	L17-18 — slide 38	L17-18 TB
+What does BPaLM stand for, and what is it for?	<b>B</b>edaquiline + <b>Pa</b> (pretomanid) + <b>L</b>inezolid + <b>M</b>oxifloxacin: all-oral <b>6-month</b> regimen for <b>MDR/RR-TB</b>	L17-18 — slide 36	L17-18 TB
+Latent TB: what % progress to active disease?	<b>5–10%</b> (more if immunocompromised)	L17-18 — slide 39	L17-18 TB latent
+Latent TB: who must be tested/treated?	People with <b>HIV</b>, <b>child contacts under 5</b>, patients on <b>anti-TNF</b>, dialysis, pre-transplant	L17-18 — slide 40	L17-18 TB latent
+Latent TB: how long is rifampicin monotherapy?	<b>4 months</b>	L17-18 — slide 40	L17-18 TB latent
+Latent TB: the 3-month regimens?	<b>Isoniazid + rifapentine</b> or <b>isoniazid + rifampicin</b>	L17-18 — slide 40	L17-18 TB latent
+Tuberculosis drugs: which statement is <b>FALSE</b>?<br>A. Isoniazid is a prodrug activated by KatG<br>B. Bedaquiline inhibits ATP synthase<br>C. Ethambutol is bactericidal<br>D. Pyrazinamide is active on intracellular bacilli	<b>C</b>: ethambutol is <b>bacteriostatic</b>.	L17-18 — slide 26	L17-18 TB whichfalse
+<i>P. falciparum</i>: what makes it so dangerous?	Infected RBCs <b>stick to endothelium</b> → microvascular obstruction and ischemia (brain, kidney, lung)	L17-18 — slide 45	L17-18 malaria
+How is malaria diagnosed?	<b>Peripheral blood smear</b> (+ rapid diagnostic tests)	L17-18 — slide 45	L17-18 malaria
+True or false? Chemoprophylaxis prevents malaria by killing sporozoites.	<b>FALSE</b>: <b>no antimalarial kills sporozoites</b>; prophylaxis prevents disease from blood stages.	L17-18 — slide 50	L17-18 malaria truefalse
+Which antimalarial acts on <b>liver stages</b> (incl. latent ones)?	<b>Primaquine</b>	L17-18 — slide 48	L17-18 malaria
+Which antimalarial needs a <b>G6PD test</b> first, and why?	<b>Primaquine</b>: risk of <b>hemolysis</b> in G6PD deficiency	L17-18 — slide 55	L17-18 malaria signature
+Ideal properties of a malaria prophylaxis drug?	<b>Low toxicity</b> and <b>long half-life</b>	L17-18 — slide 50	L17-18 malaria
+Prophylaxis options usable in <b>all</b> malaria areas?	<b>Atovaquone/proguanil</b> and <b>doxycycline</b>	L17-18 — slide 51	L17-18 malaria
+Chloroquine: mechanism?	Concentrates in the parasite's acidic <b>food vacuole</b> → blocks <b>heme detoxification</b> → free heme damages the parasite	L17-18 — slide 54	L17-18 malaria
+Atovaquone: mechanism?	<b>Ubiquinone analogue</b> → blocks mitochondrial <b>electron transport</b>	L17-18 — slide 52	L17-18 malaria
+Proguanil: mechanism?	Prodrug → <b>cycloguanil</b>, a <b>DHFR inhibitor</b>	L17-18 — slide 52	L17-18 malaria
+Artemisinin: key structural feature and how it works?	<b>Endoperoxide bridge</b>, cleaved by <b>heme iron</b> → free radicals that damage the parasite	L17-18 — slide 59	L17-18 malaria
+Why is artemisinin never used alone?	Very short <b>t½ (~1 h)</b> → recrudescence and resistance	L17-18 — slide 60	L17-18 malaria
+ACT: rule for the partner drug?	Potent, with a <b>much longer half-life</b> than the artemisinin	L17-18 — slide 62	L17-18 malaria
+Give one WHO-recommended ACT.	e.g. <b>artemether–lumefantrine</b> (others: artesunate–amodiaquine, dihydroartemisinin–piperaquine…)	L17-18 — slide 62	L17-18 malaria
+Quinine: when is it still valuable?	<b>Parenteral</b> treatment of <b>severe drug-resistant P. falciparum</b>	L17-18 — slide 58	L17-18 malaria
+True or false? Quinine is more effective and less toxic than chloroquine.	<b>FALSE</b>: it is <b>less effective and more toxic</b>.	L17-18 — slide 58	L17-18 malaria truefalse
+WHO-recommended malaria vaccines?	<b>RTS,S/AS01</b> and <b>R21/Matrix-M</b> (children; partial protection)	L17-18 — slide 56	L17-18 malaria
+Metronidazole: mechanism?	Prodrug whose nitro group is reduced <b>only in anaerobes</b> → radicals that <b>damage DNA</b>	L17-18 — slide 66	L17-18 antiprotozoal
+Metronidazole: the 3 protozoal infections it treats?	<b>Trichomoniasis, giardiasis, amebiasis</b>	L17-18 — slide 66	L17-18 antiprotozoal
+Paromomycin: class and why it suits intestinal amebiasis?	<b>Aminoglycoside</b>, <b>not absorbed</b> orally → stays in the gut	L17-18 — slide 67	L17-18 antiprotozoal
+Pentamidine: why useless in late-stage sleeping sickness?	<b>Does not cross the blood–brain barrier</b>	L17-18 — slide 68	L17-18 antiprotozoal
+Why are antifungals often toxic to humans?	Fungi are <b>eukaryotes</b>, like human cells	L17-18 — slide 76	L17-18 antifungal
+Amphotericin B: mechanism?	Binds <b>ergosterol</b> → <b>pores</b> in the fungal membrane → leakage	L17-18 — slide 79	L17-18 amphotericin
+Amphotericin B: why is it selective for fungi?	Much higher affinity for <b>ergosterol</b> than for cholesterol	L17-18 — slide 79	L17-18 amphotericin
+Amphotericin B: dose-limiting toxicity and how to reduce it?	<b>Nephrotoxicity</b>; reduced by <b>sodium loading</b>	L17-18 — slide 82	L17-18 amphotericin signature
+Amphotericin B: reactions during infusion?	<b>Fever, chills, rigors</b>, hypotension	L17-18 — slide 82	L17-18 amphotericin
+Why use lipid formulations of amphotericin B?	<b>Less toxic</b>	L17-18 — slide 82	L17-18 amphotericin
+Amphotericin B: classic indication?	Severe mycoses, e.g. <b>cryptococcal meningitis</b>	L17-18 — slide 82	L17-18 amphotericin
+Amphotericin B: which statement is <b>FALSE</b>?<br>A. Binds ergosterol and forms pores<br>B. Main toxicity is nephrotoxicity<br>C. Well absorbed orally<br>D. Accumulates most in the kidney	<b>C</b>: it is <b>given IV</b>; gut absorption is negligible.	L17-18 — slide 80	L17-18 amphotericin whichfalse
+Azoles: target enzyme?	Fungal CYP450 <b>lanosterol 14α-demethylase</b> → blocks <b>ergosterol</b> synthesis	L17-18 — slide 83	L17-18 azoles
+True or false? Azoles are fungicidal.	<b>FALSE</b>: they are <b>fungistatic</b>.	L17-18 — slide 83	L17-18 azoles truefalse
+Why do azoles cause so many drug interactions?	They also <b>inhibit human CYPs</b> (e.g. 3A4, 2C9, 2C19)	L17-18 — slide 88	L17-18 azoles signature
+Ketoconazole: why is it now topical only?	Strong <b>hepatic CYP inhibition</b> → ↓ testosterone, adrenal insufficiency, many interactions	L17-18 — slide 85	L17-18 azoles
+Fluconazole: main weaknesses?	<b>Fungistatic</b>, narrow spectrum, rising resistance, interactions	L17-18 — slide 86	L17-18 azoles
+Which drug lowers levels of <b>all</b> azoles by enzyme induction?	<b>Rifampin</b> (also carbamazepine)	L17-18 — slide 89	L17-18 azoles
+Voriconazole and posaconazole: which azole generation?	<b>3rd generation</b>	L17-18 — slide 84	L17-18 azoles
+Echinocandins: mechanism?	Inhibit <b>β-(1,3)-glucan synthesis</b> → fungal <b>cell wall</b> loss	L17-18 — slide 91	L17-18 echinocandins
+Why are echinocandins so well tolerated?	Their target has <b>no human counterpart</b>	L17-18 — slide 91	L17-18 echinocandins
+True or false? Caspofungin can be given orally.	<b>FALSE</b>: echinocandins are <b>parenteral only</b>.	L17-18 — slide 92	L17-18 echinocandins truefalse
+Flucytosine: what is it converted to inside fungi?	<b>5-fluorouracil</b> → inhibits <b>thymidylate synthase</b> (DNA synthesis)	L17-18 — slide 94	L17-18 flucytosine
+Flucytosine: why selective for fungi?	It enters via a <b>fungal-only permease</b>	L17-18 — slide 94	L17-18 flucytosine
+Why is flucytosine combined with amphotericin B?	Alone → <b>rapid resistance</b>; amphotericin damages the membrane → <b>↑ flucytosine uptake</b> (synergy)	L17-18 — slide 95	L17-18 flucytosine
+Griseofulvin: mechanism?	Disrupts <b>microtubules</b> → blocks fungal mitosis	L17-18 — slide 97	L17-18 griseofulvin
+Griseofulvin: indication?	<b>Dermatophyte</b> infections of skin, hair, nails when topical therapy fails	L17-18 — slide 97	L17-18 griseofulvin
+Griseofulvin: why must men use contraception?	Risk of <b>chromosomal damage in spermatocytes</b>	L17-18 — slide 97	L17-18 griseofulvin signature
+True or false? Resistance to polyenes is a major clinical problem.	<b>FALSE</b>: polyene resistance is <b>rarely acquired</b>; <b>azole</b> resistance is the main problem.	L17-18 — slide 99	L17-18 antifungal truefalse
+True or false? Isoniazid is a prodrug activated by mycobacterial KatG.	<b>TRUE</b>: KatG activation → blocks mycolic acid synthesis.	L17-18 — slide 27	L17-18 isoniazid truefalse
+True or false? Echinocandins target an enzyme with no human counterpart.	<b>TRUE</b>: β-(1,3)-glucan synthesis exists only in fungi → good tolerability.	L17-18 — slide 91	L17-18 echinocandins truefalse
+True or false? Primaquine acts on the liver stages of Plasmodium.	<b>TRUE</b>: including latent liver forms.	L17-18 — slide 48	L17-18 malaria truefalse
+True or false? Metronidazole is activated only in anaerobic organisms.	<b>TRUE</b>: its nitro group is reduced only under anaerobic conditions.	L17-18 — slide 66	L17-18 antiprotozoal truefalse

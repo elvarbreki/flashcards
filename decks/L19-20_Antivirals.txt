@@ -3,68 +3,86 @@
 #columns:Front	Back	Source	Tags
 #tags column:4
 #deck:Pharmacology L19-20 Antivirals
-Why do antivirals usually have a very narrow spectrum?	Viruses use host machinery and encode few proteins → few specific targets, often unique to each virus.	L19-20 — slide 4	L19-20 general
-Why is resistance common with antivirals? (example)	Error-prone viral polymerases + high replication rate. E.g. HIV reverse transcriptase has <b>no proofreading</b> (~1 error/10,000 bases).	L19-20 — slide 5	L19-20 general
-Two types of antiviral resistance testing?	<b>Genotypic</b> (sequencing for resistance mutations) and <b>phenotypic</b> (in vitro culture). No MIC equivalent for antivirals.	L19-20 — slide 6	L19-20 general
-Nucleoside analogs vs herpes: activation step?	Must be <b>phosphorylated to triphosphate</b>; first step by <b>viral thymidine kinase</b> (~200× affinity vs natural nucleosides) → selectivity. Then chain termination / DNA polymerase inhibition.	L19-20 — slide 11	L19-20 herpes
-Acyclovir: spectrum and key uses?	<b>HSV and VZV</b>; systemic infections in immunocompromised; reduces mortality of HSV encephalitis by 50%.	L19-20 — slide 12	L19-20 herpes
-Valacyclovir vs acyclovir?	Valacyclovir = oral <b>prodrug</b> of acyclovir; bioavailability ~70% vs 10–30%.	L19-20 — slide 12	L19-20 herpes
-Acyclovir: PK features?	Crosses <b>BBB</b>; t½ ~2.5 h → multiple daily doses. Topical, ophthalmic, IV.	L19-20 — slide 12	L19-20 herpes
-Acyclovir: adverse effects and resistance mechanism?	Well tolerated (nausea, diarrhea, rash, headache; rarely renal insufficiency, neurotoxicity).<br>Resistance: mutations in <b>TK</b> and/or <b>DNA polymerase</b>.	L19-20 — slide 12	L19-20 herpes
-Ganciclovir/valganciclovir: drug of choice for? Main toxicity?	<b>CMV</b>. More toxic than acyclovir: <b>bone marrow suppression</b> (neutropenia, anemia), GI.	L19-20 — slide 13	L19-20 herpes
-Valganciclovir vs ganciclovir?	Valganciclovir = oral <b>prodrug</b> with greater bioavailability; ganciclovir is IV or ophthalmic (CMV retinitis).	L19-20 — slide 13	L19-20 herpes
-Foscarnet: mechanism and when used?	<b>Pyrophosphate analog</b>, no activation needed; blocks pyrophosphate-binding site of viral DNA polymerase/RT. IV for <b>acyclovir- or ganciclovir-resistant</b> HSV; CMV retinitis in AIDS.	L19-20 — slide 14	L19-20 herpes
-Fomivirsen: mechanism and status?	<b>Antisense oligonucleotide</b> vs CMV immediate-early proteins (first FDA-approved oligonucleotide). <b>Withdrawn</b> as HAART reduced CMV cases.	L19-20 — slide 15	L19-20 herpes
-Maribavir: mechanism and use?	Inhibits CMV <b>protein kinase</b> → blocks nuclear egress of capsids. Oral; refractory CMV in transplant/immunocompromised.	L19-20 — slide 16	L19-20 herpes
-Letermovir: mechanism and use?	Inhibits CMV <b>DNA terminase complex</b> (DNA processing/packaging). <b>Prophylaxis</b> of CMV in immunocompromised.	L19-20 — slide 16	L19-20 herpes
-Docosanol: mechanism and use?	Blocks <b>fusion</b> of HSV envelope with host membrane (entry). Topical, herpes labialis.	L19-20 — slide 16	L19-20 herpes
-Which influenza drugs are recommended? Classes?	<b>Neuraminidase inhibitors</b> (oseltamivir, zanamivir, peramivir) and <b>baloxavir</b> (endonuclease inhibitor).	L19-20 — slide 20	L19-20 influenza
-When should influenza antivirals be started to be effective?	Ideally within <b>48 h</b> of symptom onset (some mortality benefit up to 4–5 days).	L19-20 — slide 24	L19-20 influenza
-Groups recommended for antiviral treatment of influenza?	Chronic lung disease (e.g. asthma), extreme obesity, <b>pregnant/postpartum</b> (≤2 wk). Consider: children <2, adults ≥65, metabolic disease, immunosuppressed.	L19-20 — slide 20	L19-20 influenza
-Adamantanes (amantadine, rimantadine): mechanism and current status?	Inhibit viral <b>uncoating</b>. <b>Not recommended</b>: >99% of circulating influenza resistant. Amantadine still used in <b>Parkinson's</b>.	L19-20 — slide 22	L19-20 influenza
-Neuraminidase inhibitors: mechanism?	<b>Sialic acid analogs</b>; inhibit neuraminidase → virus stays tethered to cell, <b>release blocked</b>. Active vs influenza A and B.	L19-20 — slide 23	L19-20 influenza
-Oseltamivir vs zanamivir vs peramivir: routes?	Oseltamivir: <b>oral prodrug</b> (F 75%).<br>Zanamivir: <b>inhaled</b> (risk of bronchospasm in lung disease).<br>Peramivir: <b>IV</b> (only IV option).	L19-20 — slide 24	L19-20 influenza
-Baloxavir: mechanism?	<b>Cap-dependent endonuclease inhibitor</b> → blocks viral RNA transcription/replication (A and B). Oral.	L19-20 — slide 25	L19-20 influenza
-Enfuvirtide: mechanism and limitation?	Peptide mimicking <b>gp41</b> → blocks <b>fusion</b>. SC injection twice daily and cost → only when no other options.	L19-20 — slide 29	L19-20 HIV
-Maraviroc: mechanism and limitation?	<b>CCR5 antagonist</b>; ineffective against <b>CXCR4</b>-tropic strains. Combination only.	L19-20 — slide 29	L19-20 HIV
-Fostemsavir vs ibalizumab?	Fostemsavir (oral): <b>attachment inhibitor</b>, binds gp120.<br>Ibalizumab (injected mAb): <b>post-attachment</b>, binds CD4. Both for heavily treated multidrug-resistant HIV.	L19-20 — slide 30	L19-20 HIV
-NRTIs: mechanism?	Phosphorylated to active forms → compete for incorporation into viral DNA → competitive RT inhibition and <b>chain termination</b>.	L19-20 — slide 31	L19-20 HIV
-Nucleoside vs nucleotide RTI: difference? Example of nucleotide?	Nucleotide RTIs are <b>already phosphorylated</b> (monophosphate). Example: <b>tenofovir</b>.	L19-20 — slide 31	L19-20 HIV
-NRTI class toxicity: cause and effects?	Inhibition of mitochondrial <b>DNA polymerase-γ</b> → anemia, granulocytopenia, myopathy, peripheral neuropathy, pancreatitis, rarely <b>lactic acidosis</b> with hepatic steatosis.	L19-20 — slide 32	L19-20 HIV
-Zidovudine (AZT): key facts?	First clinical anti-HIV drug. Activated by <b>host cellular kinases</b> (HIV has no kinase); accumulates in all dividing cells. HIV + prevention of <b>mother-to-child</b> transmission.	L19-20 — slide 33	L19-20 HIV
-Tenofovir: key facts?	Nucleotide analog (needs 2 more phosphates). Low affinity for pol-γ → selective. Used for <b>HIV and chronic hepatitis B</b>. Oral.	L19-20 — slide 33	L19-20 HIV HBV
-NNRTIs: mechanism and activation?	Bind RT at a site <b>near (not in) the active site</b>; <b>no activation needed</b>. E.g. nevirapine, efavirenz, rilpivirine.	L19-20 — slide 34	L19-20 HIV
-Integrase inhibitors (INSTIs): mechanism, features, examples?	Block integration of HIV DNA into host DNA. Very effective, <b>low toxicity</b>. Raltegravir, dolutegravir, bictegravir, cabotegravir.	L19-20 — slide 35	L19-20 HIV
-Protease inhibitors: mechanism?	Competitively inhibit viral protease → blocks <b>maturation</b> of virions after budding.	L19-20 — slide 36	L19-20 HIV
-Protease inhibitors: adverse effects?	Early: nausea, vomiting, diarrhea. Long-term: <b>insulin resistance</b>, <b>lipodystrophy</b>.	L19-20 — slide 36	L19-20 HIV
-Why is low-dose ritonavir (or cobicistat) given with PIs?	<b>PK booster</b>: inhibits <b>CYP3A4</b> → ↓ first-pass + systemic clearance → ↑ bioavailability and t½ of co-drug. Dose too low for anti-HIV effect.	L19-20 — slide 37	L19-20 HIV
-Lenacapavir: class, mechanism, key PK?	First-in-class <b>capsid inhibitor</b>: affects nuclear transport, assembly/release, capsid assembly. <b>Very long t½</b> → SC every 6 months for PrEP.	L19-20 — slide 39	L19-20 HIV
-Goal of ART and what it cannot do?	Suppress replication maximally and durably. <b>Does not eradicate</b> integrated proviral DNA → lifelong therapy.	L19-20 — slide 40	L19-20 HIV ART
-Who should receive ART?	<b>All persons with HIV</b>, regardless of CD4 count.	L19-20 — slide 41	L19-20 HIV ART
-Structure of preferred initial ART regimens?	<b>2 NRTIs</b> (one = emtricitabine or lamivudine) + <b>1 INSTI</b>.	L19-20 — slide 42	L19-20 HIV ART
-How is ART success monitored? Consequences of interruption?	<b>Plasma HIV RNA</b>. Interruption → rebound viremia, worse immune function, ↑ morbidity/mortality, resistance.	L19-20 — slide 43	L19-20 HIV ART
-What is IRIS?	<b>Immune reconstitution inflammatory syndrome</b>: clinical worsening after starting ART (despite viral suppression and ↑ CD4) due to immune reaction to subclinical infections/antigens. Usually self-limited or responds to corticosteroids.	L19-20 — slide 44	L19-20 HIV ART
-Available PrEP options and dosing?	• Emtricitabine/tenofovir: oral daily (or on-demand)<br>• Cabotegravir: IM every 2 months<br>• Lenacapavir: SC every 6 months	L19-20 — slide 46	L19-20 HIV
-Which acute hepatitis B situation warrants antivirals?	<b>Fulminant</b> hepatitis B (NAs ↑ survival; liver transplant best hope). Otherwise supportive care.	L19-20 — slide 50	L19-20 HBV
-Chronic hepatitis B: drug classes and limitation?	<b>Interferons</b> and <b>nucleos(t)ide analogs</b>. Not curative → most patients treated <b>indefinitely</b>.	L19-20 — slide 51	L19-20 HBV
-Interferon-α/β: 3 antiviral functions?	1. Induce antiviral state (mRNA destruction, ↓ translation)<br>2. ↑ <b>MHC class I</b> → CD8 killing<br>3. Activate <b>NK cells</b>	L19-20 — slide 53	L19-20 HBV
-Interferon: PK and why pegylated?	Parenteral only (IM/SC); t½ 2–5 h. Pegylation ↑ t½ → <b>once weekly</b>.	L19-20 — slide 54	L19-20 HBV
-Interferon-α: adverse effects?	Flu-like syndrome, <b>neuropsychiatric</b> (depression, seizures), bone marrow depression, <b>thyroid dysfunction</b>; possible life-threatening autoimmune/ischemic/infectious effects.	L19-20 — slide 54	L19-20 HBV
-HBV nucleos(t)ide analogs: mechanism and best agents?	Inhibit HBV polymerase <b>reverse transcriptase</b> activity. <b>Tenofovir</b> = most potent; <b>entecavir</b> = high potency and <b>high barrier to resistance</b>.	L19-20 — slide 55	L19-20 HBV
-Tenofovir adverse effects (HBV slide)?	Nephropathy, <b>Fanconi syndrome</b>, osteomalacia.	L19-20 — slide 55	L19-20 HBV
-Peg-IFN vs NAs for HBV: advantages of each?	Peg-IFN: <b>finite duration</b>, higher seroconversion, no resistance.<br>NAs: potent, well tolerated, oral (but indefinite, resistance risk).	L19-20 — slide 57	L19-20 HBV
-HCV natural history: spontaneous clearance and chronicity?	~15–45% clear within 6 months; the rest become chronic; 15–30% cirrhosis within 20 years.	L19-20 — slide 58	L19-20 HCV
-Why is there no HCV vaccine?	High <b>genomic variability</b> of HCV.	L19-20 — slide 59	L19-20 HCV
-Acute HCV: when to treat?	Monitor <b>≥6 months</b> for spontaneous clearance; treat if still viremic (same regimens as chronic). Treat immediately if acute liver failure.	L19-20 — slide 59	L19-20 HCV
-Ribavirin: current clinical uses?	Inhaled for <b>RSV bronchiolitis</b> in infants; some viral <b>hemorrhagic fevers</b> (e.g. Lassa). Formerly with interferon for HCV.	L19-20 — slide 61	L19-20 HCV
-Ribavirin: main mechanisms?	Inhibits <b>IMPDH</b> (↓ GTP); <b>lethal mutagenesis</b>; interferes with viral capping; immunomodulation.	L19-20 — slide 61	L19-20 HCV
-HCV DAAs: three target classes and examples?	• <b>NS3/4A protease</b>: glecaprevir, grazoprevir (-previr)<br>• <b>NS5B polymerase</b>: sofosbuvir (-buvir)<br>• <b>NS5A</b>: velpatasvir, pibrentasvir, ledipasvir (-asvir)	L19-20 — slide 63	L19-20 HCV
-What is SVR in HCV treatment?	<b>Sustained virologic response</b>: HCV RNA undetectable ≥<b>12 weeks</b> after end of therapy. DAAs → >90% cure.	L19-20 — slide 62	L19-20 HCV
-Sofosbuvir: structure/type?	<b>Prodrug</b> — 5′-monophosphorylated <b>uridine analog</b> with masked phosphate.	L19-20 — slide 65	L19-20 HCV
-Pangenotypic DAA combinations used in Italy?	<b>Sofosbuvir/velpatasvir</b> (12 wk), <b>glecaprevir/pibrentasvir</b> (8–12 wk), sofosbuvir/velpatasvir/voxilaprevir (12 wk). Grazoprevir/elbasvir only genotypes 1 and 4.	L19-20 — slide 67	L19-20 HCV
-DAAs: most common adverse effects?	Headache, fatigue, nausea, diarrhea (generally well tolerated).	L19-20 — slide 66	L19-20 HCV
-Remdesivir: mechanism?	Prodrug → <b>remdesivir triphosphate</b>, an <b>ATP analog</b> incorporated by viral RdRp → delayed chain termination.	L19-20 — slide 71	L19-20 COVID
-Remdesivir: route and timing?	<b>IV</b>; mild-to-moderate high-risk COVID-19, start within <b>7 days</b> of symptoms.	L19-20 — slide 71	L19-20 COVID
-Nirmatrelvir/ritonavir (Paxlovid): mechanism of each?	Nirmatrelvir: oral <b>main protease (Mpro) inhibitor</b>. Ritonavir: <b>CYP3A PK booster</b>. Start within <b>5 days</b> of symptoms.	L19-20 — slide 72	L19-20 COVID
-Anti-SARS-CoV-2 monoclonal antibodies: target?	<b>Receptor-binding domain of spike</b> → block binding to <b>ACE2</b>.	L19-20 — slide 73	L19-20 COVID
-COVID immunomodulators listed (with targets)?	Baricitinib (<b>JAK</b>), tocilizumab (<b>IL-6</b>), anakinra (<b>IL-1R</b>), vilobelimab (<b>C5a</b>) — for hospitalized patients.	L19-20 — slide 70	L19-20 COVID
+Why do antivirals usually work on only one virus?	Viruses encode few proteins → few targets, often <b>unique to each virus</b>	L19-20 — slide 4	L19-20 general
+Why does HIV become resistant so easily?	Its reverse transcriptase has <b>no proofreading</b> (~1 error per 10,000 bases) + fast replication	L19-20 — slide 5	L19-20 general
+Two types of antiviral resistance testing?	<b>Genotypic</b> (sequencing) and <b>phenotypic</b> (culture)	L19-20 — slide 6	L19-20 general
+Acyclovir: which enzyme performs the first activation step?	<b>Viral thymidine kinase</b> → this is what makes it selective	L19-20 — slide 11	L19-20 herpes
+Acyclovir triphosphate: how does it stop the virus?	Inhibits viral DNA polymerase → <b>chain termination</b>	L19-20 — slide 11	L19-20 herpes
+Acyclovir: which viruses?	<b>HSV and VZV</b>	L19-20 — slide 12	L19-20 herpes
+True or false? Acyclovir is active without any activation step.	<b>FALSE</b>: it must be <b>phosphorylated</b>, first by <b>viral thymidine kinase</b>.	L19-20 — slide 11	L19-20 herpes truefalse
+Valacyclovir vs acyclovir?	<b>Oral prodrug</b> of acyclovir with much better bioavailability (~70% vs 10–30%)	L19-20 — slide 12	L19-20 herpes
+Acyclovir resistance: main mechanism?	Mutations in <b>viral thymidine kinase</b> (or DNA polymerase)	L19-20 — slide 12	L19-20 herpes
+Drug of choice for CMV?	<b>Ganciclovir / valganciclovir</b>	L19-20 — slide 13	L19-20 herpes
+Ganciclovir: signature toxicity?	<b>Bone marrow suppression</b> (neutropenia, anemia)	L19-20 — slide 13	L19-20 herpes signature
+Foscarnet: mechanism?	<b>Pyrophosphate analogue</b> → blocks viral DNA polymerase directly, <b>no activation needed</b>	L19-20 — slide 14	L19-20 herpes
+Why does foscarnet still work on acyclovir-resistant HSV?	It does <b>not need viral thymidine kinase</b> (the usual mutated enzyme)	L19-20 — slide 14	L19-20 herpes
+Letermovir: target and use?	CMV <b>DNA terminase complex</b>; CMV <b>prophylaxis</b> in immunocompromised patients	L19-20 — slide 16	L19-20 herpes
+Maribavir: target and use?	CMV <b>protein kinase</b>; <b>refractory</b> CMV in transplant patients	L19-20 — slide 16	L19-20 herpes
+Docosanol: mechanism and use?	Blocks <b>fusion</b> of HSV with the cell; topical for <b>cold sores</b>	L19-20 — slide 16	L19-20 herpes
+Fomivirsen: what kind of drug was it?	<b>Antisense oligonucleotide</b> against CMV (now withdrawn)	L19-20 — slide 15	L19-20 herpes
+Influenza antivirals: start within how long of symptoms?	Ideally within <b>48 h</b>	L19-20 — slide 24	L19-20 influenza
+Amantadine/rimantadine: mechanism?	Block viral <b>uncoating</b>	L19-20 — slide 22	L19-20 influenza
+Why are adamantanes no longer used for influenza?	<b>>99%</b> of circulating strains are <b>resistant</b>	L19-20 — slide 22	L19-20 influenza
+Amantadine: still used for which non-infectious disease?	<b>Parkinson's disease</b>	L19-20 — slide 22	L19-20 influenza
+Neuraminidase inhibitors: mechanism?	Sialic acid analogues → virus stays stuck to the cell → <b>release blocked</b>	L19-20 — slide 23	L19-20 influenza
+Which neuraminidase inhibitor is oral?	<b>Oseltamivir</b> (prodrug)	L19-20 — slide 24	L19-20 influenza
+Which neuraminidase inhibitor is inhaled, and its caution?	<b>Zanamivir</b>: risk of <b>bronchospasm</b> in lung disease	L19-20 — slide 24	L19-20 influenza signature
+Which neuraminidase inhibitor is IV only?	<b>Peramivir</b>	L19-20 — slide 24	L19-20 influenza
+Baloxavir: mechanism?	<b>Cap-dependent endonuclease</b> inhibitor → blocks viral transcription	L19-20 — slide 25	L19-20 influenza
+True or false? Neuraminidase inhibitors work on influenza A only.	<b>FALSE</b>: active on <b>influenza A and B</b>.	L19-20 — slide 23	L19-20 influenza truefalse
+Enfuvirtide: mechanism?	Mimics <b>gp41</b> → blocks <b>fusion</b>	L19-20 — slide 29	L19-20 HIV
+Maraviroc: mechanism?	<b>CCR5 antagonist</b>	L19-20 — slide 29	L19-20 HIV
+True or false? Maraviroc works on all HIV strains.	<b>FALSE</b>: useless against <b>CXCR4-tropic</b> virus.	L19-20 — slide 29	L19-20 HIV truefalse
+Fostemsavir: mechanism?	<b>Attachment inhibitor</b>: binds <b>gp120</b>	L19-20 — slide 30	L19-20 HIV
+Ibalizumab: mechanism?	Monoclonal antibody binding <b>CD4</b> → blocks entry after attachment	L19-20 — slide 30	L19-20 HIV
+NRTIs: mechanism?	Activated by phosphorylation → incorporated into viral DNA → <b>chain termination</b>	L19-20 — slide 31	L19-20 HIV NRTI
+NRTI class toxicity: underlying cause?	Inhibition of mitochondrial <b>DNA polymerase-γ</b>	L19-20 — slide 32	L19-20 HIV NRTI signature
+NRTIs: rare but most dangerous adverse effect?	<b>Lactic acidosis</b> with hepatic steatosis	L19-20 — slide 32	L19-20 HIV NRTI
+Nucleotide vs nucleoside RT inhibitor: difference? Example?	Nucleotide is <b>already phosphorylated</b> (monophosphate): <b>tenofovir</b>	L19-20 — slide 31	L19-20 HIV NRTI
+Tenofovir: which two infections?	<b>HIV and chronic hepatitis B</b>	L19-20 — slide 33	L19-20 HIV NRTI HBV
+Tenofovir: kidney/bone adverse effects?	<b>Nephropathy, Fanconi syndrome, osteomalacia</b>	L19-20 — slide 55	L19-20 HIV HBV signature
+Zidovudine: special preventive use?	Preventing <b>mother-to-child</b> HIV transmission	L19-20 — slide 33	L19-20 HIV NRTI
+Zidovudine: which enzymes activate it?	<b>Host cell kinases</b> (HIV has no kinase)	L19-20 — slide 33	L19-20 HIV NRTI
+NNRTIs: where do they bind?	RT <b>near (not in) the active site</b>	L19-20 — slide 34	L19-20 HIV
+True or false? NNRTIs need intracellular phosphorylation to work.	<b>FALSE</b>: NNRTIs need <b>no activation</b>; that's NRTIs.	L19-20 — slide 34	L19-20 HIV truefalse
+Integrase inhibitors: mechanism and suffix?	Block integration of viral DNA into host DNA; <b>-tegravir</b> (raltegravir, dolutegravir…)	L19-20 — slide 35	L19-20 HIV
+True or false? Integrase inhibitors are poorly tolerated.	<b>FALSE</b>: they are very effective with <b>low toxicity</b>.	L19-20 — slide 35	L19-20 HIV truefalse
+HIV protease inhibitors: what step do they block?	<b>Maturation</b> of virions after budding	L19-20 — slide 36	L19-20 HIV PI
+Protease inhibitors: long-term metabolic adverse effects?	<b>Insulin resistance</b> and <b>lipodystrophy</b>	L19-20 — slide 36	L19-20 HIV PI signature
+Why is low-dose ritonavir added to other drugs?	<b>Booster</b>: inhibits <b>CYP3A4</b> → ↑ levels of the partner drug	L19-20 — slide 37	L19-20 HIV PI signature
+Lenacapavir: class and dosing?	<b>Capsid inhibitor</b>; very long t½ → SC every <b>6 months</b> for PrEP	L19-20 — slide 39	L19-20 HIV
+Who should get antiretroviral therapy?	<b>Everyone with HIV</b>, whatever the CD4 count	L19-20 — slide 41	L19-20 HIV ART
+Preferred initial ART regimen structure?	<b>2 NRTIs + 1 integrase inhibitor</b>	L19-20 — slide 42	L19-20 HIV ART
+How is ART success monitored?	<b>Plasma HIV RNA</b> (viral load)	L19-20 — slide 43	L19-20 HIV ART
+True or false? Effective ART eventually eradicates HIV.	<b>FALSE</b>: integrated <b>proviral DNA</b> persists → therapy is <b>lifelong</b>.	L19-20 — slide 40	L19-20 HIV ART truefalse
+Patient starts ART, viral load falls, CD4 rises, but they get worse. Name?	<b>IRIS</b>: immune reconstitution inflammatory syndrome	L19-20 — slide 44	L19-20 HIV ART signature
+Injectable PrEP options?	<b>Cabotegravir</b> IM every 2 months; <b>lenacapavir</b> SC every 6 months	L19-20 — slide 46	L19-20 HIV
+Chronic hepatitis B: why is treatment usually indefinite?	Current drugs are <b>not curative</b>	L19-20 — slide 51	L19-20 HBV
+HBV nucleos(t)ide analogues: target?	<b>Reverse transcriptase</b> activity of HBV polymerase	L19-20 — slide 55	L19-20 HBV
+Which HBV drug has the highest barrier to resistance?	<b>Entecavir</b> (tenofovir = most potent)	L19-20 — slide 55	L19-20 HBV
+Peg-interferon vs nucleos(t)ide analogues for HBV: main advantage of Peg-IFN?	<b>Finite duration</b> and <b>no resistance</b>	L19-20 — slide 57	L19-20 HBV
+Why is interferon pegylated?	↑ t½ → <b>once-weekly</b> injection	L19-20 — slide 54	L19-20 HBV
+Interferon-α: typical adverse effects?	<b>Flu-like syndrome</b>, <b>depression</b>, <b>thyroid dysfunction</b>, bone marrow suppression	L19-20 — slide 54	L19-20 HBV signature
+Interferon: how does it help immune killing of infected cells?	↑ <b>MHC class I</b> (CD8 killing) and activates <b>NK cells</b>	L19-20 — slide 53	L19-20 HBV
+Why is there no HCV vaccine?	High <b>genetic variability</b> of HCV	L19-20 — slide 59	L19-20 HCV
+Acute HCV: when do you treat?	Wait <b>≥6 months</b> for spontaneous clearance; treat if still viremic	L19-20 — slide 59	L19-20 HCV
+What is SVR in HCV therapy?	HCV RNA undetectable <b>≥12 weeks after</b> therapy ends (= cure)	L19-20 — slide 62	L19-20 HCV
+HCV drugs ending in <b>-previr</b> target?	<b>NS3/4A protease</b>	L19-20 — slide 63	L19-20 HCV
+HCV drugs ending in <b>-buvir</b> target?	<b>NS5B polymerase</b> (e.g. sofosbuvir)	L19-20 — slide 63	L19-20 HCV
+HCV drugs ending in <b>-asvir</b> target?	<b>NS5A</b> (e.g. velpatasvir)	L19-20 — slide 63	L19-20 HCV
+Sofosbuvir: what kind of molecule?	<b>Prodrug</b> of a uridine nucleotide analogue	L19-20 — slide 65	L19-20 HCV
+Two pangenotypic HCV combinations?	<b>Sofosbuvir/velpatasvir</b>; <b>glecaprevir/pibrentasvir</b>	L19-20 — slide 67	L19-20 HCV
+True or false? Direct-acting antivirals cure more than 90% of HCV patients.	<b>TRUE</b>: SVR >90%.	L19-20 — slide 62	L19-20 HCV truefalse
+Ribavirin: main current uses?	Inhaled for <b>RSV bronchiolitis</b> in infants; some <b>hemorrhagic fevers</b> (e.g. Lassa)	L19-20 — slide 61	L19-20 HCV
+Ribavirin: main mechanism?	Inhibits <b>IMPDH</b> → ↓ GTP (also lethal mutagenesis)	L19-20 — slide 61	L19-20 HCV
+Remdesivir: mechanism?	<b>ATP analogue</b> → incorporated by viral RdRp → <b>delayed chain termination</b>	L19-20 — slide 71	L19-20 COVID
+Remdesivir: route and time window?	<b>IV</b>, within <b>7 days</b> of symptoms	L19-20 — slide 71	L19-20 COVID
+Nirmatrelvir: target?	SARS-CoV-2 <b>main protease (Mpro)</b>	L19-20 — slide 72	L19-20 COVID
+Paxlovid: why so many drug interactions?	Contains <b>ritonavir</b>, a <b>CYP3A</b> inhibitor booster	L19-20 — slide 72	L19-20 COVID signature
+Paxlovid: time window?	Within <b>5 days</b> of symptoms	L19-20 — slide 72	L19-20 COVID
+Anti-SARS-CoV-2 monoclonal antibodies: target?	<b>Receptor-binding domain of spike</b> → blocks ACE2 binding	L19-20 — slide 73	L19-20 COVID
+Tocilizumab (COVID) target? Baricitinib target?	Tocilizumab: <b>IL-6</b> receptor. Baricitinib: <b>JAK</b>	L19-20 — slide 70	L19-20 COVID
+HIV drugs: which statement is <b>FALSE</b>?<br>A. Maraviroc blocks CCR5<br>B. NNRTIs need phosphorylation<br>C. Ritonavir boosts by inhibiting CYP3A4<br>D. Protease inhibitors block virion maturation	<b>B</b>: NNRTIs need <b>no activation</b>.	L19-20 — slide 34	L19-20 HIV whichfalse
+True or false? Foscarnet works without activation by viral thymidine kinase.	<b>TRUE</b>: pyrophosphate analogue acting directly on viral DNA polymerase.	L19-20 — slide 14	L19-20 herpes truefalse
+True or false? Tenofovir is used for both HIV and chronic hepatitis B.	<b>TRUE</b>: it inhibits both reverse transcriptases.	L19-20 — slide 33	L19-20 HIV HBV truefalse
+True or false? Ritonavir is used at low dose to boost other drugs by inhibiting CYP3A4.	<b>TRUE</b>: dose too low for anti-HIV effect.	L19-20 — slide 37	L19-20 HIV PI truefalse
