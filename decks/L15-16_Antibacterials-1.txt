@@ -1,0 +1,120 @@
+#separator:tab
+#html:true
+#columns:Front	Back	Source	Tags
+#tags column:4
+#deck:Pharmacology L15-16 Antibacterials-1
+Sulfonamides: bactericidal or bacteriostatic?	<b>Bacteriostatic</b> (wide spectrum, synthetic)	L15-16 — slide 4	L15-16 sulfonamides
+Sulfonamides: which molecule do they mimic?	<b>PABA</b> (para-aminobenzoic acid)	L15-16 — slide 6	L15-16 sulfonamides
+Sulfonamides: target enzyme?	<b>Dihydropteroate synthase (DHPS)</b>	L15-16 — slide 6	L15-16 sulfonamides
+Why are sulfonamides selective for bacteria?	Human cells <b>can't make folate</b> (no DHPS); they take preformed folate	L15-16 — slide 7	L15-16 sulfonamides
+Which bacteria are NOT affected by sulfonamides?	Bacteria that can use <b>preformed folate</b>	L15-16 — slide 7	L15-16 sulfonamides
+Prontosil: historical importance?	First sulfa drug: a <b>prodrug</b> converted to sulfanilamide	L15-16 — slide 5	L15-16 sulfonamides
+What did the 'Elixir Sulfanilamide' disaster lead to?	1938: FDA required <b>proof of safety</b> before marketing (toxin was diethylene glycol)	L15-16 — slide 5	L15-16 sulfonamides
+Sulfasalazine: indication?	<b>Ulcerative colitis</b>	L15-16 — slide 8	L15-16 sulfonamides
+Sulfadiazine: indication (formulary drug)?	<b>Toxoplasmosis</b> (combination); also topical for <b>burns</b>	L15-16 — slide 8	L15-16 sulfonamides
+Sulfonamides: kidney adverse effect?	<b>Crystalluria</b> (oliguria, anuria)	L15-16 — slide 9	L15-16 sulfonamides signature
+Sulfonamides in G6PD deficiency?	<b>Hemolytic anemia</b>	L15-16 — slide 9	L15-16 sulfonamides signature
+Why avoid sulfonamides in newborns?	<b>Kernicterus</b>	L15-16 — slide 9	L15-16 sulfonamides signature
+Sulfonamides: other notable adverse effects?	<b>Hypersensitivity</b>, agranulocytosis, thrombocytopenia, <b>photosensitivity</b>	L15-16 — slide 9	L15-16 sulfonamides
+True or false? A bacterium resistant to one sulfonamide may still respond to another sulfonamide.	<b>FALSE</b>: resistance to one = <b>resistance to all</b>.	L15-16 — slide 10	L15-16 sulfonamides truefalse
+Sulfonamide resistance that spreads fastest, and why?	Low-affinity <b>DHPS</b> encoded on a <b>transmissible plasmid</b>	L15-16 — slide 10	L15-16 sulfonamides
+Trimethoprim: target enzyme?	<b>Dihydrofolate reductase (DHFR)</b>	L15-16 — slide 11	L15-16 trimethoprim
+Why is trimethoprim selective for bacteria?	~<b>100,000×</b> more drug needed to inhibit human DHFR	L15-16 — slide 11	L15-16 trimethoprim
+Why combine trimethoprim with sulfamethoxazole?	Blocks <b>two steps</b> of the same pathway → <b>synergy</b> + less resistance	L15-16 — slide 12	L15-16 trimethoprim signature
+True or false? Trimethoprim/sulfamethoxazole is bactericidal although each drug alone is bacteriostatic.	<b>TRUE</b>: the combination is bactericidal.	L15-16 — slide 13	L15-16 trimethoprim truefalse
+TMP/SMX: ratio in the tablet and the target ratio in blood?	Tablet <b>1:5</b> (TMP:SMX) → serum ~<b>1:20</b>, the synergistic ratio	L15-16 — slide 13	L15-16 trimethoprim
+TMP/SMX: main indications?	<b>Urinary tract infections</b>, respiratory infections, shigellosis, traveler's diarrhea, prostatitis	L15-16 — slide 13	L15-16 trimethoprim
+Cell wall inhibitors: bactericidal or bacteriostatic?	<b>Bactericidal</b> (all of them)	L15-16 — slide 18	L15-16 cellwall
+Fosfomycin and cycloserine: where do they act?	Block synthesis of <b>peptidoglycan precursors in the cytoplasm</b>	L15-16 — slide 20	L15-16 cellwall
+Fosfomycin: uses?	<b>Urinary tract infections</b>, prostatitis	L15-16 — slide 20	L15-16 cellwall
+Cycloserine: uses?	<b>Tuberculosis</b> (active) and UTI	L15-16 — slide 20	L15-16 cellwall
+Bacitracin: mechanism and route?	Blocks transport of NAG/NAM out of the cytoplasm; <b>topical only</b>	L15-16 — slide 20	L15-16 cellwall
+Vancomycin: binding site?	<b>D-Ala-D-Ala</b> end of peptidoglycan precursors	L15-16 — slide 22	L15-16 vancomycin
+Why don't glycopeptides work on Gram-negatives?	<b>Bulky, polar</b> → can't cross the outer membrane	L15-16 — slide 22	L15-16 vancomycin
+Vancomycin: main resistant pathogen it treats?	<b>MRSA</b> (also penicillin-resistant streptococci)	L15-16 — slide 23	L15-16 vancomycin
+Vancomycin: route for systemic infections vs C. difficile?	Systemic: <b>IV</b> (oral F &lt;10%). <b>C. difficile</b>: <b>oral</b>, stays in the gut	L15-16 — slide 23	L15-16 vancomycin signature
+Vancomycin: dose adjustment needed in?	<b>Renal impairment</b>	L15-16 — slide 23	L15-16 vancomycin
+Fast vancomycin infusion → flushing of face and neck. Name and cause?	<b>Vancomycin flushing (red man) syndrome</b>: histamine release, not true allergy	L15-16 — slide 24	L15-16 vancomycin signature
+How do you prevent red man syndrome?	Infuse slowly, <b>≥60 min</b>	L15-16 — slide 24	L15-16 vancomycin
+When does vancomycin become nephro-/ototoxic?	<b>High doses</b> or with other toxic drugs (e.g. <b>aminoglycosides</b>)	L15-16 — slide 24	L15-16 vancomycin
+Vancomycin resistance mechanism?	D-Ala-D-Ala replaced by <b>D-Ala-D-Lac</b> (or D-Ala-D-Ser)	L15-16 — slide 25	L15-16 vancomycin
+β-lactams: target?	<b>Penicillin-binding proteins (PBPs)</b>: the transpeptidases that cross-link peptidoglycan	L15-16 — slide 27	L15-16 betalactams
+β-lactams: which step of cell wall synthesis?	The <b>last step</b>: peptidoglycan <b>cross-linking</b>	L15-16 — slide 27	L15-16 betalactams
+Four classes of β-lactams?	<b>Penicillins, cephalosporins, carbapenems, monobactams</b>	L15-16 — slide 30	L15-16 betalactams
+Two main mechanisms of penicillin resistance?	<b>β-lactamases</b> and <b>altered PBPs</b>	L15-16 — slide 34	L15-16 penicillins
+MRSA: resistance mechanism?	<b>mecA</b> gene → <b>PBP2a</b> with low affinity for all β-lactams	L15-16 — slide 35	L15-16 penicillins signature
+β-lactamase inhibitors: names and how they work?	<b>Clavulanate</b>, tazobactam, sulbactam, avibactam: bind β-lactamase permanently; no antibacterial effect alone	L15-16 — slide 36	L15-16 penicillins
+Benzylpenicillin (penicillin G): generation and spectrum?	<b>1st generation</b>, natural, <b>narrow</b> spectrum	L15-16 — slide 33	L15-16 penicillins
+Penicillinase-resistant penicillins (2nd gen): examples and use?	<b>Oxacillin, cloxacillin, flucloxacillin</b>: penicillinase-producing <b>staphylococci</b>	L15-16 — slide 37	L15-16 penicillins
+Aminopenicillins: examples and improvement?	<b>Amoxicillin, ampicillin</b>: better <b>Gram-negative</b> coverage	L15-16 — slide 38	L15-16 penicillins
+Why give amoxicillin with clavulanic acid?	Amoxicillin is destroyed by <b>β-lactamase</b>; clavulanate protects it	L15-16 — slide 38	L15-16 penicillins signature
+Amoxicillin vs ampicillin orally?	Amoxicillin: <b>acid-stable</b>, better oral bioavailability	L15-16 — slide 38	L15-16 penicillins
+Which penicillins first cover <i>Pseudomonas</i>?	<b>Carboxypenicillins</b> (4th gen: ticarcillin)	L15-16 — slide 39	L15-16 penicillins
+Piperacillin–tazobactam: use and route?	Serious <b>hospital-acquired</b> multidrug-resistant infections; <b>IV/IM</b> only	L15-16 — slide 40	L15-16 penicillins
+Penicillins: most important adverse reaction type?	<b>Type I (IgE)</b> hypersensitivity: urticaria, angioedema, bronchospasm, anaphylaxis	L15-16 — slide 42-43	L15-16 penicillins signature
+How common is penicillin anaphylaxis?	Rare: serious reactions <b>0.03%</b>, anaphylaxis <b>0.01%</b>	L15-16 — slide 41	L15-16 penicillins
+Patient with syphilis gets fever, chills, myalgia after the first penicillin dose. Name?	<b>Jarisch–Herxheimer reaction</b>	L15-16 — slide 41	L15-16 penicillins signature
+Which penicillin is most often involved in cross-reactivity?	<b>Amoxicillin</b>	L15-16 — slide 43	L15-16 penicillins
+True or false? Penicillin allergy is usually lifelong.	<b>FALSE</b>: ~<b>80%</b> lose IgE sensitivity after 10 years.	L15-16 — slide 44	L15-16 penicillins truefalse
+Why is a wrong 'penicillin allergy' label harmful?	Broad-spectrum alternatives → <b>more resistance</b>, cost, worse therapy	L15-16 — slide 44	L15-16 penicillins
+How do you evaluate a reported penicillin allergy?	<b>History</b> → <b>skin test</b> → if negative, observed <b>oral amoxicillin challenge</b>	L15-16 — slide 45	L15-16 penicillins
+Positive penicillin skin test but penicillin is the only option?	<b>Desensitization</b>	L15-16 — slide 45	L15-16 penicillins
+Cephalosporins: trend from 1st to 3rd generation?	<b>Less Gram-positive</b>, <b>more Gram-negative</b> activity; ↑ β-lactamase resistance	L15-16 — slide 47	L15-16 cephalosporins
+Cefazolin: generation?	<b>1st generation</b> (parenteral)	L15-16 — slide 48	L15-16 cephalosporins
+Ceftriaxone: generation?	<b>3rd generation</b> (parenteral)	L15-16 — slide 48	L15-16 cephalosporins
+Ceftazidime–avibactam: what is avibactam?	A <b>β-lactamase inhibitor</b>	L15-16 — slide 36, 48	L15-16 cephalosporins
+Cefiderocol: category?	<b>Novel cephalosporin</b> (parenteral)	L15-16 — slide 48	L15-16 cephalosporins
+Cefepime: generation?	<b>4th generation</b>	L15-16 — slide 48	L15-16 cephalosporins
+Penicillin–cephalosporin cross-allergy?	Modest with <b>1st generation</b>; negligible with 2nd/3rd	L15-16 — slide 49	L15-16 cephalosporins signature
+Carbapenems: spectrum and role?	<b>Extremely wide</b>; severe and <b>multidrug-resistant hospital</b> infections	L15-16 — slide 51	L15-16 carbapenems
+Meropenem: route?	<b>IV</b> (poor oral absorption)	L15-16 — slide 51	L15-16 carbapenems
+Why is imipenem given with cilastatin?	Cilastatin blocks renal <b>dehydropeptidase</b> that breaks it down	L15-16 — slide 51	L15-16 carbapenems signature
+Carbapenems: rare serious adverse effect?	<b>Seizures</b> (high doses)	L15-16 — slide 51	L15-16 carbapenems
+What bacteria resist carbapenems?	Strains producing <b>carbapenemases</b>	L15-16 — slide 51	L15-16 carbapenems
+Aztreonam: class and spectrum?	<b>Monobactam</b>: <b>aerobic Gram-negatives only</b> (incl. Pseudomonas)	L15-16 — slide 53	L15-16 monobactams
+Which β-lactam can be used in penicillin-allergic patients?	<b>Aztreonam</b>	L15-16 — slide 53	L15-16 monobactams signature
+Daptomycin: mechanism?	Lipopeptide; binds bacterial membrane → rapid <b>depolarization</b> → death	L15-16 — slide 55	L15-16 daptomycin
+Daptomycin: spectrum?	<b>Gram-positive</b> only, incl. <b>MRSA and vancomycin-resistant</b> strains	L15-16 — slide 55	L15-16 daptomycin
+Protein synthesis inhibitors: usually cidal or static? Exception?	Mostly <b>bacteriostatic</b>; <b>aminoglycosides</b> are bactericidal	L15-16 — slide 58	L15-16 protein
+Which protein-synthesis inhibitors bind the <b>30S</b> subunit?	<b>Aminoglycosides</b> and <b>tetracyclines</b>	L15-16 — slide 57	L15-16 protein signature
+Which bind the <b>50S</b> subunit?	<b>Macrolides, chloramphenicol, clindamycin, linezolid</b>	L15-16 — slide 57	L15-16 protein signature
+Name formulary aminoglycosides.	<b>Gentamicin, amikacin, streptomycin</b>	L15-16 — slide 60	L15-16 aminoglycosides
+Aminoglycosides: main spectrum?	<b>Gram-negative aerobes</b>, incl. <i>Pseudomonas</i>	L15-16 — slide 60	L15-16 aminoglycosides
+Aminoglycosides: binding site?	<b>30S</b> subunit, <b>irreversibly</b>	L15-16 — slide 62	L15-16 aminoglycosides
+Why do aminoglycosides keep working after blood levels fall?	<b>Post-antibiotic effect</b>: irreversible ribosome binding	L15-16 — slide 62	L15-16 aminoglycosides
+Why are aminoglycosides synergistic with β-lactams/vancomycin?	Cell wall damage → <b>more aminoglycoside uptake</b>	L15-16 — slide 64	L15-16 aminoglycosides signature
+Aminoglycosides: route?	<b>IV/IM</b> (poorly absorbed orally)	L15-16 — slide 65	L15-16 aminoglycosides
+Why don't IV aminoglycosides treat meningitis or intracellular infections?	<b>Water-soluble</b>: no BBB, fat or cell penetration	L15-16 — slide 65	L15-16 aminoglycosides
+Aminoglycosides: irreversible toxicity?	<b>Ototoxicity</b> (sensorineural hearing loss)	L15-16 — slide 66	L15-16 aminoglycosides signature
+Aminoglycosides: often reversible toxicity?	<b>Nephrotoxicity</b>	L15-16 — slide 66	L15-16 aminoglycosides signature
+Aminoglycosides: neuromuscular adverse effect?	Prolonged <b>neuromuscular blockade</b> (fast infusion, high levels)	L15-16 — slide 66	L15-16 aminoglycosides
+Aminoglycosides: efficacy depends on? Toxicity depends on?	Efficacy: <b>peak/MIC</b> (concentration-dependent). Toxicity: <b>time above threshold</b>	L15-16 — slide 67	L15-16 aminoglycosides
+Why give aminoglycosides once daily?	As effective (high peak) and <b>less toxic</b>	L15-16 — slide 67	L15-16 aminoglycosides signature
+Aminoglycosides: which statement is <b>FALSE</b>?<br>A. Are bactericidal<br>B. Bind the 30S subunit<br>C. Cross the blood–brain barrier well<br>D. Cause ototoxicity	<b>C</b>: they <b>do not</b> cross the BBB.	L15-16 — slide 65	L15-16 aminoglycosides whichfalse
+Tetracyclines: mechanism?	Bind <b>30S reversibly</b> → block aminoacyl-tRNA at the A site (bacteriostatic)	L15-16 — slide 69	L15-16 tetracyclines
+Why do dairy and antacids reduce tetracycline effect?	<b>Ca²⁺, Mg²⁺, Al³⁺, Fe</b> bind it → ↓ absorption	L15-16 — slide 70	L15-16 tetracyclines signature
+Why are tetracyclines avoided in pregnancy and children &lt;8?	Bind <b>calcium</b> in teeth/bone → <b>tooth staining</b>, enamel dysplasia, growth inhibition	L15-16 — slide 71	L15-16 tetracyclines signature
+Tetracyclines: skin adverse effect?	<b>Photosensitivity</b>	L15-16 — slide 71	L15-16 tetracyclines
+Tetracyclines: notable organisms?	<b>Rickettsiae, Chlamydia</b>, spirochetes, H. pylori, Mycoplasma, malaria	L15-16 — slide 70	L15-16 tetracyclines
+Chloramphenicol: mechanism?	Binds <b>50S</b> → blocks peptide bond formation	L15-16 — slide 73	L15-16 chloramphenicol
+Chloramphenicol: why toxic to human bone marrow?	Inhibits <b>mitochondrial (70S) ribosomes</b>; red cell precursors are very sensitive	L15-16 — slide 73	L15-16 chloramphenicol
+Chloramphenicol: most feared idiosyncratic effect?	<b>Aplastic anemia</b>	L15-16 — slide 74	L15-16 chloramphenicol signature
+Gray baby syndrome: drug and cause?	<b>Chloramphenicol</b>: immature neonatal liver can't clear it	L15-16 — slide 74	L15-16 chloramphenicol signature
+Chloramphenicol: current role?	<b>Last-resort</b> alternative (meningitis, typhoid, rickettsia, MDR bacteria)	L15-16 — slide 75	L15-16 chloramphenicol
+Formulary macrolides?	<b>Erythromycin, clarithromycin, azithromycin</b>	L15-16 — slide 77	L15-16 macrolides
+Macrolides: mechanism?	Bind <b>50S</b> reversibly → block <b>translocation</b>	L15-16 — slide 77	L15-16 macrolides
+Macrolides: drug of choice for which infections?	<b><i>Mycoplasma pneumoniae</i>, <i>Legionella</i>, pertussis</b>; diphtheria carriers	L15-16 — slide 78	L15-16 macrolides signature
+Why are macrolides used for community pneumonia?	Cover <b>atypical</b> respiratory pathogens	L15-16 — slide 78	L15-16 macrolides
+Macrolides: cardiac adverse effect?	<b>QT prolongation</b> → ventricular tachycardia	L15-16 — slide 79	L15-16 macrolides signature
+Which macrolide causes most GI upset and cholestatic hepatitis?	<b>Erythromycin</b>	L15-16 — slide 79	L15-16 macrolides
+Clindamycin: main use?	<b>Anaerobic</b> infections: lung abscess, anaerobic lung/pleural infections	L15-16 — slide 81	L15-16 clindamycin
+Clindamycin: signature adverse effect?	<b>Diarrhea / pseudomembranous colitis</b>	L15-16 — slide 81	L15-16 clindamycin signature
+Linezolid: unique mechanism?	Binds 50S → blocks <b>initiation complex</b> formation	L15-16 — slide 82	L15-16 linezolid
+Linezolid: reserved for?	<b>MRSA, VRE</b> and other multidrug-resistant Gram-positives	L15-16 — slide 82	L15-16 linezolid signature
+True or false? Linezolid is a first-line antibiotic for common infections.	<b>FALSE</b>: it is <b>strictly reserved</b> for multidrug-resistant Gram-positives.	L15-16 — slide 82	L15-16 linezolid truefalse
+True or false? Aminoglycosides are bactericidal.	<b>TRUE</b>: the main exception among protein synthesis inhibitors.	L15-16 — slide 58	L15-16 aminoglycosides truefalse
+True or false? Oral vancomycin is used for C. difficile colitis.	<b>TRUE</b>: poor absorption keeps it in the gut.	L15-16 — slide 23	L15-16 vancomycin truefalse
+True or false? Tetracyclines should be taken with milk to protect the stomach.	<b>FALSE</b>: Ca²⁺ in milk <b>blocks absorption</b>.	L15-16 — slide 70	L15-16 tetracyclines truefalse
+True or false? Aztreonam is active against Gram-positive bacteria.	<b>FALSE</b>: only <b>aerobic Gram-negatives</b>.	L15-16 — slide 53	L15-16 monobactams truefalse
+True or false? Vancomycin red man syndrome is a true IgE allergy.	<b>FALSE</b>: it's histamine-mediated, not a true allergy.	L15-16 — slide 24	L15-16 vancomycin truefalse
+True or false? Clavulanic acid has strong antibacterial activity on its own.	<b>FALSE</b>: negligible intrinsic activity; it protects the β-lactam.	L15-16 — slide 36	L15-16 penicillins truefalse
