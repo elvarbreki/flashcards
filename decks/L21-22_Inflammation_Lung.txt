@@ -1,0 +1,131 @@
+#separator:tab
+#html:true
+#columns:Front	Back	Source	Tags
+#tags column:4
+#deck:Pharmacology L21-22 Inflammation and lung pharmacology
+First mediator of the initial inflammatory response?	<b>Histamine</b>: dilates arterioles, ↑ capillary/venule permeability	L21-22 — slide 4	L21-22 mediators
+Bradykinin: inflammatory effects?	↑ <b>capillary permeability</b> and <b>pain</b>	L21-22 — slide 4	L21-22 mediators
+Rate-limiting step in eicosanoid production?	Release of arachidonic acid by <b>phospholipase A2</b>	L21-22 — slide 12	L21-22 eicosanoids
+Main use of H1 vs H2 antagonists?	H1: <b>allergic</b> conditions. H2: <b>peptic ulcer / reflux</b>	L21-22 — slide 6	L21-22 antihistamines
+Why do 1st-generation H1 antihistamines cause drowsiness?	<b>Lipophilic</b> → cross the <b>blood–brain barrier</b>	L21-22 — slide 7	L21-22 antihistamines signature
+Diphenhydramine: why dry mouth and urinary retention?	<b>Anti-muscarinic</b> activity	L21-22 — slide 8	L21-22 antihistamines signature
+1st-generation H1 antihistamines: cardiac risk?	<b>QT prolongation</b> → ventricular arrhythmias	L21-22 — slide 8	L21-22 antihistamines
+1st-generation H1 antihistamines: uses beyond allergy?	<b>Antiemetic</b>, <b>sleep aid</b>, <b>motion sickness</b>	L21-22 — slide 9	L21-22 antihistamines
+Why do 2nd-generation antihistamines cause little sedation?	<b>P-glycoprotein substrates</b> → pumped out of the CNS	L21-22 — slide 10	L21-22 antihistamines
+Name 2nd-generation H1 antihistamines.	<b>Loratadine</b>, <b>cetirizine</b>, desloratadine, fexofenadine	L21-22 — slide 10	L21-22 antihistamines
+True or false? Loratadine has strong anticholinergic activity.	<b>FALSE</b>: 2nd-generation drugs are <b>selective for H1</b>, no anticholinergic activity.	L21-22 — slide 10	L21-22 antihistamines truefalse
+Zileuton: mechanism?	<b>5-lipoxygenase inhibitor</b> (chelates its iron) → ↓ leukotriene synthesis	L21-22 — slide 13	L21-22 leukotrienes
+Zileuton: main limitations?	Low bioavailability, low potency, <b>liver toxicity</b>	L21-22 — slide 13	L21-22 leukotrienes signature
+Montelukast: mechanism?	<b>Leukotriene receptor antagonist</b>	L21-22 — slide 14	L21-22 leukotrienes
+Montelukast: adverse effect that limits its use in allergic rhinitis?	<b>Neuropsychiatric</b> events	L21-22 — slide 14	L21-22 leukotrienes signature
+Antileukotrienes in asthma: main uses?	<b>Add-on</b> when not controlled on ICS; <b>exercise-induced asthma</b> prevention	L21-22 — slide 71	L21-22 leukotrienes
+True or false? Antileukotrienes are useful in COPD.	<b>FALSE</b>: they have <b>no role in COPD</b>.	L21-22 — slide 71	L21-22 leukotrienes truefalse
+COX-1 vs COX-2: expression?	COX-1: <b>constitutive</b> (platelets, gut lining). COX-2: <b>induced</b> by inflammation	L21-22 — slide 16	L21-22 NSAIDs
+Which COX isoform mediates NSAIDs' therapeutic effects?	<b>COX-2</b> inhibition → antipyretic, analgesic, anti-inflammatory	L21-22 — slide 17	L21-22 NSAIDs
+Why do NSAIDs damage the stomach?	They block <b>COX-1</b>, which protects the <b>GI epithelium</b>	L21-22 — slide 16	L21-22 NSAIDs signature
+NSAIDs: three organ systems where adverse effects arise?	<b>GI tract</b>, <b>kidney</b>, <b>cardiovascular</b> system	L21-22 — slide 17	L21-22 NSAIDs
+The only irreversible COX inhibitor in clinical use?	<b>Aspirin</b>	L21-22 — slide 18	L21-22 aspirin
+How does aspirin inactivate COX?	<b>Acetylates a serine</b> near the active site	L21-22 — slide 20	L21-22 aspirin
+Aspirin: plasma half-life vs duration of platelet effect?	t½ only <b>~20 min</b>, but platelet effect lasts <b>~10 days</b> (platelet lifetime)	L21-22 — slide 21	L21-22 aspirin signature
+Low-dose vs high-dose aspirin: COX selectivity?	Low dose: relatively selective for <b>platelet COX-1</b>. High dose: COX-1 + COX-2	L21-22 — slide 21	L21-22 aspirin
+Aspirin in a child with a viral infection: what risk?	<b>Reye's syndrome</b> (liver steatosis + encephalopathy, often fatal)	L21-22 — slide 22	L21-22 aspirin signature
+Aspirin: toxicities unique to it (not all NSAIDs)?	<b>Bleeding</b>, <b>Reye's syndrome</b>, airway hyperreactivity in asthma, <b>ototoxicity</b>	L21-22 — slide 22	L21-22 aspirin
+Aspirin: long-term benefit beyond the heart?	Low dose ↓ incidence of <b>colon cancer</b>	L21-22 — slide 20	L21-22 aspirin
+Why do NSAIDs accumulate at inflamed sites?	They're <b>weak acids</b>; inflamed tissue has <b>lower pH</b>	L21-22 — slide 19	L21-22 NSAIDs
+Ibuprofen: drug class?	<b>Propionic acid</b> derivative (first of its class)	L21-22 — slide 24	L21-22 NSAIDs
+Naproxen: advantage over aspirin?	<b>Fewer GI adverse effects</b>; possibly slightly better analgesia	L21-22 — slide 24	L21-22 NSAIDs
+Indomethacin: potency and main limit?	~<b>20× aspirin</b>; high rate of <b>intolerance</b>	L21-22 — slide 25	L21-22 NSAIDs
+Ketorolac: profile?	<b>Potent analgesic</b>, only moderate anti-inflammatory; rapid onset, short action	L21-22 — slide 25	L21-22 NSAIDs
+Diclofenac: PK features?	Substantial <b>first-pass</b> (F ~50%); accumulates in <b>synovial fluid</b>	L21-22 — slide 25	L21-22 NSAIDs
+Piroxicam: main advantage?	Long t½ (~50 h) → <b>once-daily</b> dosing	L21-22 — slide 26	L21-22 NSAIDs
+Why were coxibs developed?	Same efficacy as NSAIDs with <b>better GI tolerability</b>	L21-22 — slide 27	L21-22 coxibs
+Why were many coxibs withdrawn?	↑ <b>thrombosis</b>: myocardial infarction and stroke	L21-22 — slide 27	L21-22 coxibs signature
+True or false? Coxibs are more effective than traditional NSAIDs.	<b>FALSE</b>: <b>none</b> has shown superior efficacy.	L21-22 — slide 27	L21-22 coxibs truefalse
+Celecoxib: indications?	Osteoarthritis, rheumatoid arthritis, ankylosing spondylitis, migraine	L21-22 — slide 27	L21-22 coxibs
+Nimesulide: signature risk and limit?	<b>Hepatotoxicity</b> (fulminant liver failure) → max <b>&lt;15 days</b>	L21-22 — slide 28	L21-22 NSAIDs signature
+Acetaminophen vs aspirin: effects?	Similar <b>analgesic and antipyretic</b>, but only <b>weak anti-inflammatory</b>	L21-22 — slide 29	L21-22 acetaminophen
+Acetaminophen: GI effects?	<b>None</b> (lacks GI toxicity)	L21-22 — slide 29	L21-22 acetaminophen
+Analgesic preferred over aspirin in children?	<b>Acetaminophen</b>	L21-22 — slide 30	L21-22 acetaminophen
+Acetaminophen overdose: most serious effect?	Potentially fatal <b>hepatic necrosis</b>	L21-22 — slide 30	L21-22 acetaminophen signature
+Acetaminophen: toxic metabolite?	<b>NAPQI</b> (formed by CYP)	L21-22 — slide 31	L21-22 acetaminophen signature
+Why does NAPQI build up in overdose?	<b>Glucuronide/sulfate</b> conjugation saturates and <b>glutathione</b> runs out	L21-22 — slide 31	L21-22 acetaminophen
+Antidote for acetaminophen overdose and how it works?	<b>N-acetylcysteine</b>: replenishes <b>glutathione</b>, detoxifies NAPQI	L21-22 — slide 31	L21-22 acetaminophen signature
+Acetaminophen overdose: when does severe liver toxicity appear?	<b>72–96 h</b> after ingestion (patient may look well at 24–72 h)	L21-22 — slide 30	L21-22 acetaminophen
+Acetaminophen: which statement is <b>FALSE</b>?<br>A. Has strong anti-inflammatory effects<br>B. Is toxic via NAPQI in overdose<br>C. Overdose is treated with N-acetylcysteine<br>D. Lacks GI toxicity	<b>A</b>: its anti-inflammatory effect is <b>weak</b>.	L21-22 — slide 29	L21-22 acetaminophen whichfalse
+Name TNF-α blocking agents.	<b>Etanercept, infliximab, adalimumab</b>, golimumab, certolizumab	L21-22 — slide 33	L21-22 cytokines
+Etanercept: what kind of molecule?	<b>Fusion protein</b>: TNF receptor domain + human IgG	L21-22 — slide 33	L21-22 cytokines
+TNF-α inhibitors: signature risk?	<b>Serious infections</b> (latent TB screening: see L17-18 slide 40)	L21-22 — slide 33	L21-22 cytokines signature
+Name IL-1 inhibitors.	<b>Anakinra</b>, canakinumab, rilonacept	L21-22 — slide 34	L21-22 cytokines
+Glucocorticoids: anti-inflammatory gene effects?	↓ cytokines (IL-2, TNF-α), ↓ <b>PLA2, COX-2</b>, iNOS, ↓ adhesion molecules, block mast cells	L21-22 — slide 37	L21-22 glucocorticoids
+Cortisone vs cortisol: which is active?	<b>Cortisol</b> (11-OH). Cortisone is an inactive <b>prodrug</b> activated in the liver	L21-22 — slide 38	L21-22 glucocorticoids
+Which enzyme activates cortisone to cortisol in the liver?	<b>11β-HSD1</b>	L21-22 — slide 39	L21-22 glucocorticoids
+Why must topical steroids already be active?	Skin lacks <b>11β-HSD1</b>	L21-22 — slide 42	L21-22 glucocorticoids
+Which corticosteroid has the strongest mineralocorticoid effect, and its use?	<b>Fludrocortisone</b>: <b>Addison's disease</b>	L21-22 — slide 41	L21-22 glucocorticoids signature
+Which glucocorticoids are long-acting with no mineralocorticoid effect?	<b>Dexamethasone</b> and <b>betamethasone</b>	L21-22 — slide 41	L21-22 glucocorticoids
+Why give glucocorticoids in the morning?	To <b>minimize disturbance</b> of the physiological <b>circadian rhythm</b> of endogenous glucocorticoids	L21-22 — slide 42	L21-22 glucocorticoids
+Glucocorticoid dosing rule?	<b>Lowest effective dose for the shortest time</b>	L21-22 — slide 43	L21-22 glucocorticoids
+Glucocorticoids: long-term signature adverse effect?	<b>Iatrogenic Cushing syndrome</b>	L21-22 — slide 44	L21-22 glucocorticoids signature
+Glucocorticoids: what to monitor in long-term therapy?	<b>Glucose</b>, BP/edema/Na⁺, <b>K⁺</b>, peptic ulcer, <b>osteoporosis</b>, hidden infections, glaucoma	L21-22 — slide 44	L21-22 glucocorticoids
+Why must chronic glucocorticoids be tapered?	<b>HPA axis suppression</b> → adrenal insufficiency if stopped suddenly	L21-22 — slide 45	L21-22 glucocorticoids signature
+How long can HPA axis recovery take?	Up to <b>1 year</b>	L21-22 — slide 45	L21-22 glucocorticoids
+True or false? Glucocorticoids cure the underlying inflammatory disease.	<b>FALSE</b>: they only <b>limit the effects</b> of inflammation.	L21-22 — slide 43	L21-22 glucocorticoids truefalse
+Preferred route for asthma/COPD drugs?	<b>Inhalation</b>	L21-22 — slide 48	L21-22 lung
+Oral vs inhaled dose for the same effect?	Oral is about <b>20×</b> higher	L21-22 — slide 48	L21-22 lung
+How much of a metered-dose inhaler dose reaches the lower airways?	Only <b>10–20%</b>	L21-22 — slide 49	L21-22 lung
+β2 agonists: mechanism?	β2 → <b>Gs → adenylyl cyclase → ↑ cAMP → PKA</b> → bronchial smooth muscle relaxation	L21-22 — slide 56	L21-22 beta2
+Albuterol (salbutamol): class and duration?	<b>SABA</b>, ~3–4 h	L21-22 — slide 57	L21-22 beta2
+How should SABAs be used in mild asthma?	<b>As needed</b> for symptoms, not regularly	L21-22 — slide 57	L21-22 beta2
+Name LABAs.	<b>Salmeterol</b> (partial agonist), <b>formoterol</b>, vilanterol, indacaterol	L21-22 — slide 57	L21-22 beta2
+Why must LABAs always be combined with an inhaled steroid in asthma?	Alone they don't treat inflammation → ↑ risk of <b>life-threatening exacerbations</b>	L21-22 — slide 57	L21-22 beta2 signature
+True or false? LABA monotherapy is appropriate for persistent asthma.	<b>FALSE</b>: always combine with an <b>inhaled corticosteroid</b> in asthma.	L21-22 — slide 57	L21-22 beta2 truefalse
+β2 agonists: adverse effects and why?	<b>Tremor</b>, tachycardia, metabolic effects: extrapulmonary β receptors (mostly oral/IV)	L21-22 — slide 58	L21-22 beta2 signature
+β2 agonists: effect of continuous use?	<b>Tolerance</b> (receptor downregulation)	L21-22 — slide 58	L21-22 beta2
+Theophylline: drug class?	<b>Methylxanthine</b> (like caffeine)	L21-22 — slide 59	L21-22 methylxanthines
+Theophylline: current role?	<b>Add-on</b> in severe asthma/COPD; cheap, used in low-income countries	L21-22 — slide 59	L21-22 methylxanthines
+Inhaled antimuscarinics: effects?	<b>Bronchodilation</b> and ↓ mucus secretion	L21-22 — slide 60	L21-22 antimuscarinics
+Ipratropium: class and duration?	<b>SAMA</b>, ~6–8 h	L21-22 — slide 62	L21-22 antimuscarinics
+Tiotropium: class and duration?	<b>LAMA</b>, 12–24 h	L21-22 — slide 62	L21-22 antimuscarinics
+Bronchodilator of choice in COPD?	<b>LAMA</b> (e.g. tiotropium)	L21-22 — slide 62	L21-22 antimuscarinics signature
+Why do antimuscarinics work better in COPD than asthma?	They block the increased <b>vagal tone</b> in COPD	L21-22 — slide 61	L21-22 antimuscarinics
+True or false? Antimuscarinics block the bronchoconstriction caused by histamine and leukotrienes.	<b>FALSE</b>: they block only <b>acetylcholine</b>.	L21-22 — slide 60	L21-22 antimuscarinics truefalse
+Why combine β2 agonists with antimuscarinics?	<b>Additive</b> bronchodilation (e.g. LABA/LAMA inhalers in COPD)	L21-22 — slide 65	L21-22 lung
+First-line therapy for all asthma patients?	<b>Inhaled corticosteroids</b>	L21-22 — slide 64	L21-22 ICS signature
+True or false? Inhaled corticosteroids are as effective in COPD as in asthma.	<b>FALSE</b>: much <b>less effective</b> in COPD; only for severe disease.	L21-22 — slide 64	L21-22 ICS truefalse
+Ciclesonide: special feature?	<b>Prodrug</b> activated by esterases in the airways	L21-22 — slide 64	L21-22 ICS
+Omalizumab: target?	<b>IgE</b>: blocks its binding to receptors on mast cells	L21-22 — slide 68	L21-22 biologics
+Omalizumab: who gets it?	<b>Very severe</b> asthma not controlled even on oral steroids (high cost)	L21-22 — slide 68	L21-22 biologics
+Mepolizumab: target?	<b>IL-5</b>	L21-22 — slide 67	L21-22 biologics
+Dupilumab: target?	<b>IL-4 receptor α</b>	L21-22 — slide 67	L21-22 biologics
+Roflumilast: mechanism, use, adverse effects?	<b>PDE4 inhibitor</b> (↑ cAMP); oral in <b>severe COPD</b>; diarrhea, headache, nausea	L21-22 — slide 70	L21-22 lung
+N-acetylcysteine as a mucolytic: mechanism?	Breaks <b>disulfide bonds</b> of mucus proteins	L21-22 — slide 73	L21-22 mucoactive
+Name drug classes that act as mucoregulators.	<b>Corticosteroids</b>, <b>macrolides</b>, <b>anticholinergics</b>	L21-22 — slide 74	L21-22 mucoactive
+First step before giving a cough suppressant?	Find and <b>treat the cause</b> (e.g. asthma → ICS, ACEi cough → stop ACEi, reflux → PPI)	L21-22 — slide 77	L21-22 antitussives
+Dextromethorphan: mechanism and concern?	Central <b>NMDA antagonist</b>; poorly effective, <b>abuse potential</b>	L21-22 — slide 78	L21-22 antitussives
+Codeine as antitussive: evidence and adverse effects?	<b>Little evidence</b> of efficacy; sedation, constipation	L21-22 — slide 78	L21-22 antitussives
+CFTR potentiators: what do they do?	↑ the <b>open probability</b> of the CFTR channel at the membrane	L21-22 — slide 81	L21-22 CFTR
+CFTR correctors: what do they do?	Restore <b>folding and trafficking</b> of mutant CFTR to the membrane	L21-22 — slide 81	L21-22 CFTR
+Which CFTR modulator is a potentiator?	<b>Ivacaftor</b>	L21-22 — slide 81	L21-22 CFTR signature
+Which CFTR modulators are correctors?	<b>Lumacaftor, tezacaftor, elexacaftor</b>	L21-22 — slide 81	L21-22 CFTR
+Most frequent CF mutation, and what defect?	<b>F508del</b>: class II, <b>protein trafficking</b> defect	L21-22 — slide 82	L21-22 CFTR
+Why combine potentiators and correctors?	For mutations where one drug <b>doesn't fully restore</b> CFTR function	L21-22 — slide 83	L21-22 CFTR
+True or false? CFTR modulators work in all cystic fibrosis patients.	<b>FALSE</b>: they work only in patients with <b>specific CFTR mutations</b>.	L21-22 — slide 82	L21-22 CFTR truefalse
+CFTR modulators: drug interaction concern?	Metabolized by <b>CYP3A</b> → avoid strong CYP3A inducers	L21-22 — slide 84	L21-22 CFTR
+CFTR modulators: notable adverse effects?	Headache, diarrhea, <b>↑ transaminases</b>, rash, <b>cataract</b>	L21-22 — slide 84	L21-22 CFTR
+CFTR modulators: which statement is <b>FALSE</b>?<br>A. Ivacaftor is a potentiator<br>B. Lumacaftor is a corrector<br>C. They work regardless of the CFTR mutation<br>D. They are taken orally	<b>C</b>: they work only for <b>specific mutations</b>.	L21-22 — slide 82-83	L21-22 CFTR whichfalse
+True or false? Low-dose aspirin is relatively selective for platelet COX-1.	<b>TRUE</b>: high doses block COX-1 and COX-2.	L21-22 — slide 21	L21-22 aspirin truefalse
+True or false? Acetaminophen is preferred over aspirin in children.	<b>TRUE</b>: avoids Reye's syndrome; well tolerated.	L21-22 — slide 30	L21-22 acetaminophen truefalse
+True or false? LAMAs are the bronchodilators of choice in COPD.	<b>TRUE</b>: e.g. tiotropium.	L21-22 — slide 62	L21-22 antimuscarinics truefalse
+True or false? Dexamethasone has negligible mineralocorticoid activity.	<b>TRUE</b>: mineralocorticoid potency 0 on the slide table.	L21-22 — slide 41	L21-22 glucocorticoids truefalse
+Which enzyme inactivates cortisol to cortisone outside the liver?	<b>11β-HSD2</b>	L21-22 — slide 39	L21-22 glucocorticoids
+Synthetic glucocorticoids: effect of higher lipophilicity?	<b>Longer half-life</b>	L21-22 — slide 40	L21-22 glucocorticoids
+Synthetic glucocorticoids: effect of lower affinity for 11β-HSD2?	<b>Longer plasma half-life</b>	L21-22 — slide 40	L21-22 glucocorticoids
+Duration class: hydrocortisone, prednisolone, dexamethasone?	Hydrocortisone: <b>short</b> (8–12 h) · Prednisolone: <b>intermediate</b> (12–36 h) · Dexamethasone: <b>long</b> (24–72 h)	L21-22 — slide 41	L21-22 glucocorticoids
+Local corticosteroid delivery (e.g. inhaled): which PK property is chosen?	<b>Low oral bioavailability</b>	L21-22 — slide 42	L21-22 glucocorticoids
+What is a depot corticosteroid preparation?	Drug <b>released very slowly</b> → less frequent administration	L21-22 — slide 42	L21-22 glucocorticoids
+'Physiological' glucocorticoid doses: use and goal?	<b>Replacement therapy</b> (oral hydrocortisone), lifelong → <b>smallest effective dose</b>	L21-22 — slide 43	L21-22 glucocorticoids
+'Pharmacological' glucocorticoid doses: uses?	<b>Anti-inflammatory</b> therapy, <b>immunosuppression</b>, cancer treatment	L21-22 — slide 43	L21-22 glucocorticoids
+Why are synthetic analogues preferred over natural steroids for anti-inflammatory use?	<b>Negligible mineralocorticoid</b> activity	L21-22 — slide 43	L21-22 glucocorticoids
+Glucocorticoids: short-term adverse effects?	<b>Weight gain</b>, mood changes (<b>hypomania</b>), glucose intolerance, <b>delayed wound healing</b>, dermatitis	L21-22 — slide 44	L21-22 glucocorticoids
+Conditions needing caution with glucocorticoids?	Hypertension/heart disease, <b>diabetes</b>, <b>peptic ulcer</b>, infections (<b>varicella, TB</b>), psychoses, <b>osteoporosis</b>, glaucoma	L21-22 — slide 44	L21-22 glucocorticoids
+Stopping glucocorticoids too fast: what happens and when is it worst?	<b>Hypocortisolism</b>, especially during <b>intercurrent illness or stress</b>	L21-22 — slide 45	L21-22 glucocorticoids
+True or false? The risk of HPA-axis suppression can be predicted from the steroid's dose and duration.	<b>FALSE</b>: it <b>can't be predicted</b>: it also depends on each patient's drug metabolism.	L21-22 — slide 45	L21-22 glucocorticoids truefalse
