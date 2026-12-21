@@ -1,0 +1,105 @@
+#separator:tab
+#html:true
+#columns:Front	Back	Source	Tags
+#tags column:4
+#deck:Pharmacology ANS-1 Synapses, cholinergic drugs, botulinum
+Three types of synapses covered?	<b>Central (CNS)</b>, <b>peripheral autonomic</b>, <b>neuromuscular junction</b>	ANS-1 — slide 1, 4	ANS-1 synapses
+CNS synapse: where is transmitter released?	At <b>active zones</b> of the presynaptic bouton	ANS-1 — slide 6	ANS-1 synapses
+CNS synapse: type of transmission and cleft width?	<b>Point-to-point</b>; cleft <b>20–40 nm</b>	ANS-1 — slide 6	ANS-1 synapses signature
+Autonomic synapse between neuron and effector organ: name?	<b>Neuroeffector junction</b>	ANS-1 — slide 5	ANS-1 synapses
+Neuroeffector junction: where is transmitter released?	From <b>varicosities</b>: swellings along the axon	ANS-1 — slide 5	ANS-1 synapses
+Neuroeffector junction: type of transmission and cleft width?	<b>Volume transmission</b>; variable 'cleft' <b>20–200 nm</b>	ANS-1 — slide 6	ANS-1 synapses signature
+True or false? Neuroeffector junctions have clustered vesicles and active zones like CNS synapses.	<b>FALSE</b>: they <b>lack vesicle clustering and active zones</b>.	ANS-1 — slide 6	ANS-1 synapses truefalse
+Motor unit: definition?	All the muscle fibers innervated by <b>one motor neuron</b>	ANS-1 — slide 7	ANS-1 NMJ
+Preganglionic vs postganglionic autonomic neurons: myelinated?	Preganglionic: <b>myelinated</b>. Postganglionic: <b>unmyelinated</b>	ANS-1 — slide 3	ANS-1 ANS
+Parasympathetic: where are the preganglionic cell bodies?	<b>Brainstem</b> or <b>sacral</b> spinal cord	ANS-1 — slide 2	ANS-1 ANS
+Parasympathetic: where are the ganglia?	<b>Near the target organ</b>	ANS-1 — slide 2	ANS-1 ANS
+Sympathetic: where are the postganglionic cell bodies?	In a sympathetic ganglion <b>next to the spinal cord</b>	ANS-1 — slide 2	ANS-1 ANS
+Neurotransmitter at autonomic ganglia (both divisions)?	<b>Acetylcholine</b>	ANS-1 — slide 2	ANS-1 ANS
+Postganglionic neurotransmitter: parasympathetic vs sympathetic?	Parasympathetic: <b>acetylcholine</b>. Sympathetic: <b>norepinephrine</b>	ANS-1 — slide 2	ANS-1 ANS signature
+Which sympathetic target receives acetylcholine instead of norepinephrine?	<b>Sweat glands</b> (muscarinic receptors)	ANS-1 — slide 39	ANS-1 ANS signature
+Parasympathetic vs sympathetic: overall function?	Parasympathetic: <b>rest and digest</b>. Sympathetic: <b>fight or flight</b>	ANS-1 — slide 2	ANS-1 ANS
+True or false? In the sympathetic system, the ganglionic neurotransmitter is acetylcholine.	<b>TRUE</b>: norepinephrine is released by the postganglionic neuron.	ANS-1 — slide 2	ANS-1 ANS truefalse
+Myasthenia gravis: autoantibody target?	Muscle <b>nicotinic ACh receptor</b>	ANS-1 — slide 8	ANS-1 NMJ signature
+Lambert–Eaton syndrome: autoantibody target?	Presynaptic <b>P/Q-type voltage-gated Ca²⁺ channels</b> at the NMJ	ANS-1 — slide 8	ANS-1 NMJ signature
+Congenital myasthenic syndromes: cause?	Inherited <b>mutations</b> in proteins essential for neuromuscular transmission	ANS-1 — slide 8	ANS-1 NMJ
+Spinal muscular atrophy: cause?	Insufficient <b>SMN protein</b> → loss of lower motor neurons (autosomal recessive)	ANS-1 — slide 8	ANS-1 NMJ
+ALS at the NMJ: pattern?	Starts with <b>denervation of muscle endplates</b>, then <b>'dying back'</b>	ANS-1 — slide 8	ANS-1 NMJ
+Peripheral glia: embryological origin?	Almost all from the <b>neural crest</b>	ANS-1 — slide 10	ANS-1 NMJ
+Enzyme that synthesizes acetylcholine?	<b>Choline acetyltransferase</b> (acetyl-CoA + choline)	ANS-1 — slide 12	ANS-1 cholinergic
+How is ACh's action ended?	Rapid breakdown <b>in the synaptic cleft</b> by <b>acetylcholinesterase</b>	ANS-1 — slide 12	ANS-1 cholinergic signature
+Acetylcholinesterase products, and which is recycled?	Acetate + <b>choline</b>; choline is taken back into the terminal to make ACh	ANS-1 — slide 12	ANS-1 cholinergic
+Nicotinic receptors: structure?	<b>Pentameric ligand-gated ion channels</b>	ANS-1 — slide 13	ANS-1 receptors
+Muscarinic receptors: structure?	<b>Seven-transmembrane, G-protein-coupled</b>	ANS-1 — slide 13	ANS-1 receptors
+Drugs specific for nicotinic receptors are regarded as?	<b>Neuromuscular</b> or <b>ganglionic</b> agents	ANS-1 — slide 13	ANS-1 receptors
+True or false? Muscarinic and antimuscarinic drugs strongly affect skeletal muscle.	<b>FALSE</b>: they generally have <b>no influence on skeletal muscle or ganglia</b>.	ANS-1 — slide 13	ANS-1 receptors truefalse
+Which muscarinic subtype dominates in the heart?	<b>M2</b>	ANS-1 — slide 14	ANS-1 receptors signature
+Which muscarinic subtype dominates in glands?	<b>M3</b>	ANS-1 — slide 14	ANS-1 receptors
+Where are M1 receptors?	<b>Brain</b>, autonomic ganglia, presynaptic endings	ANS-1 — slide 14	ANS-1 receptors
+Where are M4 and M5 receptors?	Mostly in the <b>CNS</b>	ANS-1 — slide 14	ANS-1 receptors
+M2 autoreceptors: effect and mechanism?	<b>Suppress ACh release</b> by inhibiting voltage-gated Ca²⁺ channels	ANS-1 — slide 14	ANS-1 receptors
+Direct vs indirect cholinergic drugs?	Direct: <b>bind and activate</b> muscarinic receptors. Indirect: <b>↑ ACh availability</b> (AChE inhibitors)	ANS-1 — slide 15	ANS-1 cholinergic
+Why do indirect cholinomimetics have broader effects?	ACh acts on <b>all</b> cholinergic receptors, incl. skeletal muscle and brain	ANS-1 — slide 18	ANS-1 cholinergic
+Name direct-acting cholinergic agonists (summary slide).	Acetylcholine, <b>pilocarpine</b>, <b>bethanechol</b>, methacholine, carbachol	ANS-1 — slide 21	ANS-1 cholinomimetics
+Pilocarpine: use and how it works?	<b>Glaucoma</b>: contracts the ciliary muscle → opens the <b>trabecular meshwork</b> → aqueous humor drains → ↓ intraocular pressure	ANS-1 — slide 16	ANS-1 cholinomimetics signature
+Pilocarpine: effect on the pupil, and receptor?	<b>Miosis</b> via <b>M3</b> on the iris sphincter	ANS-1 — slide 16	ANS-1 cholinomimetics
+Bethanechol: main use?	<b>Urinary retention</b> after general anesthesia or from diabetic neuropathy; GI atony	ANS-1 — slide 16	ANS-1 cholinomimetics signature
+Why does bethanechol act for a long time?	<b>Not hydrolyzed by cholinesterase</b>	ANS-1 — slide 16	ANS-1 cholinomimetics
+Cholinergic crisis: name and features?	<b>SLUDGE</b>: Salivation, Lacrimation, Urination, Defecation, GI distress, Emesis	ANS-1 — slide 17	ANS-1 cholinomimetics signature
+Cholinergic drugs: avoid in which patients?	<b>Respiratory disease</b> or prone to <b>bradycardia</b>	ANS-1 — slide 17	ANS-1 cholinomimetics
+Pyridostigmine and neostigmine: use in myasthenia gravis?	<b>Stimulate skeletal muscle</b> (reversible AChE inhibitors)	ANS-1 — slide 19	ANS-1 AChE inhibitors signature
+Pyridostigmine/neostigmine at the end of surgery?	<b>Reverse non-depolarizing neuromuscular block</b> → extubation, return of reflexes	ANS-1 — slide 19	ANS-1 AChE inhibitors signature
+Post-operative decurarization: neostigmine preceded by which drug?	<b>Atropine</b>	ANS-1 — slide 21	ANS-1 AChE inhibitors
+Physostigmine: uses?	<b>Glaucoma</b>; <b>belladonna poisoning</b>	ANS-1 — slide 19, 21	ANS-1 AChE inhibitors signature
+AChE inhibitors for Alzheimer's disease?	<b>Donepezil, rivastigmine</b> (also tacrine)	ANS-1 — slide 19, 21	ANS-1 AChE inhibitors
+Neostigmine: uses beyond myasthenia and decurarization?	<b>Post-operative paralytic ileus / urinary retention</b>; <b>cobra bite</b> (with atropine)	ANS-1 — slide 21	ANS-1 AChE inhibitors
+Organophosphates: effect on acetylcholinesterase?	Leave a <b>phosphoryl group</b> in the esteratic site: hydrolyzed over <b>days</b>, can become <b>covalent</b> (irreversible)	ANS-1 — slide 20	ANS-1 organophosphates signature
+Which anticholinergic counteracts organophosphate poisoning?	<b>Atropine</b>	ANS-1 — slide 23, 28	ANS-1 organophosphates signature
+True or false? The acetylcholinesterase inhibitors used in therapy are reversible.	<b>TRUE</b>: irreversible ones are organophosphate pesticides.	ANS-1 — slide 19-20	ANS-1 AChE inhibitors truefalse
+Two categories of anticholinergic drugs?	<b>Antimuscarinic</b> and <b>antinicotinic</b> blockers	ANS-1 — slide 22	ANS-1 antimuscarinics
+Oxybutynin, tolterodine (and darifenacin, solifenacin): use?	<b>Overactive urinary bladder</b>	ANS-1 — slide 28	ANS-1 antimuscarinics
+Trihexyphenidyl and benztropine: use?	<b>Parkinson's disease</b>	ANS-1 — slide 28	ANS-1 antimuscarinics
+Scopolamine: uses?	<b>Motion sickness</b> and <b>post-operative nausea and vomiting</b>	ANS-1 — slide 23, 28	ANS-1 antimuscarinics signature
+Cyclopentolate and tropicamide: use?	Eye drops for <b>mydriasis</b> (and cycloplegia)	ANS-1 — slide 23, 28	ANS-1 antimuscarinics
+Ipratropium: CNS penetration and why?	<b>Doesn't cross the BBB</b>: quaternary amine	ANS-1 — slide 23	ANS-1 antimuscarinics
+Ipratropium: role in asthma?	Not first-line for chronic asthma; <b>add-on in acute asthma exacerbation</b> (emergency department)	ANS-1 — slide 23	ANS-1 antimuscarinics
+Ipratropium and tiotropium: use in the summary table?	<b>COPD</b>	ANS-1 — slide 28	ANS-1 antimuscarinics
+Atropine: main uses?	Symptomatic <b>slow heart rate</b>, <b>organophosphate poisoning</b>, ↓ airway/saliva secretions before procedures, pupil dilation	ANS-1 — slide 23	ANS-1 atropine
+Atropine: why does it treat bradycardia and AV block?	Blocks muscarinic (<b>M2</b>) receptors → removes <b>excess vagal</b> influence	ANS-1 — slide 25	ANS-1 atropine signature
+Atropine below 0.5 mg: what can happen and why?	<b>Paradoxical slowing</b> of heart rate (presynaptic block → more ACh, or transient agonist action)	ANS-1 — slide 25	ANS-1 atropine
+Minimum atropine dose for bradycardia?	Avoid doses <b>below 0.5 mg</b>	ANS-1 — slide 25	ANS-1 atropine
+Atropine: contraindication noted in the summary table?	<b>Angle-closure glaucoma</b>	ANS-1 — slide 28	ANS-1 atropine
+Hyoscine butylbromide (Buscopan): action and use?	Strong antimuscarinic → <b>antispasmodic</b> (intestine)	ANS-1 — slide 24	ANS-1 antimuscarinics
+Hyoscine butylbromide: contraindications?	<b>Myasthenia gravis</b>, megacolon, <b>glaucoma</b>, obstructive prostatic hypertrophy	ANS-1 — slide 24	ANS-1 antimuscarinics
+Anticholinergic drugs: peripheral adverse effects?	<b>Reduced saliva</b>, <b>constipation</b>, <b>urinary retention</b>, tachycardia, <b>mydriasis/blurred vision</b>, anhidrosis → hyperthermia	ANS-1 — slide 26	ANS-1 antimuscarinics signature
+Anticholinergic drugs: central adverse effects?	Low dose: impaired memory/cognition, anxiety, insomnia. High dose: <b>agitation, confusion, delirium, seizures</b>	ANS-1 — slide 26	ANS-1 antimuscarinics
+Anticholinergics: which eye condition can they trigger?	<b>Narrow-angle glaucoma</b>	ANS-1 — slide 26	ANS-1 antimuscarinics
+Anticholinergics: which patients to avoid?	<b>Constipation, urinary retention</b>, <b>Alzheimer's / dementia</b>	ANS-1 — slide 27	ANS-1 antimuscarinics
+Which antimuscarinic is acceptable in dementia for drying secretions, and why?	<b>Glycopyrrolate</b>: does not distribute to the brain	ANS-1 — slide 27	ANS-1 antimuscarinics signature
+True or false? Glycopyrrolate crosses the blood–brain barrier.	<b>FALSE</b>: it <b>doesn't</b>, so it's preferred in dementia.	ANS-1 — slide 27	ANS-1 antimuscarinics truefalse
+Ganglionic blocker in the summary table, and its use?	<b>Nicotine</b>: <b>smoking cessation</b>	ANS-1 — slide 28	ANS-1 antimuscarinics
+Neuromuscular blocking agents: clinical use?	During <b>anesthesia</b>: endotracheal intubation, surgical conditions, mechanical ventilation	ANS-1 — slide 30	ANS-1 NMBA
+Non-depolarizing NM blockers: mechanism?	<b>Competitive</b> block of nicotinic receptors at the NMJ	ANS-1 — slide 30-31	ANS-1 NMBA
+Non-depolarizing NM blockers: two chemical classes?	<b>Isoquinolines</b> (tubocurarine, atracurium) and <b>steroids</b> (vecuronium, rocuronium, pancuronium)	ANS-1 — slide 31	ANS-1 NMBA
+Order of paralysis with non-depolarizing blockers?	Small fast muscles (<b>eyes, jaw, larynx</b>) → limbs and trunk → intercostals → <b>diaphragm last</b>	ANS-1 — slide 31	ANS-1 NMBA
+Which muscle recovers first after non-depolarizing block?	The <b>diaphragm</b> (recovery in reverse order)	ANS-1 — slide 31	ANS-1 NMBA
+Succinylcholine: type and main use?	<b>Depolarizing</b> blocker; <b>rapid sequence intubation</b>	ANS-1 — slide 32	ANS-1 NMBA signature
+Succinylcholine: sequence of effects?	Initial <b>fasciculations</b> → <b>flaccid paralysis</b> (persistent depolarization exhausts the receptor)	ANS-1 — slide 32	ANS-1 NMBA signature
+Succinylcholine: onset and duration?	Onset <b>30–60 s</b>; lasts <b>5–15 min</b>	ANS-1 — slide 32	ANS-1 NMBA
+Neuromuscular blockers: which statement is <b>FALSE</b>?<br>A. Tubocurarine is a competitive antagonist<br>B. Succinylcholine is a non-depolarizing blocker<br>C. The diaphragm is paralyzed last<br>D. Rocuronium is a steroid derivative	<b>B</b>: succinylcholine is <b>depolarizing</b>.	ANS-1 — slide 32	ANS-1 NMBA whichfalse
+SNARE complex proteins?	<b>SNAP-25, syntaxin, synaptobrevin (VAMP)</b>	ANS-1 — slide 33	ANS-1 botulinum
+Botulinum toxin: mechanism?	Cleaves <b>SNARE</b> proteins → no vesicle fusion → <b>no ACh release</b>	ANS-1 — slide 33	ANS-1 botulinum signature
+Which botulinum serotypes cleave SNAP-25?	<b>A, C, E</b>	ANS-1 — slide 33	ANS-1 botulinum
+Which botulinum serotypes cleave synaptobrevin?	<b>B, D, F, G</b>	ANS-1 — slide 33	ANS-1 botulinum
+Which botulinum serotype cleaves syntaxin?	<b>C</b>	ANS-1 — slide 33	ANS-1 botulinum
+Botox, Dysport, Xeomin vs MyoBloc: serotypes?	Botox, Dysport, Xeomin: <b>type A</b>. MyoBloc: <b>type B</b>	ANS-1 — slide 36	ANS-1 botulinum
+Three forms of botulism?	<b>Foodborne</b>, <b>wound</b> (e.g. heroin injection), <b>infant</b>	ANS-1 — slide 34	ANS-1 botulism
+Infant botulism: source?	Ingested spores in <b>dirt, dust</b>, contaminated <b>honey</b> → germinate in the intestine	ANS-1 — slide 34	ANS-1 botulism signature
+Botulism: pattern of weakness?	<b>Descending symmetric</b> muscle weakness	ANS-1 — slide 35	ANS-1 botulism
+Botulism in adults: symptoms?	Weakness, <b>droopy eyelids</b>, double/blurred vision, trouble swallowing, slurred speech, dry mouth, difficulty breathing, constipation	ANS-1 — slide 35	ANS-1 botulism
+Botulism in babies: symptoms?	<b>Constipation</b>, not eating/sucking, little energy, <b>poor muscle tone</b>, feeble cry	ANS-1 — slide 35	ANS-1 botulism
+Botulism: treatment?	<b>Supportive care</b>: oxygen supply/ventilation (intubation), tube feeding if needed	ANS-1 — slide 35	ANS-1 botulism
+First FDA-approved uses of botulinum toxin A (1989)?	<b>Blepharospasm</b> and <b>strabismus</b>	ANS-1 — slide 37	ANS-1 botulinum
+Botulinum toxin: other muscle uses on the slides?	<b>Hemifacial spasm</b> and <b>cervical dystonia</b>	ANS-1 — slide 38	ANS-1 botulinum
+Botulinum toxin: autonomic uses?	<b>Hyperhidrosis</b>, <b>Frey syndrome</b>, sphincter dyssynergia, <b>achalasia</b>	ANS-1 — slide 39	ANS-1 botulinum
+Botulinum toxin: pain uses?	<b>Migraine</b>, chronic tension headache, chronic low back pain, myofascial pain	ANS-1 — slide 40	ANS-1 botulinum

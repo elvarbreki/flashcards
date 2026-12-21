@@ -1,0 +1,63 @@
+#separator:tab
+#html:true
+#columns:Front	Back	Source	Tags
+#tags column:4
+#deck:Pharmacology ANS-2 Adrenergic drugs
+Which monoamines are catecholamines?	<b>Dopamine</b> and <b>norepinephrine</b> (serotonin is a monoamine, not a catecholamine)	ANS-2 — slide 2	ANS-2 catecholamines
+Name the reuptake transporters for dopamine, norepinephrine, serotonin.	<b>DAT</b>, <b>NET</b>, <b>SERT</b>	ANS-2 — slide 2	ANS-2 reuptake
+Catecholamine synthesis order?	Tyrosine → <b>L-DOPA</b> → <b>dopamine</b> → <b>norepinephrine</b> → <b>epinephrine</b>	ANS-2 — slide 3	ANS-2 catecholamines
+First enzyme of catecholamine synthesis?	<b>Tyrosine hydroxylase</b>	ANS-2 — slide 3	ANS-2 catecholamines signature
+Where does synthesis stop in sympathetic nerves vs basal ganglia vs adrenal medulla?	Basal ganglia: <b>dopamine</b>. Sympathetic nerves: <b>norepinephrine</b>. Adrenal medulla: <b>epinephrine</b>	ANS-2 — slide 3	ANS-2 catecholamines signature
+How are adrenergic ligands removed from the synapse?	<b>Neuronal reuptake</b> and <b>degradation</b>	ANS-2 — slide 4	ANS-2 reuptake
+NET: which ions are co-transported with norepinephrine?	<b>Na⁺ and Cl⁻</b> (K⁺ returns the transporter to the outward position)	ANS-2 — slide 5	ANS-2 reuptake
+Two enzymes that degrade catecholamines?	<b>COMT</b> and <b>MAO</b>	ANS-2 — slide 6	ANS-2 degradation
+MAO: where is it?	<b>Mitochondria</b> of the presynaptic terminal	ANS-2 — slide 3	ANS-2 degradation
+Which enzyme mainly inactivates catecholamines vs non-catecholamines?	Catecholamines: <b>COMT</b>. Non-catecholamines: (poorly) by <b>MAO</b>	ANS-2 — slide 7	ANS-2 degradation signature
+Half-life of catecholamines, and why so short?	<b>1–3 min</b>: very rapid termination by <b>COMT</b>	ANS-2 — slide 7	ANS-2 degradation
+Indirect-acting adrenergic drugs: four types with examples?	<b>Releasing agents</b> (amphetamine, tyramine), <b>uptake inhibitors</b> (cocaine), <b>MAO inhibitors</b> (selegiline), <b>COMT inhibitors</b> (entacapone)	ANS-2 — slide 28	ANS-2 degradation
+α1 receptors: location, G protein, effect?	Submucosal and systemic vessels; <b>Gq</b> → ↑ IP3 → <b>vasoconstriction</b>	ANS-2 — slide 8	ANS-2 receptors
+α2 receptors: location, G protein, effect?	<b>Presynaptic</b> nerve endings; <b>Gi</b> (↓ cAMP) → <b>inhibit NE release</b>	ANS-2 — slide 8, 16	ANS-2 receptors signature
+β1 receptors: location and effect?	<b>Heart</b>: ↑ rate, contractility, AV conduction	ANS-2 — slide 8	ANS-2 receptors
+β2 receptors: location and effect?	<b>Bronchioles</b> and systemic vessels: <b>bronchodilation</b>, <b>vasodilation</b>	ANS-2 — slide 8	ANS-2 receptors
+β receptors: signaling?	<b>Gs</b> → adenylyl cyclase → ↑ <b>cAMP</b>	ANS-2 — slide 8	ANS-2 receptors
+What fraction of human cardiac β receptors are β2?	About <b>20%</b>	ANS-2 — slide 21	ANS-2 receptors
+Veins vs systemic arteries: adrenergic receptors?	Veins: <b>α only</b>. Arteries: α + β2, with <b>β2 predominating</b>	ANS-2 — slide 11	ANS-2 receptors
+Epinephrine: receptor selectivity?	<b>Non-selective</b>: α, β1, β2	ANS-2 — slide 12	ANS-2 epinephrine
+Why is epinephrine added to local anesthetics?	Vasoconstriction → slower absorption → <b>longer action</b> and <b>less systemic toxicity</b>	ANS-2 — slide 10	ANS-2 epinephrine signature
+Levonordefrin: use and difference from epinephrine?	Vasoconstrictor in <b>dental</b> anesthetics: more stable, <b>less potent</b> in raising BP	ANS-2 — slide 10	ANS-2 epinephrine
+Epinephrine: why does heart rate rise?	<b>β1</b> on the sinoatrial node	ANS-2 — slide 11	ANS-2 epinephrine
+Epinephrine: effect on systolic vs diastolic pressure?	Systolic <b>↑</b> (β1 + venoconstriction); diastolic <b>↓</b> (β2 arterial dilation); mean pressure changes little	ANS-2 — slide 11	ANS-2 epinephrine
+Anaphylactoid reaction: epinephrine dose and route?	<b>0.3 mg IM</b>; <b>0.1 mg IV</b> in extremely severe cases	ANS-2 — slide 12	ANS-2 epinephrine signature
+Epinephrine for acute bronchospasm: which drug is preferred for initial treatment?	<b>Albuterol</b> (selective β2); epinephrine 0.3 mg IM is an alternative	ANS-2 — slide 23	ANS-2 epinephrine
+Ephedrine: structure and action?	<b>Non-catecholamine</b>; <b>mixed-acting</b> (direct α, β1, β2 + releasing agent), much less potent than epinephrine	ANS-2 — slide 13, 28	ANS-2 ephedrine
+Ephedrine: clinical use?	<b>Hypotension</b> from profound vasovagal responses or anesthetic/CNS-depressant sympathetic depression	ANS-2 — slide 13	ANS-2 ephedrine signature
+Ephedrine: dose and route (slide)?	<b>25 mg</b> IM or submucosal, repeatable in 5 min	ANS-2 — slide 13	ANS-2 ephedrine
+Phenylephrine: receptor and when useful?	<b>Selective α1 agonist</b>: hypotension when <b>tachycardia</b> is present or heart rate must not rise (e.g. coronary artery disease)	ANS-2 — slide 14	ANS-2 alpha signature
+Phenylephrine: effects on systolic and diastolic pressure?	Venoconstriction ↑ <b>systolic</b>; arterial constriction ↑ <b>diastolic</b>	ANS-2 — slide 14	ANS-2 alpha
+Phenylephrine: routes?	<b>Continuous IV infusion</b>; <b>intranasal</b> for congestion	ANS-2 — slide 14	ANS-2 alpha
+True or false? Phenylephrine raises blood pressure by stimulating cardiac β1 receptors.	<b>FALSE</b>: it is a <b>selective α1</b> agonist.	ANS-2 — slide 14	ANS-2 alpha truefalse
+Name α1 antagonists.	<b>Prazosin</b>, terazosin, doxazosin, trimazosin	ANS-2 — slide 15	ANS-2 alpha
+α1 antagonists: adverse effects?	<b>Orthostatic hypotension</b>, dizziness, <b>nasal congestion</b>, headache, reflex tachycardia	ANS-2 — slide 15	ANS-2 alpha signature
+Clonidine: mechanism?	<b>Selective α2 agonist</b>: prejunctional α2 → ↓ NE release → ↓ BP	ANS-2 — slide 17	ANS-2 alpha
+Clonidine IV: early paradoxical effect?	<b>Transient rise in BP</b> (vascular α2 vasoconstriction)	ANS-2 — slide 17	ANS-2 alpha signature
+True or false? Clonidine given IV can briefly raise blood pressure.	<b>TRUE</b>: vascular α2 receptors act before the sympatholytic effect.	ANS-2 — slide 17	ANS-2 alpha truefalse
+Prazosin and clonidine in the 2024 ESC guideline?	<b>Later-line add-ons</b> for selected patients with <b>resistant hypertension</b>	ANS-2 — slide 18	ANS-2 alpha
+Name α2 agonists and α2 antagonists.	Agonists: <b>clonidine, rilmenidine</b>. Antagonists: <b>yohimbine, efaroxan</b>	ANS-2 — slide 16, 19	ANS-2 alpha
+Yohimbine: mechanism and use?	<b>α2 antagonist</b> → ↑ NE release; <b>erectile dysfunction</b>	ANS-2 — slide 19-20	ANS-2 alpha
+Yohimbine: adverse effects and dangerous combination?	↑ BP and heart rate, anxiety, tremor, insomnia; avoid with <b>MAO inhibitors</b>	ANS-2 — slide 20	ANS-2 alpha
+Dobutamine: receptor and indications?	<b>Selective β1 agonist</b>: <b>congestive heart failure</b>, <b>cardiogenic shock</b>	ANS-2 — slide 22	ANS-2 beta signature
+Isoproterenol: selectivity and approved indications?	<b>Non-selective β</b>: <b>heart block</b> not needing pacing, <b>cardiac arrest</b> from heart block	ANS-2 — slide 22	ANS-2 beta
+Isoproterenol: off-label uses?	Bradycardia, bronchospasm during anesthesia, cardiogenic shock, hypovolemic shock (adjunct)	ANS-2 — slide 22	ANS-2 beta
+Albuterol (salbutamol): receptor and role?	<b>Selective β2 agonist</b>: preferred <b>initial</b> treatment of acute bronchospasm	ANS-2 — slide 23	ANS-2 beta signature
+Only selective β2 agonist for parenteral use?	<b>Terbutaline</b>	ANS-2 — slide 23	ANS-2 beta
+Short- vs long-acting β2 agonists: duration and examples?	Short (<b>3–4 h</b>): terbutaline, salbutamol. Long (<b>12 h</b>): salmeterol, formoterol	ANS-2 — slide 24	ANS-2 beta
+What makes salmeterol and formoterol long-acting?	Longer, more <b>lipophilic alkyl chain</b> on the amine	ANS-2 — slide 24	ANS-2 beta
+β1-selective blockers (2nd generation)?	<b>Atenolol, metoprolol, bisoprolol</b>, esmolol, acebutolol	ANS-2 — slide 28	ANS-2 betablockers
+Non-selective β-blockers (1st generation)?	<b>Propranolol</b>, nadolol, timolol, pindolol, sotalol	ANS-2 — slide 28	ANS-2 betablockers
+3rd-generation β-blockers: non-selective vs β1-selective?	Non-selective: <b>carvedilol, labetalol</b>, carteolol, bucindolol. β1-selective: <b>nebivolol</b>, betaxolol, celiprolol	ANS-2 — slide 28	ANS-2 betablockers
+Esmolol: key feature and use?	β1-selective, very short t½ (<b>~9 min</b>); symptomatic <b>atrial tachycardias</b>	ANS-2 — slide 26	ANS-2 betablockers
+Labetalol: receptor profile?	<b>α1 + β</b> blocker (α:β ~1:5): blocks vascular α1 and cardiac β1	ANS-2 — slide 26	ANS-2 betablockers
+Patient on propranolol gets a dental anesthetic with epinephrine. Risk?	<b>Acute hypertension</b>: β2 vasodilation blocked → unopposed α vasoconstriction (+ reflex bradycardia)	ANS-2 — slide 27	ANS-2 betablockers signature
+True or false? The epinephrine–local anesthetic interaction is a problem with non-selective β-blockers.	<b>TRUE</b>: they also block the compensating β2 vasodilation.	ANS-2 — slide 27	ANS-2 betablockers truefalse
+Direct selective agonists: α1, α2, β1, β2 examples?	α1: <b>phenylephrine</b>; α2: <b>clonidine</b>; β1: <b>dobutamine</b>; β2: <b>terbutaline</b>	ANS-2 — slide 28	ANS-2 summary
+Adrenergic drugs: which statement is <b>FALSE</b>?<br>A. Phenylephrine is a selective α1 agonist<br>B. Clonidine is an α2 antagonist<br>C. Dobutamine is a β1 agonist<br>D. Ephedrine has mixed action	<b>B</b>: clonidine is an α2 <b>agonist</b>; yohimbine is the antagonist.	ANS-2 — slide 28	ANS-2 summary whichfalse
