@@ -1,0 +1,83 @@
+#separator:tab
+#html:true
+#columns:Front	Back	Source	Tags
+#tags column:4
+#deck:Pharmacology Antiarrhythmics and pulmonary hypertension
+Where are the heart's pacemaker cells, and what is automaticity?	<b>SA node</b>: cells that <b>depolarize spontaneously</b> without external stimulus	Antiarrhythmics — slide 2	Antiarrhythmics basics
+Normal resting heart rate in adults?	<b>60–100 bpm</b>	Antiarrhythmics — slide 5	Antiarrhythmics basics
+Normal ECG conduction limits: PR interval and QRS?	PR <b>≤200 ms</b>; QRS <b>≤100 ms</b> (P wave &lt;120 ms)	Antiarrhythmics — slide 5	Antiarrhythmics basics
+Phase 0 vs phase 4 of the cardiac action potential?	Phase 0: <b>rapid depolarization</b>. Phase 4: <b>diastolic</b> (resting) phase	Antiarrhythmics — slide 3	Antiarrhythmics basics
+Chronotropy, dromotropy, inotropy, batmotropy?	Heart rate · AV conduction speed · contractility · <b>excitability</b> (activation threshold)	Antiarrhythmics — slide 13	Antiarrhythmics basics
+Bradyarrhythmias vs tachyarrhythmias: usual cause?	Brady: <b>failed conduction</b> (AV node, His–Purkinje). Tachy: <b>ectopic / latent pacemakers</b>	Antiarrhythmics — slide 8	Antiarrhythmics basics
+True or false? Antiarrhythmic drugs can themselves cause arrhythmias.	<b>TRUE</b>: proarrhythmia, especially with long-term therapy.	Antiarrhythmics — slide 10	Antiarrhythmics basics truefalse
+3 ways a drug can slow automaticity?	↓ <b>slope of phase 4</b>; ↑ <b>threshold</b> potential; more negative maximum diastolic potential	Antiarrhythmics — slide 12	Antiarrhythmics basics
+Class I antiarrhythmics: mechanism?	<b>Na⁺ channel blockers</b> → ↑ threshold, ↓ excitability	Antiarrhythmics — slide 14	Antiarrhythmics class1
+Class IA vs IB vs IC: effect on action potential duration?	IA: <b>prolong</b> APD · IB: <b>no change</b> (fast dissociation) · IC: minimal change, <b>strongly depress upstroke</b> (slow dissociation)	Antiarrhythmics — slide 15	Antiarrhythmics class1
+Procainamide: class?	<b>Class IA</b>	Antiarrhythmics — slide 17	Antiarrhythmics class1
+Procainamide: metabolism and active metabolite?	Hepatic <b>acetylation</b> → <b>NAPA</b>, which acts as a <b>class III</b> drug	Antiarrhythmics — slide 17	Antiarrhythmics class1
+Procainamide: signature adverse effect, and in whom?	<b>Drug-induced lupus</b>, especially in <b>slow acetylators</b>	Antiarrhythmics — slide 17	Antiarrhythmics class1 signature
+Procainamide: cardiac adverse effect?	<b>QT prolongation → torsades de pointes</b>	Antiarrhythmics — slide 17	Antiarrhythmics class1
+Lidocaine: class and main use?	<b>Class IB</b>: <b>ventricular</b> arrhythmias, especially <b>after MI</b>	Antiarrhythmics — slide 18	Antiarrhythmics class1
+True or false? Lidocaine is effective for atrial arrhythmias.	<b>FALSE</b>: not effective for atrial arrhythmias; ventricular only.	Antiarrhythmics — slide 18	Antiarrhythmics class1 truefalse
+Why is lidocaine IV only?	Extensive <b>hepatic first-pass</b> metabolism	Antiarrhythmics — slide 18	Antiarrhythmics class1
+Lidocaine: signature toxicity?	<b>CNS</b>: paresthesia, tremor, confusion, <b>seizures</b>	Antiarrhythmics — slide 18	Antiarrhythmics class1 signature
+Flecainide: class and main use?	<b>Class IC</b>: <b>atrial fibrillation / flutter</b>	Antiarrhythmics — slide 19	Antiarrhythmics class1
+Flecainide: key contraindication?	<b>Structural heart disease / post-MI</b> (↑ mortality)	Antiarrhythmics — slide 19	Antiarrhythmics class1 signature
+Class II antiarrhythmics?	<b>β-blockers</b>	Antiarrhythmics — slide 20	Antiarrhythmics class2
+β-blockers: most important antiarrhythmic effects?	↓ <b>heart rate</b> and slower <b>AV nodal conduction</b>	Antiarrhythmics — slide 22	Antiarrhythmics class2
+Propranolol: antiarrhythmic uses?	<b>Rate control</b> in AF/flutter; prevention of recurrent MI and <b>sudden cardiac death</b>	Antiarrhythmics — slide 23	Antiarrhythmics class2
+Propranolol: why CNS effects (fatigue, depression)?	<b>Highly lipophilic</b> → crosses the blood–brain barrier	Antiarrhythmics — slide 23	Antiarrhythmics class2
+Propranolol: contraindication related to β2 block?	<b>Asthma / COPD</b> (bronchospasm)	Antiarrhythmics — slide 23	Antiarrhythmics class2
+Sotalol: which two classes?	<b>β-blocker (II) + K⁺ channel blocker (III)</b>	Antiarrhythmics — slide 24-25	Antiarrhythmics class2 class3
+Sotalol: signature dose-dependent risk?	<b>QT prolongation → torsades de pointes</b>	Antiarrhythmics — slide 24	Antiarrhythmics class3 signature
+Sotalol: elimination, and why it matters?	<b>Renal</b>, unchanged → reduce dose in renal impairment (or torsades risk rises)	Antiarrhythmics — slide 24, 42	Antiarrhythmics class3
+Class III antiarrhythmics: mechanism?	Block <b>K⁺ channels</b> → ↑ action potential duration and <b>refractory period</b>	Antiarrhythmics — slide 26	Antiarrhythmics class3
+Name class III drugs.	<b>Amiodarone</b>, sotalol, dofetilide, ibutilide	Antiarrhythmics — slide 26	Antiarrhythmics class3
+Amiodarone: which classes of action does it combine?	<b>All four</b>: K⁺ block (III) + Na⁺ block (I) + β-block (II) + Ca²⁺ block (IV)	Antiarrhythmics — slide 27	Antiarrhythmics amiodarone
+Amiodarone: half-life and consequence?	~<b>50 days</b> → weeks to reach steady state	Antiarrhythmics — slide 27	Antiarrhythmics amiodarone signature
+Why does amiodarone have such a large volume of distribution?	<b>Highly lipophilic</b>	Antiarrhythmics — slide 27	Antiarrhythmics amiodarone
+Amiodarone: lung toxicity?	<b>Pulmonary fibrosis</b>	Antiarrhythmics — slide 28	Antiarrhythmics amiodarone signature
+Amiodarone: thyroid effect?	<b>Hypo- or hyperthyroidism</b>	Antiarrhythmics — slide 28	Antiarrhythmics amiodarone signature
+Amiodarone: skin and eye effects?	<b>Photosensitivity</b>, <b>grey man syndrome</b>; <b>corneal deposits</b>	Antiarrhythmics — slide 28	Antiarrhythmics amiodarone
+Amiodarone: other organ toxicities (besides lung, thyroid, skin, eye)?	<b>Liver</b> dysfunction, peripheral neuropathy, CNS effects	Antiarrhythmics — slide 28	Antiarrhythmics amiodarone
+Amiodarone: which statement is <b>FALSE</b>?<br>A. Has a half-life of about 50 days<br>B. Can cause pulmonary fibrosis<br>C. Is a pure K⁺ channel blocker<br>D. Can cause thyroid dysfunction	<b>C</b>: it also blocks <b>Na⁺, Ca²⁺ and β receptors</b>.	Antiarrhythmics — slide 27	Antiarrhythmics amiodarone whichfalse
+Class IV antiarrhythmics?	<b>Non-dihydropyridine CCBs</b>: verapamil, diltiazem	Antiarrhythmics — slide 31	Antiarrhythmics class4
+Class IV: main antiarrhythmic action?	Slow <b>SA and AV node</b> conduction	Antiarrhythmics — slide 31	Antiarrhythmics class4
+Verapamil: antiarrhythmic uses?	Supraventricular tachycardias (AF, flutter, <b>AVNRT</b>); <b>rate control</b>	Antiarrhythmics — slide 32	Antiarrhythmics class4
+True or false? Amlodipine is a class IV antiarrhythmic.	<b>FALSE</b>: class IV = <b>non-dihydropyridines</b> (verapamil, diltiazem).	Antiarrhythmics — slide 31	Antiarrhythmics class4 truefalse
+Drug of choice to stop paroxysmal supraventricular tachycardia?	<b>Adenosine</b> (IV bolus)	Antiarrhythmics — slide 33	Antiarrhythmics adenosine signature
+Adenosine: half-life?	<b>Seconds</b> (slides give &lt;5 s and ~10 s)	Antiarrhythmics — slide 33-34	Antiarrhythmics adenosine
+Adenosine: transient adverse effects?	<b>Flushing</b>, chest discomfort, <b>dyspnea</b>, brief AV block / asystole	Antiarrhythmics — slide 33-34	Antiarrhythmics adenosine
+Adenosine: diagnostic use?	<b>Unmasks atrial flutter / fibrillation</b>	Antiarrhythmics — slide 34	Antiarrhythmics adenosine
+Acute treatment of torsades de pointes?	<b>Magnesium sulfate</b> IV	Antiarrhythmics — slide 33, 43	Antiarrhythmics torsades signature
+Digoxin: antiarrhythmic use?	<b>Ventricular rate control</b> in AF / flutter	Antiarrhythmics — slide 36	Antiarrhythmics digoxin
+Digoxin: how does it slow AV conduction?	↑ <b>vagal (parasympathetic) tone</b>	Antiarrhythmics — slide 35	Antiarrhythmics digoxin
+Digoxin: half-life and elimination?	<b>36–48 h</b>; <b>renal</b> → reduce dose in renal impairment	Antiarrhythmics — slide 36	Antiarrhythmics digoxin
+Digoxin: signature visual adverse effect?	<b>Yellow/green vision</b>	Antiarrhythmics — slide 36	Antiarrhythmics digoxin signature
+Which electrolyte changes ↑ digoxin toxicity?	<b>Hypokalemia</b>, <b>hypomagnesemia</b> (and hypercalcemia)	Antiarrhythmics — slide 36	Antiarrhythmics digoxin
+Limitation of the (Vaughan) Williams classification?	Mixes mechanisms and <b>leaves out digoxin and adenosine</b>	Antiarrhythmics — slide 37	Antiarrhythmics basics
+What is torsades de pointes?	Polymorphic <b>ventricular tachycardia</b> on a <b>long QT</b>; can degenerate into VF	Antiarrhythmics — slide 41	Antiarrhythmics torsades
+Name drug classes (beyond antiarrhythmics) that prolong QT.	<b>Antibiotics</b> (macrolides, fluoroquinolones), <b>antipsychotics</b>, antidepressants, <b>antiemetics</b>	Antiarrhythmics — slide 42-43	Antiarrhythmics torsades
+Risk factors for drug-induced torsades?	<b>Female sex</b>, <b>hypokalemia</b>, <b>bradycardia</b>, severe hypomagnesemia, high drug levels, heart failure	Antiarrhythmics — slide 42	Antiarrhythmics torsades
+Why were terfenadine and cisapride withdrawn?	<b>QT prolongation / torsades</b>	Antiarrhythmics — slide 44	Antiarrhythmics torsades
+Definition of pulmonary hypertension?	Mean pulmonary arterial pressure <b>>20 mmHg</b> at rest (right heart catheter)	Antiarrhythmics — slide 47	Antiarrhythmics PH
+Normal mean pulmonary arterial pressure?	<b>10–15 mmHg</b>	Antiarrhythmics — slide 47	Antiarrhythmics PH
+Drugs that can cause pulmonary arterial hypertension?	<b>Illicit stimulants</b>, some chemotherapy, <b>SSRIs</b>	Antiarrhythmics — slide 49	Antiarrhythmics PH
+CCBs in pulmonary hypertension: main adverse effect?	<b>Hypotension</b> (start low, titrate)	Antiarrhythmics — slide 54	Antiarrhythmics PH
+Prostacyclin (PGI2): effect on pulmonary vessels?	<b>Vasodilation</b> and <b>anti-proliferative</b>; PGI2 is low in PAH	Antiarrhythmics — slide 57	Antiarrhythmics PH
+Epoprostenol: why continuous IV infusion?	Half-life only <b>3–5 min</b>	Antiarrhythmics — slide 58	Antiarrhythmics PH
+Which prostacyclin analogue is inhaled?	<b>Iloprost</b> (also inhaled treprostinil)	Antiarrhythmics — slide 58	Antiarrhythmics PH
+Selexipag: what is it?	<b>Oral IP (prostacyclin) receptor agonist</b>, twice daily	Antiarrhythmics — slide 58	Antiarrhythmics PH
+Prostacyclin analogues: bleeding risk why?	They have an <b>antiplatelet</b> action	Antiarrhythmics — slide 58	Antiarrhythmics PH
+Inhaled nitric oxide: main use?	<b>Neonates</b> with persistent pulmonary hypertension / hypoxemic respiratory failure	Antiarrhythmics — slide 62	Antiarrhythmics PH
+Inhaled NO: signature toxicity?	<b>Methemoglobinemia</b> (especially neonates)	Antiarrhythmics — slide 63	Antiarrhythmics PH signature
+Riociguat: mechanism?	<b>sGC stimulator</b>: works without NO and sensitizes sGC to NO → ↑ cGMP	Antiarrhythmics — slide 64	Antiarrhythmics PH
+Sildenafil/tadalafil in PAH: mechanism?	<b>PDE5 inhibitors</b> → ↑ cGMP → pulmonary vasodilation	Antiarrhythmics — slide 67	Antiarrhythmics PH
+Young man collapses with severe hypotension after taking sildenafil. Which drug did he combine?	A <b>nitrate</b>: PDE5 inhibitors + nitrates are <b>contraindicated</b>	Antiarrhythmics — slide 69	Antiarrhythmics PH signature
+Sildenafil: why blue-green vision?	Inhibition of retinal <b>PDE6</b>	Antiarrhythmics — slide 69	Antiarrhythmics PH
+Endothelin receptor antagonists: examples and use?	<b>Bosentan, ambrisentan, macitentan</b>: pulmonary arterial hypertension	Antiarrhythmics — slide 73-74	Antiarrhythmics PH
+Endothelin receptor antagonists: key adverse effects?	<b>Liver injury</b>; <b>teratogenic</b> (contraindicated in pregnancy)	Antiarrhythmics — slide 73	Antiarrhythmics PH signature
+Preferred drug for functional class IV PAH?	<b>IV/SC prostacyclin</b> (epoprostenol, treprostinil)	Antiarrhythmics — slide 74	Antiarrhythmics PH
+True or false? Flecainide is safe after a myocardial infarction.	<b>FALSE</b>: contraindicated post-MI / structural heart disease (↑ mortality).	Antiarrhythmics — slide 19	Antiarrhythmics class1 truefalse
+True or false? Adenosine is given as a rapid IV bolus.	<b>TRUE</b>: its half-life is only seconds.	Antiarrhythmics — slide 34	Antiarrhythmics adenosine truefalse
+True or false? Hypokalemia increases the risk of drug-induced torsades.	<b>TRUE</b>: a listed risk factor.	Antiarrhythmics — slide 42	Antiarrhythmics torsades truefalse

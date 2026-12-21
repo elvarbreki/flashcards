@@ -1,0 +1,84 @@
+#separator:tab
+#html:true
+#columns:Front	Back	Source	Tags
+#tags column:4
+#deck:Pharmacology Antithrombotics
+Hemostasis vs thrombosis?	Hemostasis: <b>normal</b> clotting at injury. Thrombosis: <b>pathological</b> clot in an intact vessel	Antithrombotics — slide 2	Antithrombotics basics
+White vs red thrombus?	White: <b>platelet-rich, arterial</b>. Red: <b>fibrin/RBC-rich, venous</b>	Antithrombotics — slide 3	Antithrombotics basics
+Three classes of antithrombotic drugs, and their shared risk?	<b>Anticoagulants, fibrinolytics, antiplatelets</b>; all ↑ <b>bleeding</b>	Antithrombotics — slide 4	Antithrombotics basics
+Platelet aggregation: final common receptor?	<b>GP IIb/IIIa</b> binds fibrinogen and bridges platelets	Antithrombotics — slide 6	Antithrombotics basics
+Extrinsic pathway: trigger?	<b>Tissue factor</b> (vessel damage) → activates <b>factor VII</b>; fast	Antithrombotics — slide 8	Antithrombotics basics
+Final enzyme of coagulation, and its job?	<b>Thrombin</b>: fibrinogen → <b>fibrin</b>	Antithrombotics — slide 7-8	Antithrombotics basics
+Heparin, LMWH and fondaparinux: how do they work?	Bind <b>antithrombin</b> and speed up its inhibition of clotting factors (no direct activity)	Antithrombotics — slide 16	Antithrombotics heparins
+Unfractionated heparin vs LMWH vs fondaparinux: targets?	UFH: <b>Xa + IIa</b> · LMWH: mostly <b>Xa</b> · Fondaparinux: <b>Xa only</b>	Antithrombotics — slide 17	Antithrombotics heparins
+True or false? Heparins can be given orally.	<b>FALSE</b>: not absorbed from the gut → <b>parenteral</b> only.	Antithrombotics — slide 16	Antithrombotics heparins truefalse
+Unfractionated heparin: monitoring test?	<b>aPTT</b>	Antithrombotics — slide 19	Antithrombotics heparins signature
+Why does LMWH not need routine monitoring?	<b>Predictable</b> effect (90% SC bioavailability); weight-based dosing	Antithrombotics — slide 19	Antithrombotics heparins
+Heparin antidote?	<b>Protamine sulfate</b>	Antithrombotics — slide 20	Antithrombotics heparins signature
+Protamine: complete reversal for which heparin?	<b>Unfractionated heparin</b> (only partial for LMWH; none for fondaparinux)	Antithrombotics — slide 18	Antithrombotics heparins
+Fondaparinux: contraindicated below which GFR?	<b>&lt;30 mL/min</b>	Antithrombotics — slide 19	Antithrombotics heparins
+Which anticoagulants are usable in pregnancy?	<b>Heparin and LMWH</b> (not fondaparinux, not warfarin)	Antithrombotics — slide 18, 37	Antithrombotics heparins signature
+Heparin: signature immune adverse effect?	<b>Heparin-induced thrombocytopenia (HIT)</b>	Antithrombotics — slide 20	Antithrombotics heparins signature
+Heparin: long-term bone adverse effect?	<b>Osteoporosis</b>	Antithrombotics — slide 20	Antithrombotics heparins
+Patient develops HIT. Which anticoagulants instead?	<b>Direct thrombin inhibitors</b> (argatroban, bivalirudin)	Antithrombotics — slide 22	Antithrombotics DTI
+Argatroban vs bivalirudin: which organ clears each?	Argatroban: <b>liver</b>. Bivalirudin: <b>kidney</b>	Antithrombotics — slide 22	Antithrombotics DTI
+True or false? Parenteral direct thrombin inhibitors have a specific antidote.	<b>FALSE</b>: <b>no specific antidote</b>; stop the drug, supportive care.	Antithrombotics — slide 22	Antithrombotics DTI truefalse
+Warfarin: target enzyme?	<b>Vitamin K epoxide reductase (VKORC1)</b>	Antithrombotics — slide 24	Antithrombotics warfarin
+Warfarin: which clotting factors does it affect?	Vitamin K–dependent factors <b>II, VII, IX, X</b>	Antithrombotics — slide 24	Antithrombotics warfarin
+Why is warfarin called an 'indirect' anticoagulant?	It blocks <b>synthesis/activation</b> of factors in the liver, not the factors themselves	Antithrombotics — slide 39	Antithrombotics warfarin
+Why must warfarin overlap with heparin at the start?	Full effect takes <b>4–5 days</b>	Antithrombotics — slide 26	Antithrombotics warfarin signature
+Warfarin: main metabolizing enzyme?	<b>CYP2C9</b> (polymorphic)	Antithrombotics — slide 26	Antithrombotics warfarin
+Two genes that change warfarin dose?	<b>CYP2C9</b> (PK) and <b>VKORC1</b> (PD)	Antithrombotics — slide 26-27	Antithrombotics warfarin
+Warfarin pharmacogenetics answers which question?	<b>Which dose</b> to start with	Antithrombotics — slide 69	Antithrombotics warfarin
+Warfarin monitoring test?	<b>INR</b> (standardized prothrombin time)	Antithrombotics — slide 31	Antithrombotics warfarin signature
+Warfarin and diet: correct advice?	Keep vitamin K intake <b>consistent</b>, don't avoid it	Antithrombotics — slide 36	Antithrombotics warfarin
+Drugs that ↑ warfarin effect (bleeding)?	<b>Metronidazole</b>, macrolides, fluoroquinolones, cotrimoxazole, aspirin	Antithrombotics — slide 32	Antithrombotics warfarin
+Drugs that ↓ warfarin effect?	Enzyme inducers: <b>rifampicin</b>, phenytoin, barbiturates; cholestyramine	Antithrombotics — slide 32	Antithrombotics warfarin
+Warfarin in pregnancy?	<b>Contraindicated</b>: birth defects, abortion	Antithrombotics — slide 37	Antithrombotics warfarin signature
+Warfarin: rare skin adverse effect?	<b>Skin necrosis</b>	Antithrombotics — slide 37	Antithrombotics warfarin
+Warfarin reversal?	<b>Vitamin K</b> (oral; IV risks anaphylaxis) or IV <b>vitamin K–dependent clotting factors</b>	Antithrombotics — slide 37	Antithrombotics warfarin
+Warfarin: which statement is <b>FALSE</b>?<br>A. Inhibits VKORC1<br>B. Is metabolized by CYP2C9<br>C. Is safe in pregnancy<br>D. Is monitored with INR	<b>C</b>: warfarin is <b>teratogenic</b>.	Antithrombotics — slide 37	Antithrombotics warfarin whichfalse
+Dabigatran: target?	<b>Thrombin (IIa)</b>: direct, reversible	Antithrombotics — slide 41	Antithrombotics DOAC
+Dabigatran: antidote?	<b>Idarucizumab</b>	Antithrombotics — slide 43	Antithrombotics DOAC signature
+Dabigatran: renal clearance and contraindication?	<b>80%</b> renal; contraindicated if GFR &lt;15 mL/min	Antithrombotics — slide 43	Antithrombotics DOAC
+Dabigatran: prodrug? CYP involvement?	<b>Prodrug</b> (etexilate); <b>no CYP</b> (esterases)	Antithrombotics — slide 43	Antithrombotics DOAC
+Direct factor Xa inhibitors (-xaban)?	<b>Rivaroxaban, apixaban, edoxaban</b>	Antithrombotics — slide 44	Antithrombotics DOAC
+Factor Xa inhibitor reversal agent?	<b>Andexanet</b> (also ciraparantag)	Antithrombotics — slide 45	Antithrombotics DOAC signature
+DOACs: main uses?	Stroke prevention in <b>AF</b>; treatment of <b>DVT/PE</b>; prophylaxis after hip/knee replacement	Antithrombotics — slide 45	Antithrombotics DOAC
+DOACs vs warfarin: main practical advantage?	<b>Fixed dose, no routine monitoring</b>	Antithrombotics — slide 41	Antithrombotics DOAC
+Which DOAC is most renally cleared?	<b>Dabigatran</b> (80%)	Antithrombotics — slide 46	Antithrombotics DOAC
+Which drug class lowers all DOAC levels (avoid)?	Strong inducers: <b>rifampicin</b>, carbamazepine, phenytoin, St John's wort	Antithrombotics — slide 48	Antithrombotics DOAC
+Which drugs strongly raise DOAC levels (contraindicated)?	<b>Azole antifungals</b> (keto-/itra-/vori-/posaconazole), dronedarone, HIV protease inhibitors (rivaroxaban)	Antithrombotics — slide 47-48	Antithrombotics DOAC
+Rivaroxaban: food effect?	Better absorbed <b>with food</b>	Antithrombotics — slide 46	Antithrombotics DOAC
+How can DOAC levels be measured?	<b>Chromogenic</b> anti-Xa (or anti-IIa for dabigatran) assays	Antithrombotics — slide 49	Antithrombotics DOAC
+Fibrinolytics: mechanism?	Convert <b>plasminogen → plasmin</b>, which dissolves fibrin	Antithrombotics — slide 50	Antithrombotics fibrinolytics
+Alteplase: what is it?	Recombinant <b>tissue plasminogen activator (t-PA)</b>	Antithrombotics — slide 52	Antithrombotics fibrinolytics
+Fibrinolytics: major toxicity?	<b>Hemorrhage</b>	Antithrombotics — slide 52	Antithrombotics fibrinolytics
+Absolute contraindications to fibrinolysis (name 3)?	<b>Prior intracranial hemorrhage</b>, ischemic stroke &lt;3 months, <b>active bleeding</b>, suspected aortic dissection, brain tumor	Antithrombotics — slide 53	Antithrombotics fibrinolytics
+Tranexamic acid: mechanism?	Lysine analogue → blocks plasminogen/plasmin binding to fibrin → <b>inhibits fibrinolysis</b>	Antithrombotics — slide 54	Antithrombotics fibrinolytics
+Tranexamic acid: uses?	<b>Trauma / massive bleeding</b>, surgery; oral for heavy menstrual bleeding	Antithrombotics — slide 54	Antithrombotics fibrinolytics
+Aspirin: antiplatelet mechanism?	<b>Irreversibly</b> inhibits platelet <b>COX-1</b> → ↓ <b>thromboxane A2</b>	Antithrombotics — slide 58	Antithrombotics aspirin
+Why does one aspirin dose affect platelets for 7–10 days?	Platelets have <b>no nucleus</b> → can't make new COX	Antithrombotics — slide 58	Antithrombotics aspirin signature
+Why does low-dose aspirin spare prostacyclin?	<b>Endothelial cells</b> have nuclei and make new COX	Antithrombotics — slide 58	Antithrombotics aspirin
+Antiplatelet aspirin dose?	<b>75–125 mg/day</b>	Antithrombotics — slide 59	Antithrombotics aspirin signature
+Anti-inflammatory aspirin dose?	<b>325–800 mg every 6–8 h</b>	Antithrombotics — slide 59	Antithrombotics aspirin
+True or false? High-dose aspirin is a better antiplatelet than low-dose aspirin.	<b>FALSE</b>: max antithrombotic effect at <b>low</b> doses; high doses also block prostacyclin.	Antithrombotics — slide 59	Antithrombotics aspirin truefalse
+Aspirin: adverse effects besides bleeding?	<b>GI ulcers</b>, aspirin-induced <b>asthma</b>, nosebleeds	Antithrombotics — slide 60	Antithrombotics aspirin
+P2Y12 antagonists: what do they block?	<b>ADP</b> receptor on platelets	Antithrombotics — slide 61	Antithrombotics P2Y12
+Name three P2Y12 antagonists.	<b>Clopidogrel, prasugrel, ticagrelor</b>	Antithrombotics — slide 61	Antithrombotics P2Y12
+Clopidogrel: activation?	<b>Prodrug</b> activated mainly by <b>CYP2C19</b>	Antithrombotics — slide 67	Antithrombotics P2Y12 signature
+Clopidogrel in a CYP2C19 poor metabolizer?	<b>Little activation → poor effect</b>; choose another antiplatelet	Antithrombotics — slide 68	Antithrombotics P2Y12 signature
+Clopidogrel pharmacogenetics answers which question?	<b>Whether to use the drug at all</b>	Antithrombotics — slide 69	Antithrombotics P2Y12
+Which drugs impair clopidogrel activation?	CYP2C19 inhibitors: <b>omeprazole/esomeprazole</b>, fluconazole, fluoxetine, fluvoxamine	Antithrombotics — slide 70	Antithrombotics P2Y12
+Clopidogrel: rare serious adverse effect?	<b>Thrombotic thrombocytopenic purpura (TTP)</b>	Antithrombotics — slide 63	Antithrombotics P2Y12
+Prasugrel: contraindications?	<b>Prior stroke/TIA</b> and age <b>>75</b> (more fatal bleeding than clopidogrel)	Antithrombotics — slide 64	Antithrombotics P2Y12
+Ticagrelor: signature adverse effect?	<b>Dyspnea</b> (10–20%)	Antithrombotics — slide 65	Antithrombotics P2Y12 signature
+Which P2Y12 antagonist is reversible and not a prodrug?	<b>Ticagrelor</b>	Antithrombotics — slide 66	Antithrombotics P2Y12
+Ticagrelor: aspirin dose interaction?	Aspirin <b>>100 mg/day</b> reduces ticagrelor's effect	Antithrombotics — slide 65	Antithrombotics P2Y12
+Vorapaxar: target?	<b>PAR-1</b> thrombin receptor (antagonist)	Antithrombotics — slide 73	Antithrombotics antiplatelet
+GP IIb/IIIa inhibitors: examples and setting?	<b>Abciximab, eptifibatide, tirofiban</b>: PCI / acute coronary syndrome	Antithrombotics — slide 75	Antithrombotics antiplatelet
+GP IIb/IIIa inhibitors: adverse effects?	<b>Bleeding</b> and <b>thrombocytopenia</b>	Antithrombotics — slide 75	Antithrombotics antiplatelet
+Antiplatelet drugs: which statement is <b>FALSE</b>?<br>A. Aspirin irreversibly inhibits COX-1<br>B. Clopidogrel is activated by CYP2C19<br>C. Ticagrelor is an irreversible prodrug<br>D. Prasugrel is avoided after a stroke	<b>C</b>: ticagrelor is <b>reversible</b> and <b>not a prodrug</b>.	Antithrombotics — slide 66	Antithrombotics P2Y12 whichfalse
+True or false? Low-molecular-weight heparin can be used in pregnancy.	<b>TRUE</b>: unlike warfarin and fondaparinux.	Antithrombotics — slide 18	Antithrombotics heparins truefalse
+True or false? Omeprazole can reduce clopidogrel's effect.	<b>TRUE</b>: it inhibits CYP2C19, which activates clopidogrel.	Antithrombotics — slide 70	Antithrombotics P2Y12 truefalse
+True or false? Fondaparinux is fully reversed by protamine.	<b>FALSE</b>: <b>no antidote</b>.	Antithrombotics — slide 18	Antithrombotics heparins truefalse

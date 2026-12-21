@@ -1,0 +1,57 @@
+#separator:tab
+#html:true
+#columns:Front	Back	Source	Tags
+#tags column:4
+#deck:Pharmacology Heart ischemia and heart failure
+Angina vs myocardial infarction: key difference?	Angina: <b>reversible</b> ischemia. MI: complete blockage → <b>irreversible necrosis</b>	Ischemia-HF — slide 2	Ischemia-HF ischemia
+Core problem in myocardial ischemia?	O₂ <b>demand exceeds supply</b>	Ischemia-HF — slide 4	Ischemia-HF ischemia
+Goal of anti-ischemic drugs?	<b>↓ O₂ demand</b> and/or <b>↑ O₂ supply</b>	Ischemia-HF — slide 5	Ischemia-HF ischemia
+Drugs for exercise-induced (stable) angina?	<b>Nitrates</b>, <b>β-blockers</b>, <b>CCBs</b>	Ischemia-HF — slide 6	Ischemia-HF ischemia
+Nitrates: mechanism?	Prodrugs → <b>NO</b> → activates soluble guanylyl cyclase → ↑ <b>cGMP</b> → smooth muscle relaxation	Ischemia-HF — slide 7	Ischemia-HF nitrates
+Nitroglycerin mainly dilates which vessels, and what's the effect?	<b>Veins</b> (capacitance) → ↓ <b>preload</b> → ↓ myocardial O₂ demand	Ischemia-HF — slide 9	Ischemia-HF nitrates
+Nitrates: how do they help subendocardial blood flow?	↓ preload and LV wall tension → <b>↑ subendocardial flow</b>	Ischemia-HF — slide 9	Ischemia-HF nitrates
+Short-acting nitrates: use?	<b>Standby therapy</b> for acute angina attacks	Ischemia-HF — slide 10	Ischemia-HF nitrates
+Prinzmetal (variant) angina: cause and response?	<b>Coronary spasm</b>, at rest (night/early morning); responds quickly to <b>nitrates</b>	Ischemia-HF — slide 10	Ischemia-HF nitrates
+Continuous nitrate exposure: main problem?	<b>Tolerance</b>	Ischemia-HF — slide 11	Ischemia-HF nitrates signature
+Nitrates: most common adverse effect?	<b>Hypotension → headache</b>, dizziness, syncope	Ischemia-HF — slide 12	Ischemia-HF nitrates signature
+Nitrates + sildenafil: why dangerous?	Both ↑ cGMP → <b>severe hypotension</b>	Ischemia-HF — slide 12	Ischemia-HF nitrates signature
+Sodium nitroprusside: prolonged-use toxicity?	<b>Cyanide</b> → metabolic acidosis, CNS dysfunction	Ischemia-HF — slide 12	Ischemia-HF nitrates
+CCBs in angina: how do they help?	Coronary dilation (↑ supply) + ↓ afterload, HR, contractility (↓ demand)	Ischemia-HF — slide 13	Ischemia-HF ischemia
+Ranolazine: mechanism?	↓ intracellular <b>Na⁺</b> during ischemia → prevents Ca²⁺ overload (Na⁺/Ca²⁺ exchanger)	Ischemia-HF — slide 17	Ischemia-HF antianginal
+Ivabradine: mechanism?	Blocks the <b>'funny' current (If)</b> in the SA node → ↓ heart rate, <b>no effect on contractility</b>	Ischemia-HF — slide 17, 56	Ischemia-HF antianginal
+Ivabradine: signature adverse effects?	<b>Bradycardia</b> and <b>visual disturbances</b>	Ischemia-HF — slide 17	Ischemia-HF antianginal signature
+Trimetazidine: mechanism?	Inhibits fatty acid <b>β-oxidation</b> → more glucose oxidation → ATP with less O₂	Ischemia-HF — slide 17	Ischemia-HF antianginal
+Trimetazidine: notable adverse effects?	<b>Movement disorders</b>, thrombocytopenia, GI upset	Ischemia-HF — slide 17	Ischemia-HF antianginal
+Nicorandil: properties?	<b>Nitrate-like</b>; headache, hypotension	Ischemia-HF — slide 17	Ischemia-HF antianginal
+Acute coronary syndrome: drug pillars?	<b>Antithrombotics</b>, heparin, β-blockers, <b>statins</b> (± ezetimibe/PCSK9i), ACEi/ARB if comorbidities	Ischemia-HF — slide 6	Ischemia-HF ischemia
+HFrEF vs HFpEF: ejection fraction cut-offs?	HFrEF: LVEF <b>&lt;40%</b> (systolic). HFpEF: LVEF <b>≥50%</b> (diastolic)	Ischemia-HF — slide 29, 60	Ischemia-HF HF
+Systolic vs diastolic heart failure in one line each?	Systolic: heart <b>can't pump</b> (low EF). Diastolic: heart <b>can't fill</b> (stiff ventricle, normal EF)	Ischemia-HF — slide 29	Ischemia-HF HF
+Preload vs afterload (balloon analogy)?	Preload = <b>air inside before squeezing</b>. Afterload = how much it <b>resists</b> being squeezed	Ischemia-HF — slide 21	Ischemia-HF HF
+Which neurohormonal systems drive heart failure progression?	<b>Sympathetic system</b> and <b>RAAS</b> (natriuretic peptides counteract)	Ischemia-HF — slide 26	Ischemia-HF HF
+Six treatment principles in chronic heart failure?	Neurohumoral modulation · ↓ preload · ↓ afterload · ↑ contractility · ↓ heart rate · SGLT2 inhibition	Ischemia-HF — slide 33	Ischemia-HF HF
+Drugs for neurohumoral modulation in HF?	<b>ACEi / ARB</b>, <b>β-blockers</b>, <b>MR antagonists</b>, <b>ARNI</b> (sacubitril/valsartan)	Ischemia-HF — slide 34	Ischemia-HF HF
+HFrEF: four core drug classes (class I)?	<b>ARNI (or ACEi/ARB)</b>, <b>β-blocker</b>, <b>MRA</b>, <b>SGLT2 inhibitor</b> (+ diuretic if congested)	Ischemia-HF — slide 60	Ischemia-HF HF
+HFpEF: which drug class has class I recommendation?	<b>SGLT2 inhibitor</b> (+ diuretics if congested)	Ischemia-HF — slide 60	Ischemia-HF HF
+Sacubitril: mechanism?	Inhibits <b>neprilysin</b> → ↑ natriuretic peptides (BNP) → vasodilation, natriuresis	Ischemia-HF — slide 36	Ischemia-HF HF
+Diuretics in HF: what do they improve?	<b>Symptoms</b> of congestion (↓ preload / filling pressure)	Ischemia-HF — slide 38	Ischemia-HF HF
+Hydralazine + isosorbide dinitrate: who is it for?	Systolic HF in <b>African-American</b> patients, or those <b>intolerant of ACEi/ARB</b>	Ischemia-HF — slide 43	Ischemia-HF HF
+Vericiguat: mechanism and use?	<b>sGC stimulator</b>; add-on in HFrEF after a recent <b>worsening/hospitalization</b>	Ischemia-HF — slide 44	Ischemia-HF HF
+Vericiguat: main adverse effect?	<b>Symptomatic hypotension</b>	Ischemia-HF — slide 44	Ischemia-HF HF
+True or false? Chronic use of positive inotropes improves survival in heart failure.	<b>FALSE</b>: chronic inotropes ↑ <b>mortality</b>; only cardiac glycosides are used chronically.	Ischemia-HF — slide 45	Ischemia-HF HF truefalse
+Ivabradine in heart failure: benefit?	↓ heart rate → less O₂ demand and <b>more filling time</b>	Ischemia-HF — slide 56	Ischemia-HF HF
+SGLT2 inhibitors used in heart failure (slide)?	<b>Empagliflozin</b>, canagliflozin (also dapagliflozin)	Ischemia-HF — slide 57	Ischemia-HF HF
+Digoxin: molecular target?	<b>Na⁺/K⁺-ATPase</b> (inhibits it)	Ischemia-HF — slide 48	Ischemia-HF digoxin
+Digoxin: how does Na⁺/K⁺-ATPase inhibition increase contractility?	↑ intracellular Na⁺ → less Ca²⁺ exported by <b>Na⁺/Ca²⁺ exchanger</b> → ↑ intracellular <b>Ca²⁺</b>	Ischemia-HF — slide 49	Ischemia-HF digoxin signature
+Digoxin: two cardiac effects in one drug?	<b>Positive inotrope</b> + slows AV node (<b>antiarrhythmic</b> via vagal tone)	Ischemia-HF — slide 35, 49	Ischemia-HF digoxin signature
+Digoxin: therapeutic index?	<b>Narrow</b>: toxicity risk rises with trough >2.0 ng/mL	Ischemia-HF — slide 50	Ischemia-HF digoxin
+Digoxin toxicity: earliest common signs?	<b>Nausea, vomiting</b>, fatigue	Ischemia-HF — slide 52	Ischemia-HF digoxin
+Digoxin toxicity: which electrolyte rise is a marker of severity?	<b>Hyperkalemia</b>	Ischemia-HF — slide 52	Ischemia-HF digoxin
+Why do loop diuretics increase digoxin toxicity?	They cause <b>hypokalemia</b>	Ischemia-HF — slide 52	Ischemia-HF digoxin signature
+Drugs that raise digoxin levels?	<b>Verapamil</b>, <b>amiodarone</b>, <b>spironolactone</b>, quinidine, macrolides, cyclosporine	Ischemia-HF — slide 51	Ischemia-HF digoxin
+Why is digoxin contraindicated in acute MI?	↑ myocardial <b>O₂ demand</b> → worsens ischemia	Ischemia-HF — slide 53	Ischemia-HF digoxin
+Hypothyroidism and digoxin: why risky?	Slows <b>digoxin clearance</b> → toxicity	Ischemia-HF — slide 53	Ischemia-HF digoxin
+Antidote for severe digoxin toxicity?	<b>Digoxin immune Fab</b> (antibody fragments)	Ischemia-HF — slide 54	Ischemia-HF digoxin signature
+Digoxin overdose: treatment of life-threatening hyperkalemia?	<b>Glucose + insulin</b>	Ischemia-HF — slide 54	Ischemia-HF digoxin
+Digoxin: which statement is <b>FALSE</b>?<br>A. Inhibits Na⁺/K⁺-ATPase<br>B. Has a wide therapeutic index<br>C. Toxicity is worsened by hypokalemia<br>D. Can cause yellow-green vision	<b>B</b>: it has a <b>narrow</b> therapeutic index.	Ischemia-HF — slide 50	Ischemia-HF digoxin whichfalse
+True or false? Ivabradine lowers heart rate without reducing contractility.	<b>TRUE</b>: it blocks only the SA-node funny current.	Ischemia-HF — slide 56	Ischemia-HF antianginal truefalse
+True or false? Loop diuretics reduce digoxin toxicity.	<b>FALSE</b>: they cause hypokalemia, which <b>increases</b> it.	Ischemia-HF — slide 52	Ischemia-HF digoxin truefalse
